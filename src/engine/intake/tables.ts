@@ -302,11 +302,18 @@ export function statement(
       segmentCaption = /\b(?:segments?|divisions?|business units?|geographic)\b/i.test(note)
       break
     }
+    if (/^(?:12|twelve) months ended$/i.test(note)) continue
     if (alternative.test(note) || /\b(?:months?|weeks?|quarters?|YTD)\b/i.test(note)) return
     if (/^(?:fiscal )?years? ended\b/i.test(note)) continue
-    // A distinct interim heading between the date row and denomination
-    // is common in PDF text layers. Only tolerate repeated matching dates.
-    if (/^([a-z]{3,9}\.? \d{1,2},?) \1$/i.test(note)) continue
+    // A single shared date or the same date twice may separate the
+    // years from both their duration and their unit. Neither starts a
+    // new table. Keep scanning: the next line can also disqualify it.
+    if (
+      /^((?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s+(?:0?[1-9]|[12]\d|3[01]),?)(?:\s+\1)?$/i.test(
+        note,
+      )
+    )
+      continue
     const inherited = scaleOf(note)
     if (inherited && (inherited.power || /^[A-Z]{3}$/.test(inherited.unit))) {
       const compatible = combineScale(scale, inherited)

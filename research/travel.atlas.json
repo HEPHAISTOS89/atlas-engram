@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "title": "Expedia Group · FY2025 and FY2024 · Annual columns of the Q4 earnings release, p. 5",
+      "entity": "Expedia Group",
+      "known": "2026-02-12",
+      "valid": "2025-12-31",
+      "format": "CSV",
+      "unit": "USD millions",
+      "url": "https://s202.q4cdn.com/757635260/files/doc_financials/2025/q4/Earnings-Release-Q4-2025_FINAL.pdf#page=5",
+      "text": "Metric,2025,2024\nRevenue,14733,13691\nOperating income,1871,1319\nNet income,1301,1224"
+    },
+    {
+      "title": "Booking Holdings · FY2025 and FY2024 · Annual columns of the Q4 earnings release, Exhibit 99.1",
+      "entity": "Booking Holdings",
+      "known": "2026-02-18",
+      "valid": "2025-12-31",
+      "format": "CSV",
+      "unit": "USD millions",
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000008/q4-25bkngearningsrelease.htm",
+      "text": "Metric,2025,2024\nTotal revenues,26917,23739\nOperating income,8825,7555\nNet income,5404,5882"
+    }
+  ]
+}

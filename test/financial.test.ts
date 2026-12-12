@@ -223,3 +223,33 @@ test('Financial · unaudited subheading must not strip a million-fold scale or a
     )
   }
 })
+
+test('Financial · a shared month/day above the years cannot hide scale or an interim duration', () => {
+  const record = (heading: string) =>
+    source(
+      'Consolidated Statements of Cash Flows\n(In millions)\n(Unaudited)\n' +
+        heading +
+        '\n2025 2024\nOperating activities:\nNet income $ 3,500 $ 1,225',
+    ).entries.filter((e) => e.metric === 'Net income')
+  for (const date of ['December 31,', 'Feb. 28', 'Jun 30,']) {
+    const annual = record('Year ended\n' + date)
+    assert.deepEqual(
+      annual.map((e) => e.value),
+      [3500000000, 1225000000],
+    )
+    assert.match(annual[0].locator, /units 2/)
+    const fullYear = record('Twelve Months Ended\n' + date)
+    assert.deepEqual(
+      fullYear.map((e) => e.value),
+      [3500000000, 1225000000],
+    )
+    for (const basis of [
+      'Three months ended',
+      'Nine months ended',
+      'Pro forma results',
+      '(In thousands)',
+    ]) {
+      assert.equal(record(basis + '\n' + date).length, 0)
+    }
+  }
+})

@@ -16,7 +16,7 @@
 | 01:25–01:35 | Measured retrieval and worker-interruption results |
 | 01:35–01:40 | Public demo address |
 
-The cut changes workspaces and compresses time. Inputs are set up off camera; the three-issuer answer does **not** come from the earlier ten-file graph. Performance figures refer to separate experiments, not playback speed. [Sequence](sequence.mjs) invokes app controls and asserts results. [Camera](camera.mjs) captures the local production build; [renderer](render.mjs) applies editorial moves, titles and transitions. [Score](score.py) synthesizes the soundtrack. The recording precedes the additional two-PDF parser fix; neither PDF is in the film. The ten-source run was repeated after that fix with the same report fingerprint and graph counts. A new draft run on the updated build reproduced all 27 recorded events and the same 2,925-frame plan.
+The cut changes workspaces and compresses time. Inputs are set up off camera; the three-issuer answer does **not** come from the earlier ten-file graph. Performance figures refer to separate experiments, not playback speed. [Sequence](sequence.mjs) invokes app controls and asserts results. [Camera](camera.mjs) captures the local production build; [renderer](render.mjs) applies editorial moves, titles and transitions. [Score](score.py) synthesizes the soundtrack. The recording precedes the Netflix / AT&T and Expedia parser fixes; none of those PDFs is in the film. The ten-source run was repeated after that fix with the same report fingerprint and graph counts. A new draft run on the 2.0.1 build reproduced all 27 recorded events and the same 2,925-frame plan.
 
 ## Recreate
 

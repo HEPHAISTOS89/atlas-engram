@@ -6,7 +6,7 @@
     "webkit": "27.2",
     "firefox": "162.0"
   },
-  "tests": 103,
+  "tests": 104,
   "unit": [
     "Unscripted financial comparison, FY boundaries, attributed excerpt and missing executive evidence",
     "Equivalent phrasings discover a calculation without consulting a pre-written rule",
@@ -57,6 +57,7 @@
     "Financial · a five-date caption anchors Q3 to both fiscal year ends, not to the third calendar quarter",
     "Financial · two change columns, consolidated before attribution, dates and units in separate captions",
     "Financial · unaudited subheading must not strip a million-fold scale or allow a foreign quarterly basis",
+    "Financial · a shared month/day above the years cannot hide scale or an interim duration",
     "Text preserves source line, zero, units, signs, currency and identifiers",
     "CSV accepts quoted fields, multiline cells, wide tables, tabs and explicit zero",
     "Import refuses malformed CSV, invalid limits, binary text and date inversions",
@@ -117,8 +118,8 @@
       "passed": 23,
       "durationSeconds": 30.4,
       "flows": [
-        "desk.spec.ts: Home and all four maps: navigation, orbit, source reader and keyboard search",
         "desk.spec.ts: Remove, cascade, restore, simulate staff loss and inspect the original citation",
+        "desk.spec.ts: Home and all four maps: navigation, orbit, source reader and keyboard search",
         "desk.spec.ts: Known vs valid date, persisted snapshot and arrival of a correction",
         "desk.spec.ts: Personal inputs, formula, archive invalidation, historical run preservation and deletion",
         "desk.spec.ts: Collection, real MiniLM worker, changed-scope guard and offline network boundary",
@@ -144,7 +145,7 @@
     },
     "firefox": {
       "passed": 20,
-      "durationSeconds": 30.6,
+      "durationSeconds": 30.8,
       "flows": [
         "desk.spec.ts: Home and all four maps: navigation, orbit, source reader and keyboard search",
         "desk.spec.ts: Remove, cascade, restore, simulate staff loss and inspect the original citation",
@@ -170,10 +171,10 @@
     },
     "webkit": {
       "passed": 20,
-      "durationSeconds": 32.6,
+      "durationSeconds": 32.8,
       "flows": [
-        "desk.spec.ts: Remove, cascade, restore, simulate staff loss and inspect the original citation",
         "desk.spec.ts: Home and all four maps: navigation, orbit, source reader and keyboard search",
+        "desk.spec.ts: Remove, cascade, restore, simulate staff loss and inspect the original citation",
         "desk.spec.ts: Known vs valid date, persisted snapshot and arrival of a correction",
         "desk.spec.ts: Personal inputs, formula, archive invalidation, historical run preservation and deletion",
         "desk.spec.ts: Collection, real MiniLM worker, changed-scope guard and offline network boundary",
@@ -222,7 +223,8 @@
     "Verified amazon.pdf",
     "Verified nike.html",
     "Verified netflix.pdf",
-    "Verified att.pdf"
+    "Verified att.pdf",
+    "Verified expe.pdf"
   ],
   "assets": [
     "Verified public/model/model_quantized.onnx 22972370",
@@ -236,7 +238,7 @@
   ],
   "cleanVisit": {
     "root": "http://127.0.0.1:14911/",
-    "at": "2026-12-12T21:37:55.730Z",
+    "at": "2026-12-12T21:58:06.208Z",
     "browser": "158.0.8127.108",
     "errors": [],
     "modelFiles": [
@@ -257,6 +259,6 @@
       "Evaluation and 44 fresh probes"
     ],
     "passed": true,
-    "generatedValue": 911
+    "generatedValue": 352
   }
 }

@@ -1,6 +1,6 @@
 {
   "engine": {
-    "digest": "100240ee85eec487c5fd706753af2cb1e089b4076e009653f21323aa5bc23e2f",
+    "digest": "147be663b961cdae6ae9db56681d62bdbbaf5108431669ae98bb264a0fa2e723",
     "files": {
       "mcp/ask.ts": "e1ab09105a3d1db89911125bdd056a461bcede5b62062e01cbe268fad0a417f2",
       "mcp/client.ts": "0f6470cb0147cdb793e6202ef10ae1541a7e748381d7ff59611b75b19e8599f5",
@@ -25,7 +25,7 @@
       "src/engine/intake/language.ts": "bab8ea23e026d9ae02e06ad7d53da312436c2dc5e82377122799ff7192cd755f",
       "src/engine/intake/measure.ts": "6bcfd17f9b4e7942e099a8c2399c838a6882182c79bc1df7fbab3272ac706868",
       "src/engine/intake/statements.ts": "71a8e6ee6c23311270c9319eef6ee339808604501a7b43a79dd95a7d9290d57b",
-      "src/engine/intake/tables.ts": "9f12b49a16fbf2e5b096f57bf17fe1ec36b55e42b0ba4a6431e49c998ab9966d",
+      "src/engine/intake/tables.ts": "e4728775b8a0d031109e0da6515b71980819738b131ae8c3eb58fb57bfb57afa",
       "src/engine/investigate.ts": "d8c033700d72d76a4408608d7596f9ccb86b41be7dabe0a43d9d6032c2731579",
       "src/engine/library.ts": "df64afe4fe835d8edf9c90568ff86cdba630d5029c98116b0e71e9c4587237f6",
       "src/engine/model.ts": "91bde4f1d86577b24ffefee8b2e016be4ccd12a632bb3c18c2d50f146eeb9643",
@@ -37,7 +37,7 @@
       "src/engine/worlds.ts": "b63274d8c3e84af3fbef598a5a3294ff453dc5b21caf3d33b0abc280b7b69874"
     }
   },
-  "elapsedMs": 1361.651,
+  "elapsedMs": 1421.257334,
   "total": 24,
   "passed": 24,
   "cases": [
@@ -46,7 +46,7 @@
       "sha256": "455e5293d530ff8356c8ffdf891e42f7c47f0b1dd4e2cbb1bb7fb3b935980a7f",
       "file": "syk.pdf",
       "url": "https://s22.q4cdn.com/857738142/files/doc_financials/2025/q4/syk10k12312025.pdf",
-      "elapsedMs": 1147.167125,
+      "elapsedMs": 1212.153792,
       "pages": 1,
       "revision": "7f1537e2bc70c9b74885a222516c84e32ba1df47c906d1ba4b665c0be6a05ba7",
       "indexed": 5331,
@@ -236,7 +236,7 @@
       "sha256": "96b9abdfe1e9b0045de87d8d0b859ad1da5ff9d6ed92a96ea8d7aab53d7527c0",
       "file": "visa.pdf",
       "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2025/q4/Q4-2025-Earnings-Release_vF.pdf",
-      "elapsedMs": 209.49337500000001,
+      "elapsedMs": 206.5631659999999,
       "pages": 1,
       "revision": "1ecb69c92f30bce83eb363b65cfd19eb4c9d772c1c091f6d9864f03d5cda5b9c",
       "indexed": 625,

@@ -11,6 +11,7 @@ import { later } from './new-sector.ts'
 import { basis } from './basis.ts'
 import { frozen } from './frozen.ts'
 import { release } from './release.ts'
+import { travel } from './travel.ts'
 
 type ManifestItem = { file: string; url: string; sha256?: string; hash?: string }
 const data = (name: string, field: string) =>
@@ -20,8 +21,10 @@ const plans = [
   { folder: 'transfer', items: filings, expected: data('filings', 'checked') },
   {
     folder: 'blind',
-    items: [...targets, ...later, basis[0], ...frozen, ...release],
-    expected: ['transfer', 'new-sector', 'basis', 'frozen', 'release'].flatMap((id) => data(id, 'cases')),
+    items: [...targets, ...later, basis[0], ...frozen, ...release, travel],
+    expected: ['transfer', 'new-sector', 'basis', 'frozen', 'release', 'travel'].flatMap((id) =>
+      data(id, 'cases'),
+    ),
   },
 ]
 for (const { folder, items, expected } of plans) {

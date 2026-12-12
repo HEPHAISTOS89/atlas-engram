@@ -1,4 +1,4 @@
-# Validation ledger · ATLAS × ENGRAM 2.0
+# Validation ledger · ATLAS × ENGRAM 2.0.1
 
 The unit of delivery is a **local-first investigation product with a public browser demo**. The numbers below are observations, not guarantees. In particular, unfamiliar layouts caused substantial errors. Repaired examples stay in the regression suite but stop being unseen tests.
 
@@ -27,7 +27,7 @@ Unless prefixed, code paths below are relative to [src](../src/). In the check c
 |---|---|---|---|
 | A1 | Ingestion | ui/files.ts, engine/collection.ts · T(import), UI(desk), UI(private) | Validates text, delimited input, PDF, HTML and collections. Rejects malformed inputs; not a general office suite. |
 | A2 | Text & tables | engine/pdf.ts, html.ts, intake/tables.ts · T(intake), T(financial), `node test/releases.mjs` | Aligned cells and excerpts; no OCR or universal reconstruction of page geometry. |
-| A3 | Finance | engine/intake/statements.ts · `node research/release.ts work/blind` | Annual vs quarter, scale, fiscal basis and change columns. [0/27 before repair](measurements/release-first.json), [27/27 after](measurements/release.json). |
+| A3 | Finance | engine/intake/statements.ts · `node research/release.ts work/blind` | Annual vs quarter, scale, fiscal basis and change columns. [0/27 before repair](measurements/release-first.json), [27/27 after](measurements/release.json). [Additional full filing](measurements/travel.json): 10/12 on v2.0.0, 12/12 after a date-header fix. |
 | A4 | Metadata | engine/ingest.ts · T(import), T(intake) | Owners, origin, units, period and temporal bounds; user-supplied metadata is not authenticated. |
 | A5 | Deduplication | engine/collection.ts, evidence.ts · T(intake), T(review) | Exact collection duplicates collapse. Distinct provenance and duplicate support survive. No fuzzy global deduplication. |
 | A6 | Entity resolution | engine/intake/measure.ts, analysis/catalog.ts · T(intake), T(analysis) | Issuer, label aliases, period and segment context. No global identity registry. |
@@ -141,8 +141,8 @@ Use [the full protocol](evaluation.md) for denominators, precision and timing de
 
 ## Product checks and review
 
-- **Unit, integration and regressions.** [103 Node checks](measurements/checks.json), including workers, byte-level imports, MCP, conflict cases, scope and independent arithmetic. The [case study](case-study.md) preserves issuer failures, including those that later passed.
-- **Full flow and compatibility.** 23 Playwright checks in Chrome 158 including [six visual references](../test/visual/), 20 non-pixel checks each in Firefox 162 and WebKit 27.2. macOS, no physical phone. Browser engine coverage does not establish universal compatibility.
+- **Unit, integration and regressions.** [104 Node checks](measurements/checks.json), including workers, byte-level imports, MCP, conflict cases, scope and independent arithmetic. The [case study](case-study.md) preserves issuer failures, including those that later passed.
+- **Full flow and compatibility.** 23 Playwright checks in Chrome 158 including [six visual references](../test/visual/), 20 non-pixel checks each in Firefox 162 and WebKit 27.2. macOS, no physical phone. The three-engine suite used the shared-date repair. The immediate follow-up to retain a second Visa reference for an explicitly titled twelve-month period was checked on the raw reports, in Node and in the final Chromium build. Browser engine coverage does not establish universal compatibility.
 - **Interaction.** [Spatial tests](../test/spatial/) cover keyboard, touch emulation, motion settings, context loss and fallback; [six cases at nine sizes](measurements/readability.json), [flat view](measurements/readability-flat.json). The ten-document test opens a citation, quits Chrome, then starts a new process, checks the same report fingerprint and asks a different question.
 - **Accessibility.** [15 views at two widths](measurements/access.json): no automated violations or clipping detected. Four views still merited manual contrast review; 110 computed foreground/background pairs were at least 5.79:1 against their nearest opaque backgrounds. Images inspected. This is not certification, screen-reader user research or analysis of every animated pixel.
 - **Privacy.** [Canary test](../test/private.spec.ts) checks requests, headers and bodies, new windows, scripts, sockets, reload and a clean context. Sample data stays separate from personal projects. No claim of encryption, formally audited security, safe shared origins or protection from malicious browser extensions.

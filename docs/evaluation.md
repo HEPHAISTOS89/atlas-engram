@@ -136,7 +136,7 @@ This 600-record-per-project workload includes SQLite WAL, serialized inputs, col
 
 Withdrawal recorded 39 renders over 705.70 ms. Frame callback times are not GPU completion or input-to-photon latency. These are local measurements; other work on the host can affect them. [UI and accessibility limits](validation.md).
 
-[Five sequential transfer rounds](case-study.md) on nine other companies exposed layout and scope errors. Do not count repaired examples as a generalization score. [The two-PDF regression](measurements/release-ui.json) also exercises browser intake from the original files, not from an extracted collection.
+[Six sequential transfer rounds](case-study.md) on ten other companies exposed layout and scope errors. Do not count repaired examples as a generalization score. [The two-PDF regression](measurements/release-ui.json) also exercises browser intake from the original files, not from an extracted collection.
 
 ## What could reverse the apparent advantage?
 

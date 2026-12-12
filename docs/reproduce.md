@@ -50,7 +50,7 @@ node research/fetch.ts
 node research/fetch.ts --offline
 node research/reports.ts work/field > work/reports.json
 node research/filings.ts work/transfer work/field work/transfer/full.atlas.json > work/filings.json
-for group in transfer new-sector basis frozen release; do
+for group in transfer new-sector basis frozen release travel; do
   node research/$group.ts work/blind > work/$group.json
 done
 ```
@@ -104,15 +104,15 @@ npm run test:space
 FLAT=1 node test/spatial/readability.mjs
 npm run test:frames
 node test/field.mjs                # needs work/transfer/full.atlas.json
-node test/releases.mjs             # needs the two new PDFs in work/blind
+node test/releases.mjs             # needs the three transfer PDFs in work/blind
 BASE=http://127.0.0.1:4311/ node test/public.mjs
 ```
 
-The field and raw PDF tests only accept a loopback host. The PDF test loads both originals through the file picker and checks a quarterly margin, citation and reload. It closes and relaunches a browser with the same disposable profile and asks a second question. The anonymous smoke uses a **new, isolated profile**, a synthetic record and a generated value; it never sends your local files. To test the published URL, run `node test/public.mjs` without BASE. See [film reproduction](../film/README.md) for the separate capture pipeline.
+The field and raw PDF tests only accept a loopback host. The PDF test loads three originals through the file picker, checks quarterly margins and annual net income, opens citations and reloads. The Expedia check opens both page 5 and page 7. It closes and relaunches a browser with the same disposable profile and asks a second question. The anonymous smoke uses a **new, isolated profile**, a synthetic record and a generated value; it never sends your local files. To test the published URL, run `node test/public.mjs` without BASE. See [film reproduction](../film/README.md) for the separate capture pipeline.
 
 ## Replay the last failure
 
-For the last transfer pair the code delta is preserved. From the **unchanged release checkout**, after acquiring the public files, reconstruct the older engine in a new temporary subdirectory under `work/`. Only those temporary files are patched. The module loader finds dependencies in the parent checkout. These commands use a POSIX shell and Git.
+For the Netflix and AT&T transfer pair the code delta is preserved, including the subsequent shared-date fix. For the later travel round compare [the initial run on the v2.0.0 tag](measurements/travel-first.json) with `node research/travel.ts work/blind` on the current checkout. From the **unchanged release checkout**, after acquiring the public files, reconstruct the older engine in a new temporary subdirectory under `work/`. Only those temporary files are patched. The module loader finds dependencies in the parent checkout. These commands use a POSIX shell and Git.
 
 ```sh
 set -e

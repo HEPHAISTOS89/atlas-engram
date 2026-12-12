@@ -45,6 +45,7 @@ Use `npm run dev` instead of `npm start` for editing. Do not open `index.html` a
 | [Chronology](docs/measurements/chronology.json) | 0 future citations in 1,728 cutoff combinations | Controlled six-record scenario; not a universal guarantee. |
 | [Extraction](docs/measurements/frozen-first.json) | 25/30 targets on the first Amazon/Nike pass | Five conflicts; 30/30 only [after repair](docs/measurements/frozen.json). |
 | [Additional PDFs](docs/measurements/release-first.json) | 0/27 initially, [27/27](docs/measurements/release.json) after repair | Netflix and AT&T. [Reproduce the million-fold unit error](docs/reproduce.md#replay-the-last-failure). |
+| [Travel sector](docs/measurements/travel-first.json) | 10/12 on published v2.0.0; two conflicts | [12/12 after repair](docs/measurements/travel.json). [Try a separate two-company import](research/travel.atlas.json). |
 | [Contradictions](docs/measurements/evidence.json) | 36/122 labeled contradictions found | The classifier misses most contradictions. Leads require inspection. |
 | [Queue recovery](docs/measurements/load.json) | 3 of 3 interrupted jobs recovered; no duplicate accepted stage | Local, single-host fault injection; not cross-region availability. |
 

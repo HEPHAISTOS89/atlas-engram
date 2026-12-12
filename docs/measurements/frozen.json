@@ -1,6 +1,6 @@
 {
   "engine": {
-    "digest": "100240ee85eec487c5fd706753af2cb1e089b4076e009653f21323aa5bc23e2f",
+    "digest": "147be663b961cdae6ae9db56681d62bdbbaf5108431669ae98bb264a0fa2e723",
     "files": {
       "mcp/ask.ts": "e1ab09105a3d1db89911125bdd056a461bcede5b62062e01cbe268fad0a417f2",
       "mcp/client.ts": "0f6470cb0147cdb793e6202ef10ae1541a7e748381d7ff59611b75b19e8599f5",
@@ -25,7 +25,7 @@
       "src/engine/intake/language.ts": "bab8ea23e026d9ae02e06ad7d53da312436c2dc5e82377122799ff7192cd755f",
       "src/engine/intake/measure.ts": "6bcfd17f9b4e7942e099a8c2399c838a6882182c79bc1df7fbab3272ac706868",
       "src/engine/intake/statements.ts": "71a8e6ee6c23311270c9319eef6ee339808604501a7b43a79dd95a7d9290d57b",
-      "src/engine/intake/tables.ts": "9f12b49a16fbf2e5b096f57bf17fe1ec36b55e42b0ba4a6431e49c998ab9966d",
+      "src/engine/intake/tables.ts": "e4728775b8a0d031109e0da6515b71980819738b131ae8c3eb58fb57bfb57afa",
       "src/engine/investigate.ts": "d8c033700d72d76a4408608d7596f9ccb86b41be7dabe0a43d9d6032c2731579",
       "src/engine/library.ts": "df64afe4fe835d8edf9c90568ff86cdba630d5029c98116b0e71e9c4587237f6",
       "src/engine/model.ts": "91bde4f1d86577b24ffefee8b2e016be4ccd12a632bb3c18c2d50f146eeb9643",
@@ -37,7 +37,7 @@
       "src/engine/worlds.ts": "b63274d8c3e84af3fbef598a5a3294ff453dc5b21caf3d33b0abc280b7b69874"
     }
   },
-  "elapsedMs": 1747.8492079999999,
+  "elapsedMs": 1820.1484169999999,
   "total": 30,
   "passed": 30,
   "cases": [
@@ -46,7 +46,7 @@
       "sha256": "63196177ef83756ddfaff5aacda547f0eabac4669c0f6144bcee8401cd8cfbfc",
       "file": "amazon.pdf",
       "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf",
-      "elapsedMs": 1230.478708,
+      "elapsedMs": 1309.7494580000002,
       "pages": 1,
       "revision": "8209a2376f91a7286ad1adcd523b733ddd09d445e7da833422c01ba0f5532ed0",
       "indexed": 3918,
@@ -282,7 +282,7 @@
       "sha256": "89c8c9ddcf7600fcbb17486b43e28108bec7daf7d7ea564a474e14f2cde068e2",
       "file": "nike.html",
       "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-25-000047/nke-20250531.htm",
-      "elapsedMs": 510.18170899999996,
+      "elapsedMs": 504.78579200000013,
       "pages": 1,
       "revision": "4215ae45f7e83e342ff65a7941a9c6b784bd7fcc3dc61649897348f7c8f58d70",
       "indexed": 2351,

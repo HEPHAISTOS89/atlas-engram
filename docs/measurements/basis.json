@@ -1,6 +1,6 @@
 {
   "engine": {
-    "digest": "100240ee85eec487c5fd706753af2cb1e089b4076e009653f21323aa5bc23e2f",
+    "digest": "147be663b961cdae6ae9db56681d62bdbbaf5108431669ae98bb264a0fa2e723",
     "files": {
       "mcp/ask.ts": "e1ab09105a3d1db89911125bdd056a461bcede5b62062e01cbe268fad0a417f2",
       "mcp/client.ts": "0f6470cb0147cdb793e6202ef10ae1541a7e748381d7ff59611b75b19e8599f5",
@@ -25,7 +25,7 @@
       "src/engine/intake/language.ts": "bab8ea23e026d9ae02e06ad7d53da312436c2dc5e82377122799ff7192cd755f",
       "src/engine/intake/measure.ts": "6bcfd17f9b4e7942e099a8c2399c838a6882182c79bc1df7fbab3272ac706868",
       "src/engine/intake/statements.ts": "71a8e6ee6c23311270c9319eef6ee339808604501a7b43a79dd95a7d9290d57b",
-      "src/engine/intake/tables.ts": "9f12b49a16fbf2e5b096f57bf17fe1ec36b55e42b0ba4a6431e49c998ab9966d",
+      "src/engine/intake/tables.ts": "e4728775b8a0d031109e0da6515b71980819738b131ae8c3eb58fb57bfb57afa",
       "src/engine/investigate.ts": "d8c033700d72d76a4408608d7596f9ccb86b41be7dabe0a43d9d6032c2731579",
       "src/engine/library.ts": "df64afe4fe835d8edf9c90568ff86cdba630d5029c98116b0e71e9c4587237f6",
       "src/engine/model.ts": "91bde4f1d86577b24ffefee8b2e016be4ccd12a632bb3c18c2d50f146eeb9643",
@@ -37,7 +37,7 @@
       "src/engine/worlds.ts": "b63274d8c3e84af3fbef598a5a3294ff453dc5b21caf3d33b0abc280b7b69874"
     }
   },
-  "elapsedMs": 789.2825,
+  "elapsedMs": 793.066375,
   "total": 15,
   "passed": 15,
   "cases": [
@@ -46,7 +46,7 @@
       "sha256": "ed6b05ffe54922bc67f4712b761c8986e3d7d199e40a5e692f57c7ddbf85c61d",
       "file": "ko.html",
       "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-010047/ko-20251231.htm",
-      "elapsedMs": 783.963166,
+      "elapsedMs": 788.983,
       "pages": 1,
       "revision": "8bd30f1ac67b7bae2ab92f5dab58a1bf407787ab160f1db796f992db3ce1b918",
       "indexed": 3293,

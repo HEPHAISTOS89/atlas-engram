@@ -75,7 +75,7 @@ index 6f97ca9..9fddff0 100644
        return { start, end: i, units, scale, periods: years.map((y) => 'FY' + y) }
      // Same two quarter end dates twice, first on their own then YTD.
 diff --git a/src/engine/intake/tables.ts b/src/engine/intake/tables.ts
-index e30adc3..f2b3ab4 100644
+index e30adc3..4eb2bff 100644
 --- a/src/engine/intake/tables.ts
 +++ b/src/engine/intake/tables.ts
 @@ -270,7 +270,8 @@ export function statement(
@@ -88,17 +88,26 @@ index e30adc3..f2b3ab4 100644
      if (!note) continue
      const marker = note.match(tableMarker)
      if (marker) {
-@@ -303,6 +304,9 @@ export function statement(
+@@ -301,8 +302,18 @@ export function statement(
+       segmentCaption = /\b(?:segments?|divisions?|business units?|geographic)\b/i.test(note)
+       break
      }
++    if (/^(?:12|twelve) months ended$/i.test(note)) continue
      if (alternative.test(note) || /\b(?:months?|weeks?|quarters?|YTD)\b/i.test(note)) return
      if (/^(?:fiscal )?years? ended\b/i.test(note)) continue
-+    // A distinct interim heading between the date row and denomination
-+    // is common in PDF text layers. Only tolerate repeated matching dates.
-+    if (/^([a-z]{3,9}\.? \d{1,2},?) \1$/i.test(note)) continue
++    // A single shared date or the same date twice may separate the
++    // years from both their duration and their unit. Neither starts a
++    // new table. Keep scanning: the next line can also disqualify it.
++    if (
++      /^((?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s+(?:0?[1-9]|[12]\d|3[01]),?)(?:\s+\1)?$/i.test(
++        note,
++      )
++    )
++      continue
      const inherited = scaleOf(note)
      if (inherited && (inherited.power || /^[A-Z]{3}$/.test(inherited.unit))) {
        const compatible = combineScale(scale, inherited)
-@@ -367,6 +371,11 @@ export function statement(
+@@ -367,6 +378,11 @@ export function statement(
        }
        continue
      }
@@ -110,7 +119,7 @@ index e30adc3..f2b3ab4 100644
      // A statement may show currency only on its first or final line (e.g.
      // "Balance, beginning of period"). Require full row/column alignment.
      const cells = row.cells.map((cell) => quantity(cell, dimensionless, true))
-@@ -386,7 +395,9 @@ export function statement(
+@@ -386,7 +402,9 @@ export function statement(
      if (layout && context.entity && !row.metric) {
        const beneficiary = row.label.match(/^net (?:earnings|income) attributable to (.{1,80})$/i)?.[1]
        if (beneficiary && entityOf(beneficiary)?.toLowerCase() === context.entity.toLowerCase())
@@ -121,7 +130,7 @@ index e30adc3..f2b3ab4 100644
      }
      if (!row.metric) continue
      // Grouped statements repeat a metric under different segment headings.
-@@ -405,11 +416,15 @@ export function statement(
+@@ -405,11 +423,15 @@ export function statement(
      if (!compatible) return
      scale = compatible
    }
