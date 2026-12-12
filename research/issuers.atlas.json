@@ -1,0 +1,171 @@
+{
+  "sources": [
+    {
+      "title": "Apple · FY2020 · 10-K · US GAAP",
+      "entity": "Apple",
+      "known": "2020-10-30",
+      "valid": "2020-09-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/0000320193-20-000096-index.html",
+      "unit": "USD millions",
+      "text": "Metric,2020\nTotal revenue,274515\nResearch and development,18752\nNet income,57411",
+      "format": "CSV"
+    },
+    {
+      "title": "Apple · FY2021 · 10-K · US GAAP",
+      "entity": "Apple",
+      "known": "2021-10-29",
+      "valid": "2021-09-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/0000320193-21-000105-index.html",
+      "unit": "USD millions",
+      "text": "Metric,2021\nTotal revenue,365817\nResearch and development,21914\nNet income,94680",
+      "format": "CSV"
+    },
+    {
+      "title": "Apple · FY2022 · 10-K · US GAAP",
+      "entity": "Apple",
+      "known": "2022-10-28",
+      "valid": "2022-09-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/0000320193-22-000108-index.html",
+      "unit": "USD millions",
+      "text": "Metric,2022\nTotal revenue,394328\nResearch and development,26251\nNet income,99803",
+      "format": "CSV"
+    },
+    {
+      "title": "Apple · FY2023 · 10-K · US GAAP",
+      "entity": "Apple",
+      "known": "2023-11-03",
+      "valid": "2023-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/0000320193-23-000106-index.html",
+      "unit": "USD millions",
+      "text": "Metric,2023\nTotal revenue,383285\nResearch and development,29915\nNet income,96995",
+      "format": "CSV"
+    },
+    {
+      "title": "Apple · FY2024 · 10-K · US GAAP",
+      "entity": "Apple",
+      "known": "2024-11-01",
+      "valid": "2024-09-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/0000320193-24-000123-index.html",
+      "unit": "USD millions",
+      "text": "Metric,2024\nTotal revenue,391035\nResearch and development,31370\nNet income,93736",
+      "format": "CSV"
+    },
+    {
+      "title": "Apple · FY2025 · 10-K · US GAAP",
+      "entity": "Apple",
+      "known": "2025-10-31",
+      "valid": "2025-09-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-index.html",
+      "unit": "USD millions",
+      "text": "Metric,2025\nTotal revenue,416161\nResearch and development,34550\nNet income,112010",
+      "format": "CSV"
+    },
+    {
+      "title": "Apple · FY2025 · 10-K · Item 7 · Operating Expenses",
+      "entity": "Apple",
+      "known": "2025-10-31",
+      "valid": "2025-09-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "text": "The growth in R&D expense during 2025 compared to 2024 was primarily driven by increases in headcount-related expenses and infrastructure-related costs.",
+      "format": "Text"
+    },
+    {
+      "title": "Alphabet · FY2022 · 10-K · Income p. 48",
+      "entity": "Alphabet",
+      "known": "2023-02-03",
+      "valid": "2022-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+      "unit": "USD millions",
+      "text": "Metric,2022,2021,2020\nTotal revenue,282836,257637,182527\nResearch and development,39500,31562,27573\nNet income,59972,76033,40269",
+      "format": "CSV"
+    },
+    {
+      "title": "Alphabet · FY2025 · 10-K · Income p. 49",
+      "entity": "Alphabet",
+      "known": "2026-02-05",
+      "valid": "2025-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "unit": "USD millions",
+      "text": "Metric,2025,2024,2023\nTotal revenue,402836,350018,307394\nResearch and development,61087,49326,45427\nNet income,132170,100118,73795",
+      "format": "CSV"
+    },
+    {
+      "title": "Alphabet · Q4 FY2025 · Earnings call · CFO · Q4 costs",
+      "entity": "Alphabet",
+      "known": "2026-02-04",
+      "valid": "2025-12-31",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx",
+      "text": "R&D expense increased by 42%, driven by compensation and depreciation.",
+      "format": "Text"
+    },
+    {
+      "title": "Microsoft · FY2020 · Annual report · Income",
+      "entity": "Microsoft",
+      "known": "2020-07-30",
+      "valid": "2020-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar20/index.html",
+      "unit": "USD millions",
+      "text": "Metric,2020\nTotal revenue,143015\nResearch and development,19269\nNet income,44281",
+      "format": "CSV"
+    },
+    {
+      "title": "Microsoft · FY2021 · Annual report · Income",
+      "entity": "Microsoft",
+      "known": "2021-07-29",
+      "valid": "2021-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar21/index.html",
+      "unit": "USD millions",
+      "text": "Metric,2021\nTotal revenue,168088\nResearch and development,20716\nNet income,61271",
+      "format": "CSV"
+    },
+    {
+      "title": "Microsoft · FY2022 · Annual report · Income",
+      "entity": "Microsoft",
+      "known": "2022-07-28",
+      "valid": "2022-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar22/index.html",
+      "unit": "USD millions",
+      "text": "Metric,2022\nTotal revenue,198270\nResearch and development,24512\nNet income,72738",
+      "format": "CSV"
+    },
+    {
+      "title": "Microsoft · FY2023 · Annual report · Income",
+      "entity": "Microsoft",
+      "known": "2023-07-27",
+      "valid": "2023-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar23/index.html",
+      "unit": "USD millions",
+      "text": "Metric,2023\nTotal revenue,211915\nResearch and development,27195\nNet income,72361",
+      "format": "CSV"
+    },
+    {
+      "title": "Microsoft · FY2024 · Annual report · Income",
+      "entity": "Microsoft",
+      "known": "2024-07-30",
+      "valid": "2024-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar24/index.html",
+      "unit": "USD millions",
+      "text": "Metric,2024\nTotal revenue,245122\nResearch and development,29510\nNet income,88136",
+      "format": "CSV"
+    },
+    {
+      "title": "Microsoft · FY2025 · Annual report · Income",
+      "entity": "Microsoft",
+      "known": "2025-07-30",
+      "valid": "2025-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html",
+      "unit": "USD millions",
+      "text": "Metric,2025\nTotal revenue,281724\nResearch and development,32488\nNet income,101832",
+      "format": "CSV"
+    },
+    {
+      "title": "Microsoft · FY2025 · Annual report · Operating expenses (excerpt)",
+      "entity": "Microsoft",
+      "known": "2025-07-30",
+      "valid": "2025-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html",
+      "text": "Research and development expenses increased $3.0 billion or 10% driven by investments in cloud and AI engineering and Gaming",
+      "format": "Text"
+    }
+  ]
+}

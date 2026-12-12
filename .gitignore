@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.taste-skill/
+work/
+test-results/
+playwright-report/
+.DS_Store
+*.tsbuildinfo
+.env*
+*.sqlite*
+*.db-wal
+*.db-shm
+*.gguf
+*.log
+
+__pycache__/
+*.pyc
+# Retained locally from the earlier prototype; not release evidence.
+/docs/bench-node24.json
+/docs/measurements/film.json

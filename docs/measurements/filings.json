@@ -1,0 +1,455 @@
+{
+  "revision": "d5395001832d7f07229a466193df34386ca0c49d6c3d37a1a1b47593e8558bda",
+  "pages": 4,
+  "documents": 10,
+  "entries": 21749,
+  "verified": 29,
+  "total": 29,
+  "checked": [
+    {
+      "file": "intu.html",
+      "hash": "dab44aa878301020182c0cc0a47af9a3fd84810dcf8e2a91ed555543e4471708",
+      "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-25-000035/intu-20250731.htm",
+      "rows": [
+        {
+          "label": "Intuit · Revenue FY2025",
+          "expected": 18831000000,
+          "value": 18831000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1077 · FY2025 (header 1071–1073, units 1073) · currency line 1075"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · Revenue FY2024",
+          "expected": 16285000000,
+          "value": 16285000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1077 · FY2024 (header 1071–1073, units 1073) · currency line 1075"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · Revenue FY2023",
+          "expected": 14368000000,
+          "value": 14368000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1077 · FY2023 (header 1071–1073, units 1073) · currency line 1075"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · R&D FY2025",
+          "expected": 2928000000,
+          "value": 2928000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1084 · FY2025 (header 1071–1073, units 1073) · currency line 1075"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · R&D FY2024",
+          "expected": 2754000000,
+          "value": 2754000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1084 · FY2024 (header 1071–1073, units 1073) · currency line 1075"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · R&D FY2023",
+          "expected": 2539000000,
+          "value": 2539000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1084 · FY2023 (header 1071–1073, units 1073) · currency line 1075"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · Operating income FY2025",
+          "expected": 4923000000,
+          "value": 4923000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1089 · FY2025 (header 1071–1073, units 1073) · currency line 1075"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · Operating income FY2024",
+          "expected": 3630000000,
+          "value": 3630000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1089 · FY2024 (header 1071–1073, units 1073) · currency line 1075"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · Operating income FY2023",
+          "expected": 3141000000,
+          "value": 3141000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1089 · FY2023 (header 1071–1073, units 1073) · currency line 1075"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · Net income FY2025",
+          "expected": 3869000000,
+          "value": 3869000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1094 · FY2025 (header 1071–1073, units 1073)"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · Net income FY2024",
+          "expected": 2963000000,
+          "value": 2963000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1094 · FY2024 (header 1071–1073, units 1073)"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Intuit · Net income FY2023",
+          "expected": 2384000000,
+          "value": 2384000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Line 1094 · FY2023 (header 1071–1073, units 1073)"
+          ],
+          "roundedContexts": 0
+        }
+      ],
+      "entries": 2737,
+      "correct": 12
+    },
+    {
+      "file": "sbux.pdf",
+      "hash": "21ce02a4112879d7f81689bcbada42240892b6fb71b88fdd7466b325cdc43157",
+      "url": "https://s203.q4cdn.com/326826266/files/doc_financials/2025/q4/SBUX-9-28-2025-10-K-FINAL.pdf",
+      "rows": [
+        {
+          "label": "Starbucks · Revenue FY2025",
+          "expected": 37184400000,
+          "value": 37184400000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 46 · Line 13 · FY2025 (header 3–8, units 4) · currency line 10"
+          ],
+          "roundedContexts": 2
+        },
+        {
+          "label": "Starbucks · Revenue FY2024",
+          "expected": 36176200000,
+          "value": 36176200000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 46 · Line 13 · FY2024 (header 3–8, units 4) · currency line 10"
+          ],
+          "roundedContexts": 2
+        },
+        {
+          "label": "Starbucks · Revenue FY2023",
+          "expected": 35975600000,
+          "value": 35975600000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 46 · Line 13 · FY2023 (header 3–8, units 4) · currency line 10"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Starbucks · Operating income FY2025",
+          "expected": 2936600000,
+          "value": 2936600000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 46 · Line 23 · FY2025 (header 3–8, units 4) · currency line 10"
+          ],
+          "roundedContexts": 1
+        },
+        {
+          "label": "Starbucks · Operating income FY2024",
+          "expected": 5408800000,
+          "value": 5408800000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 46 · Line 23 · FY2024 (header 3–8, units 4) · currency line 10"
+          ],
+          "roundedContexts": 1
+        },
+        {
+          "label": "Starbucks · Operating income FY2023",
+          "expected": 5870800000,
+          "value": 5870800000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 46 · Line 23 · FY2023 (header 3–8, units 4) · currency line 10"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Starbucks · Net income FY2025",
+          "expected": 1856400000,
+          "value": 1856400000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 46 · Line 30 · FY2025 (header 3–8, units 4)"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Starbucks · Net income FY2024",
+          "expected": 3760900000,
+          "value": 3760900000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 46 · Line 30 · FY2024 (header 3–8, units 4)"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Starbucks · Net income FY2023",
+          "expected": 4124500000,
+          "value": 4124500000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 46 · Line 30 · FY2023 (header 3–8, units 4)"
+          ],
+          "roundedContexts": 0
+        }
+      ],
+      "entries": 4578,
+      "correct": 9
+    },
+    {
+      "file": "adbe.pdf",
+      "hash": "5b35a9b93845d766c4a656bdbf88747c485509c3a034e00b384aff5d15b36d99",
+      "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-10q-q225-final.pdf",
+      "rows": [
+        {
+          "label": "Adobe · Revenue Q2 FY2025",
+          "expected": 5873000000,
+          "value": 5873000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 4 · Line 15 · Q2 FY2025 (header 2–10, units 3) · currency line 12"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Adobe · Revenue Q2 FY2024",
+          "expected": 5309000000,
+          "value": 5309000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 4 · Line 15 · Q2 FY2024 (header 2–10, units 3) · currency line 12"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Adobe · R&D Q2 FY2025",
+          "expected": 1082000000,
+          "value": 1082000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 4 · Line 23 · Q2 FY2025 (header 2–10, units 3) · currency line 12"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Adobe · R&D Q2 FY2024",
+          "expected": 984000000,
+          "value": 984000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 4 · Line 23 · Q2 FY2024 (header 2–10, units 3) · currency line 12"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Adobe · Operating income Q2 FY2025",
+          "expected": 2109000000,
+          "value": 2109000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 4 · Line 29 · Q2 FY2025 (header 2–10, units 3) · currency line 12"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Adobe · Operating income Q2 FY2024",
+          "expected": 1885000000,
+          "value": 1885000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 4 · Line 29 · Q2 FY2024 (header 2–10, units 3) · currency line 12"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Adobe · Net income Q2 FY2025",
+          "expected": 1691000000,
+          "value": 1691000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 4 · Line 37 · Q2 FY2025 (header 2–10, units 3)"
+          ],
+          "roundedContexts": 0
+        },
+        {
+          "label": "Adobe · Net income Q2 FY2024",
+          "expected": 1573000000,
+          "value": 1573000000,
+          "unit": "USD",
+          "verified": true,
+          "locators": [
+            "Page 4 · Line 37 · Q2 FY2024 (header 2–10, units 3)"
+          ],
+          "roundedContexts": 0
+        }
+      ],
+      "entries": 2444,
+      "correct": 8
+    }
+  ],
+  "runs": [
+    {
+      "question": "Compare Intuit and Starbucks revenue growth from 2023 to 2025.",
+      "answer": "Intuit · FY2023 → FY2025 — Revenue 31.0621%. Starbucks · FY2023 → FY2025 — Revenue 3.3601%.",
+      "status": "Derived",
+      "citations": [
+        {
+          "title": "Intuit · FY2025 · 10-K",
+          "locator": "Line 1077 · FY2023 (header 1071–1073, units 1073) · currency line 1075"
+        },
+        {
+          "title": "Intuit · FY2025 · 10-K",
+          "locator": "Line 1077 · FY2025 (header 1071–1073, units 1073) · currency line 1075"
+        },
+        {
+          "title": "Starbucks · FY2025 · 10-K",
+          "locator": "Page 46 · Line 13 · FY2023 (header 3–8, units 4) · currency line 10"
+        },
+        {
+          "title": "Starbucks · FY2025 · 10-K",
+          "locator": "Page 46 · Line 13 · FY2025 (header 3–8, units 4) · currency line 10"
+        }
+      ]
+    },
+    {
+      "question": "Did Adobe R&D outpace revenue from Q2 FY2024 to Q2 FY2025?",
+      "answer": "Adobe · Q2 FY2024 → Q2 FY2025 — R&D 9.9593% vs. Revenue 10.6235%. Revenue had the higher rate by 0.6641 pp.",
+      "status": "Derived",
+      "citations": [
+        {
+          "title": "Adobe · Q2 FY2025 · 10-Q",
+          "locator": "Page 4 · Line 23 · Q2 FY2024 (header 2–10, units 3) · currency line 12"
+        },
+        {
+          "title": "Adobe · Q2 FY2025 · 10-Q",
+          "locator": "Page 4 · Line 23 · Q2 FY2025 (header 2–10, units 3) · currency line 12"
+        },
+        {
+          "title": "Adobe · Q2 FY2025 · 10-Q",
+          "locator": "Page 4 · Line 15 · Q2 FY2024 (header 2–10, units 3) · currency line 12"
+        },
+        {
+          "title": "Adobe · Q2 FY2025 · 10-Q",
+          "locator": "Page 4 · Line 15 · Q2 FY2025 (header 2–10, units 3) · currency line 12"
+        }
+      ]
+    },
+    {
+      "question": "Did Starbucks research spending grow faster than sales from 2023 to 2025?",
+      "answer": "Missing: Starbucks · R&D FY2023; Starbucks · R&D FY2025.",
+      "status": "Unknown",
+      "citations": [
+        {
+          "title": "Starbucks · FY2025 · 10-K",
+          "locator": "Page 46 · Line 13 · FY2023 (header 3–8, units 4) · currency line 10"
+        },
+        {
+          "title": "Starbucks · FY2025 · 10-K",
+          "locator": "Page 46 · Line 13 · FY2025 (header 3–8, units 4) · currency line 10"
+        }
+      ]
+    },
+    {
+      "question": "Compare Intuit and Microsoft research and development growth from 2023 to 2025.",
+      "answer": "Intuit · FY2023 → FY2025 — R&D 15.321%. Microsoft · FY2023 → FY2025 — R&D 19.4631%.",
+      "status": "Derived",
+      "citations": [
+        {
+          "title": "Intuit · FY2025 · 10-K",
+          "locator": "Line 1084 · FY2023 (header 1071–1073, units 1073) · currency line 1075"
+        },
+        {
+          "title": "Intuit · FY2025 · 10-K",
+          "locator": "Line 1084 · FY2025 (header 1071–1073, units 1073) · currency line 1075"
+        },
+        {
+          "title": "Microsoft · Annual report FY2023",
+          "locator": "Line 706 · FY2023 (header 696, units 695) · currency line 698"
+        },
+        {
+          "title": "Microsoft · Annual report FY2024",
+          "locator": "Line 674 · FY2023 (header 664, units 663) · currency line 666"
+        },
+        {
+          "title": "Microsoft · Annual report FY2025",
+          "locator": "Line 577 · FY2023 (header 567, units 566) · currency line 569"
+        },
+        {
+          "title": "Microsoft · Annual report FY2025",
+          "locator": "Line 577 · FY2025 (header 567, units 566) · currency line 569"
+        }
+      ]
+    }
+  ],
+  "ms": {
+    "flatten": 1248.2264579999999,
+    "mcp": 367.60858400000006,
+    "verificationAndQuestions": 2197.7920409999997
+  }
+}

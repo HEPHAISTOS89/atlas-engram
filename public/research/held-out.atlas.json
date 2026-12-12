@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "title": "Alaska Air Group · FY2021 10-K · 0000766421-22-000009",
+      "valid": "2021-12-31",
+      "known": "2022-02-11",
+      "owners": [
+        "Financial reporting"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642122000009/0000766421-22-000009-index.html",
+      "text": "Net income 2021: 478000000 USD\nOperating income 2021: 685000000 USD\nIncome tax expense 2021: 151000000 USD\nCash from operations 2021: 1030000000 USD",
+      "format": "Text"
+    },
+    {
+      "title": "Alaska Air Group · FY2022 10-K · 0000766421-23-000009",
+      "valid": "2022-12-31",
+      "known": "2023-02-13",
+      "owners": [
+        "Financial reporting"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642123000009/0000766421-23-000009-index.html",
+      "text": "Net income 2022: 58000000 USD\nOperating income 2022: 70000000 USD\nIncome tax expense 2022: 21000000 USD\nCash from operations 2022: 1418000000 USD",
+      "format": "Text"
+    },
+    {
+      "title": "Alaska Air Group · FY2023 10-K · 0000766421-24-000012",
+      "valid": "2023-12-31",
+      "known": "2024-02-14",
+      "owners": [
+        "Financial reporting"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642124000012/0000766421-24-000012-index.html",
+      "text": "Net income 2023: 235000000 USD\nOperating income 2023: 394000000 USD\nIncome tax expense 2023: 88000000 USD\nCash from operations 2023: 1050000000 USD",
+      "format": "Text"
+    },
+    {
+      "title": "Alaska Air Group · FY2024 10-K · 0000766421-25-000009",
+      "valid": "2024-12-31",
+      "known": "2025-02-14",
+      "owners": [
+        "Financial reporting"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642125000009/0000766421-25-000009-index.html",
+      "text": "Net income 2024: 395000000 USD\nOperating income 2024: 570000000 USD\nIncome tax expense 2024: 150000000 USD\nCash from operations 2024: 1464000000 USD",
+      "format": "Text"
+    },
+    {
+      "title": "Alaska Air Group · FY2025 10-K · 0000766421-26-000010",
+      "valid": "2025-12-31",
+      "known": "2026-02-12",
+      "owners": [
+        "Financial reporting"
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000010/0000766421-26-000010-index.html",
+      "text": "Net income 2025: 100000000 USD\nOperating income 2025: 303000000 USD\nIncome tax expense 2025: 46000000 USD\nCash from operations 2025: 1249000000 USD",
+      "format": "Text"
+    }
+  ]
+}

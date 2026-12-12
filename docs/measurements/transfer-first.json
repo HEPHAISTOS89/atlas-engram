@@ -1,0 +1,372 @@
+{
+  "engine": {
+    "digest": "e0f15401338d1b55d4f5d5cbda7d13429c6876c76a32ba673fa8709492345839",
+    "files": {
+      "mcp/ask.ts": "f754483022be0f2cd5e2087888dd19dc97e92de17b1f088a405686a295cc2821",
+      "mcp/client.ts": "c11ea82b80f3372d531502714ccc5da7ce2275fffb9b317349a57d0350a06fb5",
+      "mcp/source.mjs": "c8d40b9eec9ef4904d1048c82c026fea6a9059836a207490ad2ea05bbdb083d3",
+      "mcp/stress.ts": "2ccb95fb1548362381d118f8f114ba5858a2138919c046bf16e38a7180cf2ff4",
+      "src/engine/analysis/attribution.ts": "7c6afc935a86573569a83937b91ab2a74bd28dd8b81ffb3bea15c770c05b43b6",
+      "src/engine/analysis/catalog.ts": "a2db489b9702e35a3138db994f7d3c68c8055bca45d3d2a13dcb7aa295057a75",
+      "src/engine/analysis/compare.ts": "d593e9188ed1257401eed86605a915005f8866ad0238a8a70880d3676d3d7fc0",
+      "src/engine/analysis/paths.ts": "6e17ba5f15f0174ea91df0c43bdce4dae10ca4bef389cb3a1266b6d103c4489e",
+      "src/engine/analysis/request.ts": "f7c9a30c15a5bd107b5463d894ec49fc68527520074d8f2e6cef248d4e532efc",
+      "src/engine/analysis/results.ts": "968e23488252834e9e0ad79480dfa2851f948d4cf596a0ed3ad2c3179719c67b",
+      "src/engine/analysis/route.ts": "6e310f1317044171586e0392e9a8fe85a6239162e57d7899a3fddb009b38a961",
+      "src/engine/archive.ts": "72f094ca34e5d9947c9a76a0fe7863a5eda9c0f7638597ddf9b87c8be590fc9c",
+      "src/engine/collection.ts": "a087d4710ed8002d2ac317e20aecdaed6dfc62d8f02b37965b54187182c1be34",
+      "src/engine/enterprise.ts": "48bc3d0ae5d74fccc105334f3397b7ea2c1b943b9d4136bca9a76e306193647a",
+      "src/engine/evidence.ts": "5a2d10909cd84b9e7dcfec6402496b9af826967173f16853a2d46f45b1d5745c",
+      "src/engine/experiments.ts": "21d7b02f1049f78ec8bb172134a3a3176fe26398adacd61941b9485f72f4155e",
+      "src/engine/html.ts": "4db1300ca06a9d69526c881f0f4fbde80af84b02a5293951ef9703e2fe9d831f",
+      "src/engine/ingest.ts": "fe3ea17d19c2e3813ce91ad50d133c01a729f8e50cc9541c1b167facdceb1c4a",
+      "src/engine/intake/language.ts": "15dad9681fb9767866c5d62f70c6ccfabe9fd7d1ce6c53d535ac7be9f3c40227",
+      "src/engine/intake/measure.ts": "cdc16adc5222cb2a57c7a1ba69ea1d8f422d2e7dcbe00520939af6e4fa5e2cb8",
+      "src/engine/intake/statements.ts": "75dc96c24351b8a2740f0a9d583325cb12d7ebb7101338b33463cde4968ba861",
+      "src/engine/intake/tables.ts": "b8c4b06644b1ea55eca13a40f5087402ac5ce4fe56fdbafeecbf6d08171ad312",
+      "src/engine/investigate.ts": "81a2c9c06c1835bec05d31921171944056a5a0e794c76a7ba3a841fdfe8684a9",
+      "src/engine/library.ts": "98698d24d6dcc6d633cb7ead1fc714b8e15994eb1132bbf9e9e80509dcb42cf9",
+      "src/engine/model.ts": "e43d7f2c80feda72428acdc1b03c110521d00f4ca9a7cac9d2dd54c6e4f25a89",
+      "src/engine/pdf.ts": "1e3e7f7c926a2bc4aeece2b92508ceef93e5a4f6b1e24954c18a092c094d74f9",
+      "src/engine/proofs.ts": "80b0f17ce5521e487f9159fd3c10196119867c07fe962e80f497e70222b06e25",
+      "src/engine/relations.ts": "75e10946c149a7e77637131f0f0bfd1c9956c01cd9f94a9d1a4428442a285c7b",
+      "src/engine/review.ts": "332a89caf95c80cb58515968038f393d80ee6b1aaad3dc7b741abf743e93c814",
+      "src/engine/search.ts": "a81be09b9632aa27cda3ad0d01748e7dd32d93126ff66ac0c5aedca477142f26",
+      "src/engine/worlds.ts": "b63274d8c3e84af3fbef598a5a3294ff453dc5b21caf3d33b0abc280b7b69874"
+    }
+  },
+  "elapsedMs": 1757.6673329999976,
+  "total": 24,
+  "passed": 0,
+  "cases": [
+    {
+      "entity": "Stryker",
+      "sha256": "455e5293d530ff8356c8ffdf891e42f7c47f0b1dd4e2cbb1bb7fb3b935980a7f",
+      "file": "syk.pdf",
+      "url": "https://s22.q4cdn.com/857738142/files/doc_financials/2025/q4/syk10k12312025.pdf",
+      "elapsedMs": 1531.433000000001,
+      "pages": 1,
+      "revision": "7f1537e2bc70c9b74885a222516c84e32ba1df47c906d1ba4b665c0be6a05ba7",
+      "indexed": 5331,
+      "checked": 12,
+      "passed": 0,
+      "wrongReported": 12,
+      "rows": [
+        {
+          "label": "Stryker · Revenue FY2025",
+          "expected": 25116000000,
+          "found": 25116,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 4 · FY2025 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Revenue FY2024",
+          "expected": 22595000000,
+          "found": 22595,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 4 · FY2024 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Revenue FY2023",
+          "expected": 20498000000,
+          "found": 20498,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 4 · FY2023 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Gross profit FY2025",
+          "expected": 16065000000,
+          "found": 16065,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 6 · FY2025 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Gross profit FY2024",
+          "expected": 14440000000,
+          "found": 14440,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 6 · FY2024 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Gross profit FY2023",
+          "expected": 13058000000,
+          "found": 13058,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 6 · FY2023 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Operating income FY2025",
+          "expected": 4889000000,
+          "found": 4889,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 12 · FY2025 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Operating income FY2024",
+          "expected": 3689000000,
+          "found": 3689,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 12 · FY2024 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Operating income FY2023",
+          "expected": 3888000000,
+          "found": 3888,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 12 · FY2023 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Net income FY2025",
+          "expected": 3246000000,
+          "found": 3246,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 17 · FY2025 (header 3)",
+            "Page 29 · Line 27 · FY2025 (header 26)",
+            "Page 31 · Line 18 · FY2025 (header 3) · currency line 11",
+            "Page 32 · Line 5 · FY2025 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Net income FY2024",
+          "expected": 2993000000,
+          "found": 2993,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 17 · FY2024 (header 3)",
+            "Page 29 · Line 27 · FY2024 (header 26)",
+            "Page 31 · Line 18 · FY2024 (header 3) · currency line 11",
+            "Page 32 · Line 5 · FY2024 (header 3)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Stryker · Net income FY2023",
+          "expected": 3165000000,
+          "found": 3165,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 29 · Line 17 · FY2023 (header 3)",
+            "Page 29 · Line 27 · FY2023 (header 26)",
+            "Page 31 · Line 18 · FY2023 (header 3) · currency line 11",
+            "Page 32 · Line 5 · FY2023 (header 3)"
+          ],
+          "passed": false
+        }
+      ],
+      "queries": [
+        {
+          "question": "Did Stryker operating income outpace sales growth from 2023 to 2025?",
+          "status": "Derived",
+          "answer": "Stryker · FY2023 → FY2025 — Operating income 25.7459% vs. Revenue 22.529%. Operating income had the higher rate by 3.2169 pp.",
+          "refs": [
+            "Page 29 · Line 12 · FY2023 (header 3)",
+            "Page 29 · Line 12 · FY2025 (header 3)",
+            "Page 29 · Line 4 · FY2023 (header 3)",
+            "Page 29 · Line 4 · FY2025 (header 3)"
+          ]
+        },
+        {
+          "question": "How did Stryker net income grow from 2024 to 2025?",
+          "status": "Derived",
+          "answer": "Stryker · FY2024 → FY2025 — Net income 8.4531%.",
+          "refs": [
+            "Page 29 · Line 17 · FY2024 (header 3)",
+            "Page 29 · Line 27 · FY2024 (header 26)",
+            "Page 31 · Line 18 · FY2024 (header 3) · currency line 11",
+            "Page 32 · Line 5 · FY2024 (header 3)",
+            "Page 29 · Line 17 · FY2025 (header 3)",
+            "Page 29 · Line 27 · FY2025 (header 26)",
+            "Page 31 · Line 18 · FY2025 (header 3) · currency line 11",
+            "Page 32 · Line 5 · FY2025 (header 3)"
+          ]
+        },
+        {
+          "question": "Stryker revenue in 2029",
+          "status": "Unknown",
+          "answer": "Missing: Stryker · Revenue FY2029.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "entity": "Visa",
+      "sha256": "96b9abdfe1e9b0045de87d8d0b859ad1da5ff9d6ed92a96ea8d7aab53d7527c0",
+      "file": "visa.pdf",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2025/q4/Q4-2025-Earnings-Release_vF.pdf",
+      "elapsedMs": 168.7898329999989,
+      "pages": 1,
+      "revision": "1ecb69c92f30bce83eb363b65cfd19eb4c9d772c1c091f6d9864f03d5cda5b9c",
+      "indexed": 613,
+      "checked": 12,
+      "passed": 0,
+      "wrongReported": 3,
+      "rows": [
+        {
+          "label": "Visa · Revenue Q4 FY2025",
+          "expected": 10724000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Visa · Revenue Q4 FY2024",
+          "expected": 9617000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Visa · Revenue FY2025",
+          "expected": 40000000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Visa · Revenue FY2024",
+          "expected": 35926000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Visa · Operating income Q4 FY2025",
+          "expected": 6148000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Visa · Operating income Q4 FY2024",
+          "expected": 6349000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Visa · Operating income FY2025",
+          "expected": 23994000000,
+          "found": 200000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 3 · Line 36"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Visa · Operating income FY2024",
+          "expected": 23595000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Visa · Net income Q4 FY2025",
+          "expected": 5090000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Visa · Net income Q4 FY2024",
+          "expected": 5318000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Visa · Net income FY2025",
+          "expected": 20058000000,
+          "found": 20058,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 9 · Line 7 · FY2025 (header 4)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "Visa · Net income FY2024",
+          "expected": 19743000000,
+          "found": 19743,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 9 · Line 7 · FY2024 (header 4)"
+          ],
+          "passed": false
+        }
+      ],
+      "queries": [
+        {
+          "question": "How did Visa net income change from 2024 to 2025?",
+          "status": "Derived",
+          "answer": "Result: 1.5955%",
+          "refs": [
+            "Page 9 · Line 7 · FY2025 (header 4)",
+            "Page 9 · Line 7 · FY2024 (header 4)"
+          ]
+        },
+        {
+          "question": "What was Visa revenue growth from Q4 FY2024 to Q4 FY2025?",
+          "status": "Unknown",
+          "answer": "Missing: Visa · Revenue Q4 FY2024; Visa · Revenue Q4 FY2025.",
+          "refs": []
+        },
+        {
+          "question": "How much did Visa spend on R&D in 2025?",
+          "status": "Matches",
+          "answer": "Related passages, not a verified answer. Check the excerpts before drawing a conclusion.",
+          "refs": [
+            "Page 12 · Line 5",
+            "Page 12 · Line 31",
+            "Page 12 · Line 59",
+            "Page 13 · Line 4"
+          ]
+        }
+      ]
+    }
+  ]
+}

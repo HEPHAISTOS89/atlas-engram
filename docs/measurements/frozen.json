@@ -1,0 +1,492 @@
+{
+  "engine": {
+    "digest": "100240ee85eec487c5fd706753af2cb1e089b4076e009653f21323aa5bc23e2f",
+    "files": {
+      "mcp/ask.ts": "e1ab09105a3d1db89911125bdd056a461bcede5b62062e01cbe268fad0a417f2",
+      "mcp/client.ts": "0f6470cb0147cdb793e6202ef10ae1541a7e748381d7ff59611b75b19e8599f5",
+      "mcp/source.mjs": "649c1133c1e8d0390741cc8feee64e0f6ec6512ca7c88d1201d58e5ebeab35e7",
+      "mcp/stress.ts": "c46e269b76d8e7b646eeae8fb7b5b7c3dceead85dd5651925dd5a1491f18fe7a",
+      "src/engine/analysis/attribution.ts": "bf5aca168256e85b21b940911185f1966a57e5613cc2b0c1771a0cdb294f0360",
+      "src/engine/analysis/audit.ts": "ecabec4a0d6b2679a1d66e0696b1b27f1837721df6f835453a420a4d14c024ab",
+      "src/engine/analysis/catalog.ts": "68bd77e99bbf0f6df3b71986fdaa38f7c73ee1f41f2288d606b36c27269a43b6",
+      "src/engine/analysis/compare.ts": "f57a0bf57330c53929d47358f44d9b6cd80a567a6d2381f3249c7a75003c2c86",
+      "src/engine/analysis/links.ts": "0b973ca32e4503900286de40e78a8aefe0aaed926f277e7b33dae14afa181e5e",
+      "src/engine/analysis/paths.ts": "6cf82662bffc99d08d8f5707526ddb6134c88d0491dd5bcee812aa40dbd325cd",
+      "src/engine/analysis/request.ts": "f7c9a30c15a5bd107b5463d894ec49fc68527520074d8f2e6cef248d4e532efc",
+      "src/engine/analysis/results.ts": "968e23488252834e9e0ad79480dfa2851f948d4cf596a0ed3ad2c3179719c67b",
+      "src/engine/analysis/route.ts": "86f549f92d97aae7ec827774de95b4fb1894e5bd8772d6355f80a221dd35cc33",
+      "src/engine/archive.ts": "0aa0a1c1901ff7db2431be0c249cb3298bbfe3020865652b55f5be0f1246b3aa",
+      "src/engine/collection.ts": "a087d4710ed8002d2ac317e20aecdaed6dfc62d8f02b37965b54187182c1be34",
+      "src/engine/enterprise.ts": "f2ab1bc84f237201ec2753d06c77570a76fb4665621b2fafcfdbce9f3780e8d1",
+      "src/engine/evidence.ts": "f77e339596e68be6020a386a6382eac3311fc986d657fbd581b07421db21c789",
+      "src/engine/experiments.ts": "0b1d6dd1f947314f029ec27fe39ae00cd9e50dbca4eb56545b58351c30f8131d",
+      "src/engine/html.ts": "ab619526298d47db7a9e77fd8afd40834df0dd6930df0814f61e72612fd3af3c",
+      "src/engine/ingest.ts": "cc24e3bb463ed8fa9d399c3e42de678b62d355707a69e15f6cc7da02a6169bc0",
+      "src/engine/intake/language.ts": "bab8ea23e026d9ae02e06ad7d53da312436c2dc5e82377122799ff7192cd755f",
+      "src/engine/intake/measure.ts": "6bcfd17f9b4e7942e099a8c2399c838a6882182c79bc1df7fbab3272ac706868",
+      "src/engine/intake/statements.ts": "71a8e6ee6c23311270c9319eef6ee339808604501a7b43a79dd95a7d9290d57b",
+      "src/engine/intake/tables.ts": "9f12b49a16fbf2e5b096f57bf17fe1ec36b55e42b0ba4a6431e49c998ab9966d",
+      "src/engine/investigate.ts": "d8c033700d72d76a4408608d7596f9ccb86b41be7dabe0a43d9d6032c2731579",
+      "src/engine/library.ts": "df64afe4fe835d8edf9c90568ff86cdba630d5029c98116b0e71e9c4587237f6",
+      "src/engine/model.ts": "91bde4f1d86577b24ffefee8b2e016be4ccd12a632bb3c18c2d50f146eeb9643",
+      "src/engine/pdf.ts": "09fa7a246b1819076a3f1e115e6cc46e13705ea5903e4e7b7aa93b9009d43bb8",
+      "src/engine/proofs.ts": "7606bfc377d40613a967a9ca3b0189815352ecfdbdfff8db8c8033740ff3c2cb",
+      "src/engine/relations.ts": "65655fa20443bcb37a767aa46015581d46af2350d0fb4b95826272e26e6e6ebd",
+      "src/engine/review.ts": "332a89caf95c80cb58515968038f393d80ee6b1aaad3dc7b741abf743e93c814",
+      "src/engine/search.ts": "a81be09b9632aa27cda3ad0d01748e7dd32d93126ff66ac0c5aedca477142f26",
+      "src/engine/worlds.ts": "b63274d8c3e84af3fbef598a5a3294ff453dc5b21caf3d33b0abc280b7b69874"
+    }
+  },
+  "elapsedMs": 1747.8492079999999,
+  "total": 30,
+  "passed": 30,
+  "cases": [
+    {
+      "entity": "Amazon",
+      "sha256": "63196177ef83756ddfaff5aacda547f0eabac4669c0f6144bcee8401cd8cfbfc",
+      "file": "amazon.pdf",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf",
+      "elapsedMs": 1230.478708,
+      "pages": 1,
+      "revision": "8209a2376f91a7286ad1adcd523b733ddd09d445e7da833422c01ba0f5532ed0",
+      "indexed": 3918,
+      "checked": 15,
+      "passed": 15,
+      "wrongReported": 0,
+      "rows": [
+        {
+          "label": "Amazon · Revenue FY2023",
+          "expected": 574785000000,
+          "found": 574785000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 48 · Line 8 · FY2023 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 29 · FY2023 (header 15, units 13, scope 28: Consolidated)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Revenue FY2024",
+          "expected": 637959000000,
+          "found": 637959000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 48 · Line 8 · FY2024 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 29 · FY2024 (header 15, units 13, scope 28: Consolidated)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Revenue FY2025",
+          "expected": 716924000000,
+          "found": 716924000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 48 · Line 8 · FY2025 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 29 · FY2025 (header 15, units 13, scope 28: Consolidated)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Cost of sales FY2023",
+          "expected": 304739000000,
+          "found": 304739000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 48 · Line 10 · FY2023 (header 5, units 3) · currency line 6"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Cost of sales FY2024",
+          "expected": 326288000000,
+          "found": 326288000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 36 · Line 10 · FY2024 (header 8, units 6)",
+            "Page 48 · Line 10 · FY2024 (header 5, units 3) · currency line 6"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Cost of sales FY2025",
+          "expected": 356414000000,
+          "found": 356414000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 36 · Line 10 · FY2025 (header 8, units 6)",
+            "Page 48 · Line 10 · FY2025 (header 5, units 3) · currency line 6"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Operating expenses FY2023",
+          "expected": 537933000000,
+          "found": 537933000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 48 · Line 16 · FY2023 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 30 · FY2023 (header 15, units 13, scope 28: Consolidated) · currency line 17"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Operating expenses FY2024",
+          "expected": 569366000000,
+          "found": 569366000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 36 · Line 16 · FY2024 (header 8, units 6)",
+            "Page 48 · Line 16 · FY2024 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 30 · FY2024 (header 15, units 13, scope 28: Consolidated) · currency line 17"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Operating expenses FY2025",
+          "expected": 636949000000,
+          "found": 636949000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 36 · Line 16 · FY2025 (header 8, units 6)",
+            "Page 48 · Line 16 · FY2025 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 30 · FY2025 (header 15, units 13, scope 28: Consolidated) · currency line 17"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Operating income FY2023",
+          "expected": 36852000000,
+          "found": 36852000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 48 · Line 17 · FY2023 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 31 · FY2023 (header 15, units 13, scope 28: Consolidated) · currency line 17"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Operating income FY2024",
+          "expected": 68593000000,
+          "found": 68593000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 48 · Line 17 · FY2024 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 31 · FY2024 (header 15, units 13, scope 28: Consolidated) · currency line 17"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Operating income FY2025",
+          "expected": 79975000000,
+          "found": 79975000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 48 · Line 17 · FY2025 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 31 · FY2025 (header 15, units 13, scope 28: Consolidated) · currency line 17"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Net income FY2023",
+          "expected": 30425000000,
+          "found": 30425000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 47 · Line 9 · FY2023 (header 5, units 3) · currency line 7",
+            "Page 48 · Line 25 · FY2023 (header 5, units 3)",
+            "Page 49 · Line 6 · FY2023 (header 5, units 3)",
+            "Page 79 · Line 35 · FY2023 (header 15, units 13, scope 28: Consolidated)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Net income FY2024",
+          "expected": 59248000000,
+          "found": 59248000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 47 · Line 9 · FY2024 (header 5, units 3) · currency line 7",
+            "Page 48 · Line 25 · FY2024 (header 5, units 3)",
+            "Page 49 · Line 6 · FY2024 (header 5, units 3)",
+            "Page 79 · Line 35 · FY2024 (header 15, units 13, scope 28: Consolidated)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Amazon · Net income FY2025",
+          "expected": 77670000000,
+          "found": 77670000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 47 · Line 9 · FY2025 (header 5, units 3) · currency line 7",
+            "Page 48 · Line 25 · FY2025 (header 5, units 3)",
+            "Page 49 · Line 6 · FY2025 (header 5, units 3)",
+            "Page 79 · Line 35 · FY2025 (header 15, units 13, scope 28: Consolidated)"
+          ],
+          "passed": true
+        }
+      ],
+      "queries": [
+        {
+          "question": "Did Amazon operating income outpace sales growth from 2023 to 2025?",
+          "status": "Derived",
+          "answer": "Amazon · FY2023 → FY2025 — Operating income 117.0167% vs. Revenue 24.7291%. Operating income had the higher rate by 92.2876 pp.",
+          "refs": [
+            "Page 48 · Line 17 · FY2023 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 31 · FY2023 (header 15, units 13, scope 28: Consolidated) · currency line 17",
+            "Page 48 · Line 17 · FY2025 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 31 · FY2025 (header 15, units 13, scope 28: Consolidated) · currency line 17",
+            "Page 48 · Line 8 · FY2023 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 29 · FY2023 (header 15, units 13, scope 28: Consolidated)",
+            "Page 48 · Line 8 · FY2025 (header 5, units 3) · currency line 6",
+            "Page 79 · Line 29 · FY2025 (header 15, units 13, scope 28: Consolidated)"
+          ]
+        },
+        {
+          "question": "How much was Amazon net income in 2024?",
+          "status": "Reported",
+          "answer": "Amazon · Net income FY2024: $59,248,000,000",
+          "refs": [
+            "Page 47 · Line 9 · FY2024 (header 5, units 3) · currency line 7",
+            "Page 48 · Line 25 · FY2024 (header 5, units 3)",
+            "Page 49 · Line 6 · FY2024 (header 5, units 3)",
+            "Page 79 · Line 35 · FY2024 (header 15, units 13, scope 28: Consolidated)"
+          ]
+        },
+        {
+          "question": "What was Amazon revenue in FY2028?",
+          "status": "Unknown",
+          "answer": "Missing: Amazon · Revenue FY2028.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "entity": "Nike",
+      "sha256": "89c8c9ddcf7600fcbb17486b43e28108bec7daf7d7ea564a474e14f2cde068e2",
+      "file": "nike.html",
+      "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-25-000047/nke-20250531.htm",
+      "elapsedMs": 510.18170899999996,
+      "pages": 1,
+      "revision": "4215ae45f7e83e342ff65a7941a9c6b784bd7fcc3dc61649897348f7c8f58d70",
+      "indexed": 2351,
+      "checked": 15,
+      "passed": 15,
+      "wrongReported": 0,
+      "rows": [
+        {
+          "label": "Nike · Revenue FY2025",
+          "expected": 46309000000,
+          "found": 46309000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1045 · FY2025 (header 1041–1044, units 1044)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Revenue FY2024",
+          "expected": 51362000000,
+          "found": 51362000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1045 · FY2024 (header 1041–1044, units 1044)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Revenue FY2023",
+          "expected": 51217000000,
+          "found": 51217000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1045 · FY2023 (header 1041–1044, units 1044)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Cost of sales FY2025",
+          "expected": 26519000000,
+          "found": 26519000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1046 · FY2025 (header 1041–1044, units 1044) · currency line 1045"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Cost of sales FY2024",
+          "expected": 28475000000,
+          "found": 28475000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1046 · FY2024 (header 1041–1044, units 1044) · currency line 1045"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Cost of sales FY2023",
+          "expected": 28925000000,
+          "found": 28925000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1046 · FY2023 (header 1041–1044, units 1044) · currency line 1045"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Gross profit FY2025",
+          "expected": 19790000000,
+          "found": 19790000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 609",
+            "Line 1047 · FY2025 (header 1041–1044, units 1044) · currency line 1045"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Gross profit FY2024",
+          "expected": 22887000000,
+          "found": 22887000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 609",
+            "Line 1047 · FY2024 (header 1041–1044, units 1044) · currency line 1045"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Gross profit FY2023",
+          "expected": 22292000000,
+          "found": 22292000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1047 · FY2023 (header 1041–1044, units 1044) · currency line 1045"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Income tax expense FY2025",
+          "expected": 666000000,
+          "found": 666000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1054 · FY2025 (header 1041–1044, units 1044) · currency line 1045"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Income tax expense FY2024",
+          "expected": 1000000000,
+          "found": 1000000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1054 · FY2024 (header 1041–1044, units 1044) · currency line 1045"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Income tax expense FY2023",
+          "expected": 1131000000,
+          "found": 1131000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1054 · FY2023 (header 1041–1044, units 1044) · currency line 1045"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Net income FY2025",
+          "expected": 3219000000,
+          "found": 3219000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1055 · FY2025 (header 1041–1044, units 1044)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Net income FY2024",
+          "expected": 5700000000,
+          "found": 5700000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1055 · FY2024 (header 1041–1044, units 1044)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Nike · Net income FY2023",
+          "expected": 5070000000,
+          "found": 5070000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1055 · FY2023 (header 1041–1044, units 1044)"
+          ],
+          "passed": true
+        }
+      ],
+      "queries": [
+        {
+          "question": "Did Nike revenue outpace net income growth from 2024 to 2025?",
+          "status": "Derived",
+          "answer": "Nike · FY2024 → FY2025 — Revenue -9.838% vs. Net income -43.5263%. Revenue had the higher rate by 33.6883 pp.",
+          "refs": [
+            "Line 1045 · FY2024 (header 1041–1044, units 1044)",
+            "Line 1045 · FY2025 (header 1041–1044, units 1044)",
+            "Line 1055 · FY2024 (header 1041–1044, units 1044)",
+            "Line 1055 · FY2025 (header 1041–1044, units 1044)"
+          ]
+        },
+        {
+          "question": "What was the gross margin for Nike in 2025?",
+          "status": "Derived",
+          "answer": "Nike · Gross profit FY2025 as a share of Nike · Revenue FY2025: 42.7347%.",
+          "refs": [
+            "Line 609",
+            "Line 1047 · FY2025 (header 1041–1044, units 1044) · currency line 1045",
+            "Line 1045 · FY2025 (header 1041–1044, units 1044)"
+          ]
+        },
+        {
+          "question": "What was Nike revenue in 2027?",
+          "status": "Unknown",
+          "answer": "Missing: Nike · Revenue FY2027.",
+          "refs": []
+        }
+      ]
+    }
+  ]
+}

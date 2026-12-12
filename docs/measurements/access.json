@@ -1,0 +1,2432 @@
+{
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "contrast": [
+        {
+          "target": ".highlight > .ordinal",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        }
+      ],
+      "name": "library",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 36,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "manualTargets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".highlight > .ordinal"
+            ]
+          ]
+        }
+      ],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "question",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 33,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [
+        {
+          "target": ".claim-calculation:nth-child(2) > .change-chart > .change-row:nth-child(1) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(2) > .change-chart > .change-row:nth-child(1) > strong",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(2) > .change-chart > .change-row:nth-child(2) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(2) > .change-chart > .change-row:nth-child(2) > strong",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(2) > p",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(2) > .claim-links > button:nth-child(1)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-calculation:nth-child(2) > .claim-links > button:nth-child(2)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-calculation:nth-child(2) > .claim-links > button:nth-child(3)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-calculation:nth-child(2) > .claim-links > button:nth-child(4)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-calculation:nth-child(2) > .claim-links > .text-link",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > header > h4",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > header > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > .change-chart > .change-row:nth-child(1) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > .change-chart > .change-row:nth-child(1) > strong",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > .change-chart > .change-row:nth-child(2) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > .change-chart > .change-row:nth-child(2) > strong",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > p",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > .claim-links > button:nth-child(1)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > .claim-links > button:nth-child(2)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > .claim-links > button:nth-child(3)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > .claim-links > button:nth-child(4)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-calculation:nth-child(3) > .claim-links > .text-link",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-quote:nth-child(4) > header > h4",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-quote:nth-child(4) > header > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".claim-quote:nth-child(4) > p",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-quote:nth-child(4) > .claim-links > button:nth-child(1)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-quote:nth-child(4) > .claim-links > .text-link",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-quote:nth-child(5) > header > h4",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-quote:nth-child(5) > header > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".claim-quote:nth-child(5) > p",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".claim-quote:nth-child(5) > .claim-links > button:nth-child(1)",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".claim-quote:nth-child(5) > .claim-links > .text-link",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".challenge-links > h3",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".challenge-links > .item:nth-child(2) > .item-label",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".challenge-links > .item:nth-child(2) > .item-label > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".challenge-links > .item:nth-child(3) > .item-label",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".challenge-links > .item:nth-child(3) > .item-label > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": "details:nth-child(5) > summary",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".line:nth-child(6) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".line:nth-child(6) > .text-link",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".related > .line > h3",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".related > .context-note",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": "div:nth-child(8) > h3",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(2) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(2) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(2) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(2) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(3) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(3) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(3) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(3) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(4) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(4) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(4) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(4) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(5) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(5) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(5) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(5) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(6) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(6) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(6) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(6) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(7) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(7) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(7) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(7) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(8) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(8) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(8) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(8) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(9) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(9) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(9) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(9) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(10) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(10) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(10) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(10) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(11) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(11) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(11) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(11) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(12) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(12) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(12) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(12) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(13) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(13) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(13) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(13) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(14) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(14) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(14) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(14) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": ".excerpt:nth-child(15) > span",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(15) > span > b",
+          "fg": [
+            23,
+            72,
+            168
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 7.72
+        },
+        {
+          "target": ".excerpt:nth-child(15) > q",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".excerpt:nth-child(15) > small",
+          "fg": [
+            88,
+            98,
+            107
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 5.79
+        },
+        {
+          "target": "details:nth-child(9) > summary",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".examples > h3",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".examples > .item:nth-child(2) > .item-label",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".examples > .item:nth-child(3) > .item-label",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".examples > .item:nth-child(4) > .item-label",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".examples > .item:nth-child(5) > .item-label",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".examples > .item:nth-child(6) > .item-label",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        }
+      ],
+      "name": "report",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 38,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "manualTargets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".claim-calculation:nth-child(2) > .change-chart > .change-row:nth-child(1) > span"
+            ],
+            [
+              ".claim-calculation:nth-child(2) > .change-chart > .change-row:nth-child(1) > strong"
+            ],
+            [
+              ".claim-calculation:nth-child(2) > .change-chart > .change-row:nth-child(2) > span"
+            ],
+            [
+              ".claim-calculation:nth-child(2) > .change-chart > .change-row:nth-child(2) > strong"
+            ],
+            [
+              ".claim-calculation:nth-child(2) > p"
+            ],
+            [
+              ".claim-calculation:nth-child(2) > .claim-links > button:nth-child(1)"
+            ],
+            [
+              ".claim-calculation:nth-child(2) > .claim-links > button:nth-child(2)"
+            ],
+            [
+              ".claim-calculation:nth-child(2) > .claim-links > button:nth-child(3)"
+            ],
+            [
+              ".claim-calculation:nth-child(2) > .claim-links > button:nth-child(4)"
+            ],
+            [
+              ".claim-calculation:nth-child(2) > .claim-links > .text-link"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > header > h4"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > header > small"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > .change-chart > .change-row:nth-child(1) > span"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > .change-chart > .change-row:nth-child(1) > strong"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > .change-chart > .change-row:nth-child(2) > span"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > .change-chart > .change-row:nth-child(2) > strong"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > p"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > .claim-links > button:nth-child(1)"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > .claim-links > button:nth-child(2)"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > .claim-links > button:nth-child(3)"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > .claim-links > button:nth-child(4)"
+            ],
+            [
+              ".claim-calculation:nth-child(3) > .claim-links > .text-link"
+            ],
+            [
+              ".claim-quote:nth-child(4) > header > h4"
+            ],
+            [
+              ".claim-quote:nth-child(4) > header > small"
+            ],
+            [
+              ".claim-quote:nth-child(4) > p"
+            ],
+            [
+              ".claim-quote:nth-child(4) > .claim-links > button:nth-child(1)"
+            ],
+            [
+              ".claim-quote:nth-child(4) > .claim-links > .text-link"
+            ],
+            [
+              ".claim-quote:nth-child(5) > header > h4"
+            ],
+            [
+              ".claim-quote:nth-child(5) > header > small"
+            ],
+            [
+              ".claim-quote:nth-child(5) > p"
+            ],
+            [
+              ".claim-quote:nth-child(5) > .claim-links > button:nth-child(1)"
+            ],
+            [
+              ".claim-quote:nth-child(5) > .claim-links > .text-link"
+            ],
+            [
+              ".challenge-links > h3"
+            ],
+            [
+              ".challenge-links > .item:nth-child(2) > .item-label"
+            ],
+            [
+              ".challenge-links > .item:nth-child(2) > .item-label > small"
+            ],
+            [
+              ".challenge-links > .item:nth-child(3) > .item-label"
+            ],
+            [
+              ".challenge-links > .item:nth-child(3) > .item-label > small"
+            ],
+            [
+              "details:nth-child(5) > summary"
+            ],
+            [
+              ".line:nth-child(6) > small"
+            ],
+            [
+              ".line:nth-child(6) > .text-link"
+            ],
+            [
+              ".related > .line > h3"
+            ],
+            [
+              ".related > .context-note"
+            ],
+            [
+              "div:nth-child(8) > h3"
+            ],
+            [
+              ".excerpt:nth-child(2) > span"
+            ],
+            [
+              ".excerpt:nth-child(2) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(2) > q"
+            ],
+            [
+              ".excerpt:nth-child(2) > small"
+            ],
+            [
+              ".excerpt:nth-child(3) > span"
+            ],
+            [
+              ".excerpt:nth-child(3) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(3) > q"
+            ],
+            [
+              ".excerpt:nth-child(3) > small"
+            ],
+            [
+              ".excerpt:nth-child(4) > span"
+            ],
+            [
+              ".excerpt:nth-child(4) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(4) > q"
+            ],
+            [
+              ".excerpt:nth-child(4) > small"
+            ],
+            [
+              ".excerpt:nth-child(5) > span"
+            ],
+            [
+              ".excerpt:nth-child(5) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(5) > q"
+            ],
+            [
+              ".excerpt:nth-child(5) > small"
+            ],
+            [
+              ".excerpt:nth-child(6) > span"
+            ],
+            [
+              ".excerpt:nth-child(6) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(6) > q"
+            ],
+            [
+              ".excerpt:nth-child(6) > small"
+            ],
+            [
+              ".excerpt:nth-child(7) > span"
+            ],
+            [
+              ".excerpt:nth-child(7) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(7) > q"
+            ],
+            [
+              ".excerpt:nth-child(7) > small"
+            ],
+            [
+              ".excerpt:nth-child(8) > span"
+            ],
+            [
+              ".excerpt:nth-child(8) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(8) > q"
+            ],
+            [
+              ".excerpt:nth-child(8) > small"
+            ],
+            [
+              ".excerpt:nth-child(9) > span"
+            ],
+            [
+              ".excerpt:nth-child(9) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(9) > q"
+            ],
+            [
+              ".excerpt:nth-child(9) > small"
+            ],
+            [
+              ".excerpt:nth-child(10) > span"
+            ],
+            [
+              ".excerpt:nth-child(10) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(10) > q"
+            ],
+            [
+              ".excerpt:nth-child(10) > small"
+            ],
+            [
+              ".excerpt:nth-child(11) > span"
+            ],
+            [
+              ".excerpt:nth-child(11) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(11) > q"
+            ],
+            [
+              ".excerpt:nth-child(11) > small"
+            ],
+            [
+              ".excerpt:nth-child(12) > span"
+            ],
+            [
+              ".excerpt:nth-child(12) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(12) > q"
+            ],
+            [
+              ".excerpt:nth-child(12) > small"
+            ],
+            [
+              ".excerpt:nth-child(13) > span"
+            ],
+            [
+              ".excerpt:nth-child(13) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(13) > q"
+            ],
+            [
+              ".excerpt:nth-child(13) > small"
+            ],
+            [
+              ".excerpt:nth-child(14) > span"
+            ],
+            [
+              ".excerpt:nth-child(14) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(14) > q"
+            ],
+            [
+              ".excerpt:nth-child(14) > small"
+            ],
+            [
+              ".excerpt:nth-child(15) > span"
+            ],
+            [
+              ".excerpt:nth-child(15) > span > b"
+            ],
+            [
+              ".excerpt:nth-child(15) > q"
+            ],
+            [
+              ".excerpt:nth-child(15) > small"
+            ],
+            [
+              "details:nth-child(9) > summary"
+            ],
+            [
+              ".examples > h3"
+            ],
+            [
+              ".examples > .item:nth-child(2) > .item-label"
+            ],
+            [
+              ".examples > .item:nth-child(3) > .item-label"
+            ],
+            [
+              ".examples > .item:nth-child(4) > .item-label"
+            ],
+            [
+              ".examples > .item:nth-child(5) > .item-label"
+            ],
+            [
+              ".examples > .item:nth-child(6) > .item-label"
+            ]
+          ]
+        }
+      ],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "reference",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 23,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "map",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 41,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "universe",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 41,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "break",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 41,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "rewind",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 41,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [
+        {
+          "target": ".item:nth-child(5) > .item-label",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        },
+        {
+          "target": ".item:nth-child(6) > .item-label",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        }
+      ],
+      "name": "conflicts",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 35,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "manualTargets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".item:nth-child(5) > .item-label"
+            ],
+            [
+              ".item:nth-child(6) > .item-label"
+            ]
+          ]
+        }
+      ],
+      "violations": []
+    },
+    {
+      "contrast": [
+        {
+          "target": ".Reported.space-point.map-node:nth-child(9) > .node-caption > b",
+          "fg": [
+            25,
+            33,
+            38
+          ],
+          "bg": [
+            247,
+            247,
+            241
+          ],
+          "layered": false,
+          "opacity": 1,
+          "ratio": 15.18
+        }
+      ],
+      "name": "people",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 42,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "manualTargets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".Reported.space-point.map-node:nth-child(9) > .node-caption > b"
+            ]
+          ]
+        }
+      ],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "ranking",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 34,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "answers",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 35,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "scale",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 39,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "probes",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 33,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "import",
+      "width": 1440,
+      "clipping": 0,
+      "passedRules": 21,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "library",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 36,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "question",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 33,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "report",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 37,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "reference",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 23,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "map",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 40,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "universe",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 40,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "break",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 40,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "rewind",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 40,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "conflicts",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 34,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "people",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 41,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "ranking",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 34,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "answers",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 35,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "scale",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 39,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "probes",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 33,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    },
+    {
+      "contrast": [],
+      "name": "import",
+      "width": 390,
+      "clipping": 0,
+      "passedRules": 22,
+      "manualReview": [],
+      "manualTargets": [],
+      "violations": []
+    }
+  ],
+  "errors": []
+}

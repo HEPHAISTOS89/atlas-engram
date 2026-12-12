@@ -1,0 +1,369 @@
+.experiment {
+  display: grid;
+  gap: 0;
+  min-width: 0;
+}
+.experiment details,
+.handoff-panel {
+  padding: 13px 0;
+  border-block-start: 1px solid var(--rule);
+}
+.experiment summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.experiment summary svg {
+  vertical-align: text-bottom;
+  margin-right: 4px;
+  color: var(--blue);
+}
+.experiment p,
+.handoff-panel p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 10px 0;
+}
+.experiment label,
+.handoff-panel label {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  margin: 10px 0;
+  min-width: 0;
+}
+.experiment select {
+  width: 100%;
+  min-width: 0;
+  text-overflow: ellipsis;
+  font: inherit;
+}
+.experiment-actions,
+.team-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-block: 10px;
+}
+.team-actions .btn {
+  font-size: 12px;
+  padding: 5px 9px;
+  min-height: 34px;
+}
+.team-actions button[aria-pressed='true'] {
+  background: var(--red-bg);
+  color: var(--red);
+  border-color: var(--red);
+}
+.experiment .micro-row {
+  margin: 6px 0;
+}
+.time-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 10px 0;
+  border-block: 1px solid var(--rule);
+}
+.time-pair > div {
+  display: grid;
+  gap: 6px;
+  padding: 13px 6px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  justify-items: start;
+}
+.time-pair > div + div {
+  border-left: 1px solid var(--rule);
+  padding-left: 16px;
+}
+.time-pair b {
+  font: 500 22px/1.15 var(--serif);
+}
+.inquiry-progress {
+  color: var(--muted);
+}
+.investigation-result .claim {
+  padding: 20px 0;
+  border-top: 1px solid var(--rule);
+}
+.claim header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.claim header small {
+  flex: none;
+  text-transform: capitalize;
+}
+.claim header h4 {
+  font-weight: 600;
+  font-size: 16px;
+}
+.claim p {
+  line-height: 1.55;
+  font-size: 14px;
+}
+.claim-quote p {
+  font: 450 20px/1.35 var(--serif);
+  letter-spacing: -0.01em;
+}
+.claim-gap p,
+.claim-conflict p {
+  color: var(--red);
+}
+.claim-links {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+  margin-top: 7px;
+}
+.claim-links button {
+  color: var(--blue);
+  font-size: 13px;
+  padding: 6px;
+  min-width: 32px;
+  min-height: 34px;
+}
+.claim-links .text-link {
+  margin-left: auto;
+}
+.claim-links button:hover {
+  background: var(--wash);
+  border-radius: 5px;
+}
+.change-chart {
+  display: grid;
+  gap: 4px;
+  margin: 14px 0;
+}
+.change-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(5em, 20%) 1fr 6em;
+  gap: 14px;
+  font-size: 13px;
+}
+.change-row span {
+  overflow-wrap: anywhere;
+}
+.change-row i {
+  position: relative;
+  background: var(--bed);
+  height: 7px;
+}
+.change-row b {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+.change-row strong {
+  text-align: right;
+  font-weight: 550;
+}
+.challenge-links {
+  padding-block: 16px;
+  border-block: 1px solid var(--rule);
+}
+.challenge-links h3 {
+  margin-bottom: 6px;
+}
+.challenge-links .item:last-child {
+  border-bottom: 0;
+}
+@media (max-width: 480px) {
+  .change-row {
+    column-gap: 8px;
+  }
+  .claim header {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+}
+.conflict-lab {
+  max-width: 730px;
+  margin: 0 auto;
+  display: grid;
+  gap: 12px;
+  padding-bottom: 5rem;
+}
+.conflict-lab h3 {
+  margin-top: 22px;
+  font: 500 26px/1.16 var(--serif);
+}
+.conflict-lab p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.conflict-lab .composer {
+  margin: 7px 0;
+}
+.conflict-lab [data-verdict='Possible conflict'] {
+  color: var(--red);
+}
+.conflict-lab [data-verdict='Possible support'] {
+  color: var(--green);
+}
+.records .tabs {
+  gap: clamp(10px, 3vw, 28px);
+}
+@media (max-width: 460px) {
+  .records .tabs button span {
+    display: none;
+  }
+  .records .tabs button {
+    font-size: 13px;
+  }
+  .conflict-lab .composer .line {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
+
+.resume-job {
+  border-block: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-block: 14px;
+}
+.resume-job > div {
+  flex: 1 1 240px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.resume-job p {
+  margin-block: 4px;
+}
+.relations summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  cursor: pointer;
+  font-weight: 550;
+  color: var(--blue);
+  min-height: 36px;
+  font-size: 14px;
+}
+.relations summary:after {
+  content: '+';
+  font-size: 17px;
+  margin-left: auto;
+}
+.relations[open] summary:after {
+  content: '−';
+}
+.relations summary::-webkit-details-marker {
+  display: none;
+}
+.relations summary svg {
+  height: 17px;
+  width: 17px;
+}
+.trace-files {
+  font-size: 12px;
+  margin-top: 7px;
+  color: var(--muted);
+}
+.trace-files summary {
+  cursor: pointer;
+}
+.trace-files small {
+  display: block;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.directory-search {
+  display: grid;
+  gap: 6px;
+  margin: 14px 0 5px;
+  font-size: 13px;
+}
+.team-actions {
+  max-height: 172px;
+  overflow: auto;
+  padding: 3px;
+}
+
+.proposal {
+  padding: 16px 0 6px;
+  border-block: 1px solid var(--rule);
+}
+.proposal h4 {
+  font-size: 13px;
+  font-weight: 550;
+}
+.proposal button {
+  display: block;
+  text-align: left;
+  margin: 14px 0 6px;
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+.proposal button strong {
+  display: block;
+  color: var(--blue);
+  font: 490 27px/1.18 var(--serif);
+}
+.proposal button small {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+.proposal button svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+.proposal button:hover strong {
+  text-decoration: underline;
+}
+.proposal p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.hypothesis-heading {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hypothesis-heading h3 {
+  flex: 1 1 220px;
+  overflow-wrap: anywhere;
+}
+
+.change-row .zero {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 1px;
+  background: var(--muted);
+}
+.change-row strong {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.highlighted .cited-value {
+  display: block;
+  line-height: 1.45;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+  font-size: 16px;
+}
+.cited-value span {
+  font-weight: 500;
+  color: var(--blue);
+}
+.entry-kind {
+  display: block;
+  margin-top: 12px;
+  color: var(--muted);
+}
+.paired-note {
+  font-size: 14px;
+  line-height: 1.55;
+}

@@ -1,0 +1,342 @@
+{
+  "engine": {
+    "digest": "3e3ba0e2ee89e735d59ae5a41affb6d37fd6126c8a6a035aa3f402f945054eac",
+    "files": {
+      "mcp/ask.ts": "e1ab09105a3d1db89911125bdd056a461bcede5b62062e01cbe268fad0a417f2",
+      "mcp/client.ts": "0f6470cb0147cdb793e6202ef10ae1541a7e748381d7ff59611b75b19e8599f5",
+      "mcp/source.mjs": "649c1133c1e8d0390741cc8feee64e0f6ec6512ca7c88d1201d58e5ebeab35e7",
+      "mcp/stress.ts": "c46e269b76d8e7b646eeae8fb7b5b7c3dceead85dd5651925dd5a1491f18fe7a",
+      "src/engine/analysis/attribution.ts": "bf5aca168256e85b21b940911185f1966a57e5613cc2b0c1771a0cdb294f0360",
+      "src/engine/analysis/audit.ts": "ecabec4a0d6b2679a1d66e0696b1b27f1837721df6f835453a420a4d14c024ab",
+      "src/engine/analysis/catalog.ts": "68bd77e99bbf0f6df3b71986fdaa38f7c73ee1f41f2288d606b36c27269a43b6",
+      "src/engine/analysis/compare.ts": "f57a0bf57330c53929d47358f44d9b6cd80a567a6d2381f3249c7a75003c2c86",
+      "src/engine/analysis/links.ts": "0b973ca32e4503900286de40e78a8aefe0aaed926f277e7b33dae14afa181e5e",
+      "src/engine/analysis/paths.ts": "6cf82662bffc99d08d8f5707526ddb6134c88d0491dd5bcee812aa40dbd325cd",
+      "src/engine/analysis/request.ts": "f7c9a30c15a5bd107b5463d894ec49fc68527520074d8f2e6cef248d4e532efc",
+      "src/engine/analysis/results.ts": "968e23488252834e9e0ad79480dfa2851f948d4cf596a0ed3ad2c3179719c67b",
+      "src/engine/analysis/route.ts": "86f549f92d97aae7ec827774de95b4fb1894e5bd8772d6355f80a221dd35cc33",
+      "src/engine/archive.ts": "0aa0a1c1901ff7db2431be0c249cb3298bbfe3020865652b55f5be0f1246b3aa",
+      "src/engine/collection.ts": "a087d4710ed8002d2ac317e20aecdaed6dfc62d8f02b37965b54187182c1be34",
+      "src/engine/enterprise.ts": "f2ab1bc84f237201ec2753d06c77570a76fb4665621b2fafcfdbce9f3780e8d1",
+      "src/engine/evidence.ts": "f77e339596e68be6020a386a6382eac3311fc986d657fbd581b07421db21c789",
+      "src/engine/experiments.ts": "0b1d6dd1f947314f029ec27fe39ae00cd9e50dbca4eb56545b58351c30f8131d",
+      "src/engine/html.ts": "ab619526298d47db7a9e77fd8afd40834df0dd6930df0814f61e72612fd3af3c",
+      "src/engine/ingest.ts": "cc24e3bb463ed8fa9d399c3e42de678b62d355707a69e15f6cc7da02a6169bc0",
+      "src/engine/intake/language.ts": "bab8ea23e026d9ae02e06ad7d53da312436c2dc5e82377122799ff7192cd755f",
+      "src/engine/intake/measure.ts": "6bcfd17f9b4e7942e099a8c2399c838a6882182c79bc1df7fbab3272ac706868",
+      "src/engine/intake/statements.ts": "5dd0286ee280acd460f14e7a06120dcfdf5ebf89948caccfbfc56bac975a88df",
+      "src/engine/intake/tables.ts": "1e55d10ffcdd58da3513f352bbc1c654521a4315014c20c330aabf728692e772",
+      "src/engine/investigate.ts": "d8c033700d72d76a4408608d7596f9ccb86b41be7dabe0a43d9d6032c2731579",
+      "src/engine/library.ts": "df64afe4fe835d8edf9c90568ff86cdba630d5029c98116b0e71e9c4587237f6",
+      "src/engine/model.ts": "91bde4f1d86577b24ffefee8b2e016be4ccd12a632bb3c18c2d50f146eeb9643",
+      "src/engine/pdf.ts": "09fa7a246b1819076a3f1e115e6cc46e13705ea5903e4e7b7aa93b9009d43bb8",
+      "src/engine/proofs.ts": "7606bfc377d40613a967a9ca3b0189815352ecfdbdfff8db8c8033740ff3c2cb",
+      "src/engine/relations.ts": "65655fa20443bcb37a767aa46015581d46af2350d0fb4b95826272e26e6e6ebd",
+      "src/engine/review.ts": "332a89caf95c80cb58515968038f393d80ee6b1aaad3dc7b741abf743e93c814",
+      "src/engine/search.ts": "a81be09b9632aa27cda3ad0d01748e7dd32d93126ff66ac0c5aedca477142f26",
+      "src/engine/worlds.ts": "b63274d8c3e84af3fbef598a5a3294ff453dc5b21caf3d33b0abc280b7b69874"
+    }
+  },
+  "elapsedMs": 634.876208,
+  "total": 27,
+  "passed": 0,
+  "cases": [
+    {
+      "entity": "Netflix",
+      "sha256": "d0cf5893dde03d467a3481932dd0ed712eb75073cd7d39a989b2772747fab327",
+      "file": "netflix.pdf",
+      "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+      "elapsedMs": 417.12525,
+      "pages": 1,
+      "revision": "0cd40563ca91026b2b92206106699461ccdcdb6a12f9b03ba59eb5945acf2365",
+      "indexed": 764,
+      "checked": 15,
+      "passed": 0,
+      "wrongReported": 0,
+      "rows": [
+        {
+          "label": "Netflix · Revenue Q4 FY2025",
+          "expected": 12050762000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Revenue Q3 FY2025",
+          "expected": 11510307000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Revenue Q4 FY2024",
+          "expected": 10246513000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Revenue FY2025",
+          "expected": 45183036000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Revenue FY2024",
+          "expected": 39000966000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Operating income Q4 FY2025",
+          "expected": 2956663000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Operating income Q3 FY2025",
+          "expected": 3248247000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Operating income Q4 FY2024",
+          "expected": 2272766000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Operating income FY2025",
+          "expected": 13326603000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Operating income FY2024",
+          "expected": 10417614000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Net income Q4 FY2025",
+          "expected": 2418521000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Net income Q3 FY2025",
+          "expected": 2546916000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Net income Q4 FY2024",
+          "expected": 1868607000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Net income FY2025",
+          "expected": 10981201000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "Netflix · Net income FY2024",
+          "expected": 8711631000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        }
+      ],
+      "queries": [
+        {
+          "question": "Did Netflix net income grow faster than revenue from 2024 to 2025?",
+          "status": "Matches",
+          "answer": "Related passages, not a verified answer. Check the excerpts before drawing a conclusion.",
+          "refs": [
+            "Page 12 · Line 11",
+            "Page 13 · Line 7",
+            "Page 14 · Line 11",
+            "Page 15 · Line 12"
+          ]
+        },
+        {
+          "question": "What was the Netflix operating margin in Q3 FY2025?",
+          "status": "Matches",
+          "answer": "Related passages, not a verified answer. Check the excerpts before drawing a conclusion.",
+          "refs": [
+            "Page 17 · Line 10",
+            "Page 17 · Line 19",
+            "Page 17 · Line 1",
+            "Page 1 · Line 30"
+          ]
+        },
+        {
+          "question": "What was Netflix revenue in FY2028?",
+          "status": "Matches",
+          "answer": "Related passages, not a verified answer. Check the excerpts before drawing a conclusion.",
+          "refs": [
+            "Page 17 · Line 12",
+            "Page 17 · Line 7",
+            "Page 17 · Line 16",
+            "Page 8 · Line 8"
+          ]
+        }
+      ]
+    },
+    {
+      "entity": "AT&T",
+      "sha256": "d82b6bf734ec55ec109ce98efa6d62bb51e37fbf7ca0c39352a004a5fe4de5b8",
+      "file": "att.pdf",
+      "url": "https://investors.att.com/~/media/Files/A/ATT-IR-V2/financial-reports/quarterly-earnings/2025/4Q-2025/4Q25_ATT_Financial_and_Operational_Schedules_and_Non_GAAP_Reconciliations.pdf",
+      "elapsedMs": 215.17212500000005,
+      "pages": 1,
+      "revision": "0de86178a3d4cce73535b4cd0baac48a8f30a3bc43494165b9f7e62d944b4078",
+      "indexed": 674,
+      "checked": 12,
+      "passed": 0,
+      "wrongReported": 2,
+      "rows": [
+        {
+          "label": "AT&T · Revenue Q4 FY2025",
+          "expected": 33466000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Revenue Q4 FY2024",
+          "expected": 32298000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Revenue FY2025",
+          "expected": 125648000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Revenue FY2024",
+          "expected": 122336000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Operating income Q4 FY2025",
+          "expected": 5788000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Operating income Q4 FY2024",
+          "expected": 5326000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Operating income FY2025",
+          "expected": 24162000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Operating income FY2024",
+          "expected": 19049000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Net income Q4 FY2025",
+          "expected": 4156000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Net income Q4 FY2024",
+          "expected": 4408000000,
+          "status": "absent",
+          "locations": [],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Net income FY2025",
+          "expected": 23386000000,
+          "found": 23386,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 4 · Line 8 · FY2025 (header 6)"
+          ],
+          "passed": false
+        },
+        {
+          "label": "AT&T · Net income FY2024",
+          "expected": 12253000000,
+          "found": 12253,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Page 4 · Line 8 · FY2024 (header 6)"
+          ],
+          "passed": false
+        }
+      ],
+      "queries": [
+        {
+          "question": "Did AT&T net income grow faster than revenue from 2024 to 2025?",
+          "status": "Unknown",
+          "answer": "I cannot safely assign the qualifier “revenue” to a field or entity.",
+          "refs": [
+            "Page 4 · Line 8 · FY2024 (header 6)",
+            "Page 2 · Line 6",
+            "Page 5 · Line 6",
+            "Page 6 · Line 8"
+          ]
+        },
+        {
+          "question": "What was the AT&T operating margin in Q4 FY2025?",
+          "status": "Matches",
+          "answer": "Related passages, not a verified answer. Check the excerpts before drawing a conclusion.",
+          "refs": [
+            "Page 17 · Line 1",
+            "Page 16 · Line 40",
+            "Page 16 · Line 47",
+            "Page 15 · Line 10"
+          ]
+        },
+        {
+          "question": "What was AT&T revenue in FY2028?",
+          "status": "Matches",
+          "answer": "Related passages, not a verified answer. Check the excerpts before drawing a conclusion.",
+          "refs": [
+            "Page 14 · Line 6",
+            "Page 14 · Line 8",
+            "Page 16 · Line 5",
+            "Page 16 · Line 4"
+          ]
+        }
+      ]
+    }
+  ]
+}

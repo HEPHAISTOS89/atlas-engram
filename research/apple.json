@@ -1,0 +1,93 @@
+[
+  {
+    "fiscalYear": 2020,
+    "start": "2019-09-29",
+    "end": "2020-09-26",
+    "filed": "2020-10-30",
+    "accession": "0000320193-20-000096",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/0000320193-20-000096-index.html",
+    "revenue": 274515000000,
+    "netIncome": 57411000000,
+    "rd": 18752000000,
+    "operatingIncome": 66288000000,
+    "grossProfit": 104956000000
+  },
+  {
+    "fiscalYear": 2021,
+    "start": "2020-09-27",
+    "end": "2021-09-25",
+    "filed": "2021-10-29",
+    "accession": "0000320193-21-000105",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/0000320193-21-000105-index.html",
+    "revenue": 365817000000,
+    "netIncome": 94680000000,
+    "rd": 21914000000,
+    "operatingIncome": 108949000000,
+    "grossProfit": 152836000000
+  },
+  {
+    "fiscalYear": 2022,
+    "start": "2021-09-26",
+    "end": "2022-09-24",
+    "filed": "2022-10-28",
+    "accession": "0000320193-22-000108",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/0000320193-22-000108-index.html",
+    "revenue": 394328000000,
+    "netIncome": 99803000000,
+    "rd": 26251000000,
+    "operatingIncome": 119437000000,
+    "grossProfit": 170782000000
+  },
+  {
+    "fiscalYear": 2023,
+    "start": "2022-09-25",
+    "end": "2023-09-30",
+    "filed": "2023-11-03",
+    "accession": "0000320193-23-000106",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/0000320193-23-000106-index.html",
+    "revenue": 383285000000,
+    "netIncome": 96995000000,
+    "rd": 29915000000,
+    "operatingIncome": 114301000000,
+    "grossProfit": 169148000000
+  },
+  {
+    "fiscalYear": 2024,
+    "start": "2023-10-01",
+    "end": "2024-09-28",
+    "filed": "2024-11-01",
+    "accession": "0000320193-24-000123",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/0000320193-24-000123-index.html",
+    "revenue": 391035000000,
+    "netIncome": 93736000000,
+    "rd": 31370000000,
+    "operatingIncome": 123216000000,
+    "grossProfit": 180683000000
+  },
+  {
+    "fiscalYear": 2025,
+    "start": "2024-09-29",
+    "end": "2025-09-27",
+    "filed": "2025-10-31",
+    "accession": "0000320193-25-000079",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-index.html",
+    "revenue": 416161000000,
+    "netIncome": 112010000000,
+    "rd": 34550000000,
+    "operatingIncome": 133050000000,
+    "grossProfit": 195201000000
+  },
+  {
+    "fiscalYear": 2026,
+    "start": "2025-09-28",
+    "end": "2026-09-26",
+    "filed": "2026-11-03",
+    "accession": "0000320193-26-000026",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+    "revenue": 478834000000,
+    "netIncome": 132175000000,
+    "rd": 45765000000,
+    "operatingIncome": 158063000000,
+    "grossProfit": 233602000000
+  }
+]

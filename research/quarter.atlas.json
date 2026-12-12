@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {
+      "title": "Microsoft · Q1 FY2026 · 10-Q · Income statements",
+      "known": "2025-10-29",
+      "valid": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/msft-20250930.htm",
+      "entity": "Microsoft",
+      "format": "Text",
+      "text": "Microsoft · Revenue Q1 FY2026: 77673000000 USD\nMicrosoft · Revenue Q1 FY2025: 65585000000 USD\nMicrosoft · R&D Q1 FY2026: 8146000000 USD\nMicrosoft · R&D Q1 FY2025: 7544000000 USD\nMicrosoft · Net income Q1 FY2026: 27747000000 USD\nMicrosoft · Net income Q1 FY2025: 24667000000 USD"
+    }
+  ]
+}

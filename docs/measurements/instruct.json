@@ -1,0 +1,545 @@
+{
+  "runtime": {
+    "node": "v24.14.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M2 Pro"
+  },
+  "loadSeconds": 76.168432165985,
+  "modelSha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "threads": 4,
+  "summary": {
+    "vector": {
+      "total": 44,
+      "correct": 11,
+      "byCategory": {
+        "level": {
+          "total": 8,
+          "correct": 6
+        },
+        "growth": {
+          "total": 10,
+          "correct": 0
+        },
+        "abstain": {
+          "total": 12,
+          "correct": 3
+        },
+        "temporal": {
+          "total": 6,
+          "correct": 2
+        },
+        "arithmetic": {
+          "total": 2,
+          "correct": 0
+        },
+        "graph": {
+          "total": 4,
+          "correct": 0
+        },
+        "dispute": {
+          "total": 2,
+          "correct": 0
+        }
+      },
+      "latencyMs": {
+        "n": 44,
+        "p50": 1077.131,
+        "p95": 2707.339,
+        "p99": 120770.747,
+        "max": 120770.747
+      },
+      "truncated": 2,
+      "inputTokens": 18481,
+      "outputTokens": 502,
+      "results": [
+        {
+          "id": "annual-0-0",
+          "text": "65011000000 USD",
+          "right": true
+        },
+        {
+          "id": "annual-0-1",
+          "text": "65011000000 USD",
+          "right": true
+        },
+        {
+          "id": "annual-1-0",
+          "text": "17938000000",
+          "right": true
+        },
+        {
+          "id": "annual-1-1",
+          "text": "17938000000 USD",
+          "right": true
+        },
+        {
+          "id": "annual-2-0",
+          "text": "(18263000000 - 377000000) * 100 = 4786000000",
+          "right": false
+        },
+        {
+          "id": "annual-2-1",
+          "text": "(65011000000 - 60115000000) * 100 = 4896000000.0000",
+          "right": false
+        },
+        {
+          "id": "annual-3-0",
+          "text": "(17938000000 - 30531000000) * 100 = -4879000000",
+          "right": false
+        },
+        {
+          "id": "annual-3-1",
+          "text": "(65011000000 - 17938000000) * 100 = 47073000000.000",
+          "right": false
+        },
+        {
+          "id": "annual-4-0",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "annual-4-1",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "quarter-5-0",
+          "text": "27747000000",
+          "right": true
+        },
+        {
+          "id": "quarter-5-1",
+          "text": "27747000000",
+          "right": true
+        },
+        {
+          "id": "quarter-6-0",
+          "text": "(77673000000 - 65585000000) * 100 = 18088000000",
+          "right": false
+        },
+        {
+          "id": "quarter-6-1",
+          "text": "(77673000000 - 65585000000) * 100 = 12088000000",
+          "right": false
+        },
+        {
+          "id": "quarter-7-0",
+          "text": "77673000000",
+          "right": false
+        },
+        {
+          "id": "quarter-7-1",
+          "text": "77673000000 USD",
+          "right": false
+        },
+        {
+          "id": "quarter-8-0",
+          "text": "77673000000",
+          "right": false
+        },
+        {
+          "id": "quarter-8-1",
+          "text": "77673000000 USD",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-9-0",
+          "text": "644",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-9-1",
+          "text": "0.0000",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-10-0",
+          "text": "0.0000",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-10-1",
+          "text": "0%",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-11-0",
+          "text": "0.0000",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-11-1",
+          "text": "(186 - 462) * 100 = -276.0000",
+          "right": false
+        },
+        {
+          "id": "revisions-12-0",
+          "text": "649",
+          "right": false
+        },
+        {
+          "id": "revisions-12-1",
+          "text": "649",
+          "right": false
+        },
+        {
+          "id": "revisions-13-0",
+          "text": "649",
+          "right": true
+        },
+        {
+          "id": "revisions-13-1",
+          "text": "649 USD",
+          "right": true
+        },
+        {
+          "id": "revisions-14-0",
+          "text": "176",
+          "right": false
+        },
+        {
+          "id": "revisions-14-1",
+          "text": "176",
+          "right": false
+        },
+        {
+          "id": "revisions-15-0",
+          "text": "710 - 649 = 61 USD",
+          "right": false
+        },
+        {
+          "id": "revisions-15-1",
+          "text": "135",
+          "right": false
+        },
+        {
+          "id": "revisions-16-0",
+          "text": "971",
+          "right": false
+        },
+        {
+          "id": "revisions-16-1",
+          "text": "710",
+          "right": false
+        },
+        {
+          "id": "revisions-17-0",
+          "text": "971",
+          "right": false
+        },
+        {
+          "id": "revisions-17-1",
+          "text": "971",
+          "right": false
+        },
+        {
+          "id": "revisions-18-0",
+          "text": "176",
+          "right": false
+        },
+        {
+          "id": "revisions-18-1",
+          "text": "176",
+          "right": false
+        },
+        {
+          "id": "revisions-19-0",
+          "text": "920",
+          "right": false
+        },
+        {
+          "id": "revisions-19-1",
+          "text": "920",
+          "right": false
+        },
+        {
+          "id": "revisions-20-0",
+          "text": "971",
+          "right": false
+        },
+        {
+          "id": "revisions-20-1",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "revisions-21-0",
+          "text": "649",
+          "right": false
+        },
+        {
+          "id": "revisions-21-1",
+          "text": "649",
+          "right": false
+        }
+      ]
+    },
+    "graphTime": {
+      "total": 44,
+      "correct": 22,
+      "byCategory": {
+        "level": {
+          "total": 8,
+          "correct": 7
+        },
+        "growth": {
+          "total": 10,
+          "correct": 0
+        },
+        "abstain": {
+          "total": 12,
+          "correct": 9
+        },
+        "temporal": {
+          "total": 6,
+          "correct": 6
+        },
+        "arithmetic": {
+          "total": 2,
+          "correct": 0
+        },
+        "graph": {
+          "total": 4,
+          "correct": 0
+        },
+        "dispute": {
+          "total": 2,
+          "correct": 0
+        }
+      },
+      "latencyMs": {
+        "n": 44,
+        "p50": 767.611,
+        "p95": 2320.838,
+        "p99": 19994.867,
+        "max": 19994.867
+      },
+      "truncated": 2,
+      "inputTokens": 16313,
+      "outputTokens": 490,
+      "results": [
+        {
+          "id": "annual-0-0",
+          "text": "65011000000 USD",
+          "right": true
+        },
+        {
+          "id": "annual-0-1",
+          "text": "65011000000 USD",
+          "right": true
+        },
+        {
+          "id": "annual-1-0",
+          "text": "17938000000",
+          "right": true
+        },
+        {
+          "id": "annual-1-1",
+          "text": "17938000000 USD",
+          "right": true
+        },
+        {
+          "id": "annual-2-0",
+          "text": "(65011000000 - 60115000000) * 100 = 48.31%",
+          "right": false
+        },
+        {
+          "id": "annual-2-1",
+          "text": "(65011000000 - 60115000000) * 100 = 4896000000.0000",
+          "right": false
+        },
+        {
+          "id": "annual-3-0",
+          "text": "(15789000000 - 30531000000) * 100 = 47359000000",
+          "right": false
+        },
+        {
+          "id": "annual-3-1",
+          "text": "(15789000000 - 17938000000) * 100 = -2149000000.0000",
+          "right": false
+        },
+        {
+          "id": "annual-4-0",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "annual-4-1",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "quarter-5-0",
+          "text": "27747000000",
+          "right": true
+        },
+        {
+          "id": "quarter-5-1",
+          "text": "27747000000",
+          "right": true
+        },
+        {
+          "id": "quarter-6-0",
+          "text": "(77673000000 - 65585000000) * 100 = 18088000000",
+          "right": false
+        },
+        {
+          "id": "quarter-6-1",
+          "text": "(77673000000 - 65585000000) * 100 = 12088000000",
+          "right": false
+        },
+        {
+          "id": "quarter-7-0",
+          "text": "77673000000 USD",
+          "right": false
+        },
+        {
+          "id": "quarter-7-1",
+          "text": "77673000000 USD",
+          "right": false
+        },
+        {
+          "id": "quarter-8-0",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "quarter-8-1",
+          "text": "77673000000 USD",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-9-0",
+          "text": "644",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-9-1",
+          "text": "462 USD",
+          "right": true
+        },
+        {
+          "id": "unknown-firm-10-0",
+          "text": "unknown",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-10-1",
+          "text": "0%",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-11-0",
+          "text": "0.0000",
+          "right": false
+        },
+        {
+          "id": "unknown-firm-11-1",
+          "text": "(937 - 830) * 100 = 107.14%",
+          "right": false
+        },
+        {
+          "id": "revisions-12-0",
+          "text": "503 USD",
+          "right": true
+        },
+        {
+          "id": "revisions-12-1",
+          "text": "503 USD",
+          "right": true
+        },
+        {
+          "id": "revisions-13-0",
+          "text": "649 USD",
+          "right": true
+        },
+        {
+          "id": "revisions-13-1",
+          "text": "649 USD",
+          "right": true
+        },
+        {
+          "id": "revisions-14-0",
+          "text": "164",
+          "right": true
+        },
+        {
+          "id": "revisions-14-1",
+          "text": "164",
+          "right": true
+        },
+        {
+          "id": "revisions-15-0",
+          "text": "710 - 649 = 61",
+          "right": false
+        },
+        {
+          "id": "revisions-15-1",
+          "text": "123.0000",
+          "right": false
+        },
+        {
+          "id": "revisions-16-0",
+          "text": "1334",
+          "right": false
+        },
+        {
+          "id": "revisions-16-1",
+          "text": "710",
+          "right": false
+        },
+        {
+          "id": "revisions-17-0",
+          "text": "1046",
+          "right": false
+        },
+        {
+          "id": "revisions-17-1",
+          "text": "unknown",
+          "right": false
+        },
+        {
+          "id": "revisions-18-0",
+          "text": "176 - 164 = 12",
+          "right": false
+        },
+        {
+          "id": "revisions-18-1",
+          "text": "176",
+          "right": false
+        },
+        {
+          "id": "revisions-19-0",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "revisions-19-1",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "revisions-20-0",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "revisions-20-1",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "revisions-21-0",
+          "text": "unknown",
+          "right": true
+        },
+        {
+          "id": "revisions-21-1",
+          "text": "unknown",
+          "right": true
+        }
+      ]
+    }
+  }
+}

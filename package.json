@@ -1,0 +1,62 @@
+{
+  "name": "atlas-engram",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4311 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "start": "vite preview --host 127.0.0.1 --port 4311 --strictPort",
+    "test": "node --test test/*.test.ts",
+    "bench": "node test/bench.ts",
+    "e2e": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "evaluate": "node bench/quick.ts",
+    "evaluate:retrieval": "node bench/scifact.ts",
+    "evaluate:answers": "node bench/answers.ts 401 work/qa-prompts.json",
+    "evaluate:load": "node bench/load.ts",
+    "evaluate:time": "node bench/chronology.ts",
+    "evaluate:finance": "node bench/finqa.ts",
+    "evaluate:passages": "node bench/evidence.ts",
+    "evaluate:reader": "node bench/reading.ts",
+    "test:reports": "node test/field.mjs",
+    "test:space": "node test/spatial/e2e.mjs && node test/spatial/readability.mjs && node test/spatial/routes.mjs",
+    "test:frames": "node test/spatial/perf.mjs",
+    "test:flows": "playwright test test/desk.spec.ts test/research.spec.ts test/private.spec.ts test/lab.spec.ts",
+    "test:models": "node bench/verify-models.mjs",
+    "verify": "npm run test:models && npm test && npm run evaluate && npm run build",
+    "engram": "node engram/cli.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@huggingface/tokenizers": "^0.2.0",
+    "idb": "^8.0.4",
+    "lucide-react": "^1.91.0",
+    "onnxruntime-web": "^1.31.1",
+    "papaparse": "^5.7.1",
+    "parse5": "^8.1.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "valibot": "^1.6.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "description": "A local-first investigation engine with replayable evidence, counterfactual tests and temporal memory."
+}

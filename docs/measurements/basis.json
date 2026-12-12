@@ -1,0 +1,266 @@
+{
+  "engine": {
+    "digest": "100240ee85eec487c5fd706753af2cb1e089b4076e009653f21323aa5bc23e2f",
+    "files": {
+      "mcp/ask.ts": "e1ab09105a3d1db89911125bdd056a461bcede5b62062e01cbe268fad0a417f2",
+      "mcp/client.ts": "0f6470cb0147cdb793e6202ef10ae1541a7e748381d7ff59611b75b19e8599f5",
+      "mcp/source.mjs": "649c1133c1e8d0390741cc8feee64e0f6ec6512ca7c88d1201d58e5ebeab35e7",
+      "mcp/stress.ts": "c46e269b76d8e7b646eeae8fb7b5b7c3dceead85dd5651925dd5a1491f18fe7a",
+      "src/engine/analysis/attribution.ts": "bf5aca168256e85b21b940911185f1966a57e5613cc2b0c1771a0cdb294f0360",
+      "src/engine/analysis/audit.ts": "ecabec4a0d6b2679a1d66e0696b1b27f1837721df6f835453a420a4d14c024ab",
+      "src/engine/analysis/catalog.ts": "68bd77e99bbf0f6df3b71986fdaa38f7c73ee1f41f2288d606b36c27269a43b6",
+      "src/engine/analysis/compare.ts": "f57a0bf57330c53929d47358f44d9b6cd80a567a6d2381f3249c7a75003c2c86",
+      "src/engine/analysis/links.ts": "0b973ca32e4503900286de40e78a8aefe0aaed926f277e7b33dae14afa181e5e",
+      "src/engine/analysis/paths.ts": "6cf82662bffc99d08d8f5707526ddb6134c88d0491dd5bcee812aa40dbd325cd",
+      "src/engine/analysis/request.ts": "f7c9a30c15a5bd107b5463d894ec49fc68527520074d8f2e6cef248d4e532efc",
+      "src/engine/analysis/results.ts": "968e23488252834e9e0ad79480dfa2851f948d4cf596a0ed3ad2c3179719c67b",
+      "src/engine/analysis/route.ts": "86f549f92d97aae7ec827774de95b4fb1894e5bd8772d6355f80a221dd35cc33",
+      "src/engine/archive.ts": "0aa0a1c1901ff7db2431be0c249cb3298bbfe3020865652b55f5be0f1246b3aa",
+      "src/engine/collection.ts": "a087d4710ed8002d2ac317e20aecdaed6dfc62d8f02b37965b54187182c1be34",
+      "src/engine/enterprise.ts": "f2ab1bc84f237201ec2753d06c77570a76fb4665621b2fafcfdbce9f3780e8d1",
+      "src/engine/evidence.ts": "f77e339596e68be6020a386a6382eac3311fc986d657fbd581b07421db21c789",
+      "src/engine/experiments.ts": "0b1d6dd1f947314f029ec27fe39ae00cd9e50dbca4eb56545b58351c30f8131d",
+      "src/engine/html.ts": "ab619526298d47db7a9e77fd8afd40834df0dd6930df0814f61e72612fd3af3c",
+      "src/engine/ingest.ts": "cc24e3bb463ed8fa9d399c3e42de678b62d355707a69e15f6cc7da02a6169bc0",
+      "src/engine/intake/language.ts": "bab8ea23e026d9ae02e06ad7d53da312436c2dc5e82377122799ff7192cd755f",
+      "src/engine/intake/measure.ts": "6bcfd17f9b4e7942e099a8c2399c838a6882182c79bc1df7fbab3272ac706868",
+      "src/engine/intake/statements.ts": "71a8e6ee6c23311270c9319eef6ee339808604501a7b43a79dd95a7d9290d57b",
+      "src/engine/intake/tables.ts": "9f12b49a16fbf2e5b096f57bf17fe1ec36b55e42b0ba4a6431e49c998ab9966d",
+      "src/engine/investigate.ts": "d8c033700d72d76a4408608d7596f9ccb86b41be7dabe0a43d9d6032c2731579",
+      "src/engine/library.ts": "df64afe4fe835d8edf9c90568ff86cdba630d5029c98116b0e71e9c4587237f6",
+      "src/engine/model.ts": "91bde4f1d86577b24ffefee8b2e016be4ccd12a632bb3c18c2d50f146eeb9643",
+      "src/engine/pdf.ts": "09fa7a246b1819076a3f1e115e6cc46e13705ea5903e4e7b7aa93b9009d43bb8",
+      "src/engine/proofs.ts": "7606bfc377d40613a967a9ca3b0189815352ecfdbdfff8db8c8033740ff3c2cb",
+      "src/engine/relations.ts": "65655fa20443bcb37a767aa46015581d46af2350d0fb4b95826272e26e6e6ebd",
+      "src/engine/review.ts": "332a89caf95c80cb58515968038f393d80ee6b1aaad3dc7b741abf743e93c814",
+      "src/engine/search.ts": "a81be09b9632aa27cda3ad0d01748e7dd32d93126ff66ac0c5aedca477142f26",
+      "src/engine/worlds.ts": "b63274d8c3e84af3fbef598a5a3294ff453dc5b21caf3d33b0abc280b7b69874"
+    }
+  },
+  "elapsedMs": 789.2825,
+  "total": 15,
+  "passed": 15,
+  "cases": [
+    {
+      "entity": "Coca-Cola",
+      "sha256": "ed6b05ffe54922bc67f4712b761c8986e3d7d199e40a5e692f57c7ddbf85c61d",
+      "file": "ko.html",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-010047/ko-20251231.htm",
+      "elapsedMs": 783.963166,
+      "pages": 1,
+      "revision": "8bd30f1ac67b7bae2ab92f5dab58a1bf407787ab160f1db796f992db3ce1b918",
+      "indexed": 3293,
+      "checked": 15,
+      "passed": 15,
+      "wrongReported": 0,
+      "rows": [
+        {
+          "label": "Coca-Cola · Revenue FY2025",
+          "expected": 47941000000,
+          "found": 47941000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 923 · FY2025 (header 919–922, units 920)",
+            "Line 2321 · FY2025 (header 2318, units 2316)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Revenue FY2024",
+          "expected": 47061000000,
+          "found": 47061000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 923 · FY2024 (header 919–922, units 920)",
+            "Line 2321 · FY2024 (header 2318, units 2316)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Revenue FY2023",
+          "expected": 45754000000,
+          "found": 45754000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 923 · FY2023 (header 919–922, units 920)",
+            "Line 2321 · FY2023 (header 2318, units 2316)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Gross profit FY2025",
+          "expected": 29544000000,
+          "found": 29544000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 925 · FY2025 (header 919–922, units 920) · currency line 923"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Gross profit FY2024",
+          "expected": 28737000000,
+          "found": 28737000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 925 · FY2024 (header 919–922, units 920) · currency line 923"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Gross profit FY2023",
+          "expected": 27234000000,
+          "found": 27234000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 925 · FY2023 (header 919–922, units 920) · currency line 923"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Operating income FY2025",
+          "expected": 13762000000,
+          "found": 13762000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 714",
+            "Line 928 · FY2025 (header 919–922, units 920) · currency line 923"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Operating income FY2024",
+          "expected": 9992000000,
+          "found": 9992000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 714",
+            "Line 928 · FY2024 (header 919–922, units 920) · currency line 923"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Operating income FY2023",
+          "expected": 11311000000,
+          "found": 11311000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 928 · FY2023 (header 919–922, units 920) · currency line 923"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Net income FY2025",
+          "expected": 13137000000,
+          "found": 13137000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 935 · FY2025 (header 919–922, units 920) · currency line 923",
+            "Line 951 · FY2025 (header 950, units 948)",
+            "Line 1014 · FY2025 (header 1012, units 1010)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Net income FY2024",
+          "expected": 10649000000,
+          "found": 10649000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 935 · FY2024 (header 919–922, units 920) · currency line 923",
+            "Line 951 · FY2024 (header 950, units 948)",
+            "Line 1014 · FY2024 (header 1012, units 1010)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Net income FY2023",
+          "expected": 10703000000,
+          "found": 10703000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 935 · FY2023 (header 919–922, units 920) · currency line 923",
+            "Line 951 · FY2023 (header 950, units 948)",
+            "Line 1014 · FY2023 (header 1012, units 1010)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Cost of sales FY2025",
+          "expected": 18397000000,
+          "found": 18397000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 924 · FY2025 (header 919–922, units 920) · currency line 923"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Cost of sales FY2024",
+          "expected": 18324000000,
+          "found": 18324000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 924 · FY2024 (header 919–922, units 920) · currency line 923"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Coca-Cola · Cost of sales FY2023",
+          "expected": 18520000000,
+          "found": 18520000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 924 · FY2023 (header 919–922, units 920) · currency line 923"
+          ],
+          "passed": true
+        }
+      ],
+      "queries": [
+        {
+          "question": "Did Coca-Cola operating income grow faster than sales from 2023 to 2025?",
+          "status": "Derived",
+          "answer": "Coca-Cola · FY2023 → FY2025 — Operating income 21.6692% vs. Revenue 4.7799%. Operating income had the higher rate by 16.8893 pp.",
+          "refs": [
+            "Line 928 · FY2023 (header 919–922, units 920) · currency line 923",
+            "Line 714",
+            "Line 928 · FY2025 (header 919–922, units 920) · currency line 923",
+            "Line 923 · FY2023 (header 919–922, units 920)",
+            "Line 2321 · FY2023 (header 2318, units 2316)",
+            "Line 923 · FY2025 (header 919–922, units 920)",
+            "Line 2321 · FY2025 (header 2318, units 2316)"
+          ]
+        },
+        {
+          "question": "How much was Coca-Cola gross profit in 2024?",
+          "status": "Reported",
+          "answer": "Coca-Cola · Gross profit FY2024: $28,737,000,000",
+          "refs": [
+            "Line 925 · FY2024 (header 919–922, units 920) · currency line 923"
+          ]
+        },
+        {
+          "question": "What was Coca-Cola revenue in FY2027?",
+          "status": "Unknown",
+          "answer": "Missing: Coca-Cola · Revenue FY2027.",
+          "refs": []
+        }
+      ]
+    }
+  ]
+}

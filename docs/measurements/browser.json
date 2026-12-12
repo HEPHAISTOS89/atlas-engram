@@ -1,0 +1,19 @@
+{
+  "sha256": "d5395001832d7f07229a466193df34386ca0c49d6c3d37a1a1b47593e8558bda",
+  "bytes": 2629179,
+  "sources": 10,
+  "errors": [],
+  "measures": {
+    "importThroughUniverseMs": 970.3079579999999,
+    "clickThroughReportMs": 5922.757375,
+    "reopenedQuestionMs": 4948.603708000001
+  },
+  "version": "158.0.8127.108",
+  "points": "Hide passages\n21,752 points",
+  "filtered": "Show passages\n319 points",
+  "fingerprint": "9ed32a5347e7cb8aaf974807dc1a457d6d04e365b5d6496ab371c44a3307fec0",
+  "openedCitation": true,
+  "sameAfterRelaunch": true,
+  "changedQuestion": true,
+  "passed": true
+}

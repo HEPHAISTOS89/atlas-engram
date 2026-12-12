@@ -1,0 +1,90 @@
+{
+  "environment": {
+    "node": "v24.14.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M2 Pro"
+  },
+  "seconds": 168.86993,
+  "passage": {
+    "k": 3,
+    "condition": "Sentences in cited papers, questions with rationales only",
+    "queries": 188,
+    "candidates": 2155,
+    "relevant": 366,
+    "lexical": {
+      "precision": 0.34752,
+      "recall": 0.63998,
+      "hit": 0.79787,
+      "one": 0.53723,
+      "mrr": 0.64982,
+      "ndcg": 0.59919
+    },
+    "vector": {
+      "precision": 0.34574,
+      "recall": 0.61819,
+      "hit": 0.80319,
+      "one": 0.54255,
+      "mrr": 0.65691,
+      "ndcg": 0.59455
+    },
+    "hybrid": {
+      "precision": 0.35816,
+      "recall": 0.66056,
+      "hit": 0.84574,
+      "one": 0.58511,
+      "mrr": 0.70301,
+      "ndcg": 0.63472
+    }
+  },
+  "nli": {
+    "condition": "Human rationale spans against their claims. One pair per rationale; correlated examples. Label order: support, contradict, unclear.",
+    "threshold": 0.8,
+    "total": 338,
+    "confident": 74,
+    "correct": 67,
+    "unconditional": 0.19822,
+    "selective": 0.90541,
+    "contradiction": {
+      "gold": 122,
+      "predicted": 43,
+      "truePositive": 36,
+      "precision": 0.83721,
+      "recall": 0.29508
+    },
+    "matrix": {
+      "SUPPORT": [
+        31,
+        7,
+        178
+      ],
+      "CONTRADICT": [
+        0,
+        36,
+        86
+      ],
+      "UNLABELED": [
+        0,
+        7,
+        100
+      ]
+    },
+    "unlabeledNote": "Separately, a top lexical/concept sentence for claims with no gold evidence. Not a labeled neutral class.",
+    "latencyMs": {
+      "n": 445,
+      "p50": 149.35979,
+      "p95": 330.44221,
+      "p99": 490.72563,
+      "max": 559.30808
+    },
+    "truncated": 0,
+    "errorIds": [
+      141,
+      218,
+      911,
+      1290,
+      1335
+    ]
+  },
+  "peakRSSBytes": 795328512
+}

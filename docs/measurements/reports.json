@@ -1,0 +1,776 @@
+{
+  "manifest": [
+    {
+      "file": "ms20.html",
+      "url": "https://www.microsoft.com/investor/reports/ar20/index.html",
+      "bytes": 494373,
+      "sha256": "b939782ac1746c2400ef35fe2cb8660de3a75231bc8e263f735fe04196741eaa",
+      "lines": 1836
+    },
+    {
+      "file": "ms21.html",
+      "url": "https://www.microsoft.com/investor/reports/ar21/index.html",
+      "bytes": 486756,
+      "sha256": "1b6db1bd35aa5c5f6fb5867fb525a951d04844fa49f726af354b70e02b026e2a",
+      "lines": 1804
+    },
+    {
+      "file": "ms22.html",
+      "url": "https://www.microsoft.com/investor/reports/ar22/index.html",
+      "bytes": 654921,
+      "sha256": "929b24a9bf4faaa417610223e13b1e72ac28976faec016f7f307425e829491f2",
+      "lines": 1806
+    },
+    {
+      "file": "ms23.html",
+      "url": "https://www.microsoft.com/investor/reports/ar23/index.html",
+      "bytes": 486646,
+      "sha256": "5a136f3681efc2136e99ce39add47bc0ae21623b36924ef9e86c9436e8647b2f",
+      "lines": 1816
+    },
+    {
+      "file": "ms24.html",
+      "url": "https://www.microsoft.com/investor/reports/ar24/index.html",
+      "bytes": 486883,
+      "sha256": "2b49e38b25f3bea8634b603ad5db64ba0803f27e27f93cc406884e6990974065",
+      "lines": 1828
+    },
+    {
+      "file": "ms25.html",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html",
+      "bytes": 601259,
+      "sha256": "564154a15ac28c0f7f72f304ae26b74c29cfca9f3eafe8d59595776769d621ca",
+      "lines": 1669
+    },
+    {
+      "file": "transcript-ms25.html",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q4",
+      "bytes": 353792,
+      "sha256": "7cc604837ff924916ab8b1ced6c4eef8d7fac24e90c036917ed114d581eb6d46",
+      "lines": 278
+    }
+  ],
+  "revision": "beb8f03ac4dfca2c628a8065e246e16bbca0da220f8a3c0af3167e371da87eb5",
+  "pages": 3,
+  "documents": 7,
+  "bytes": 1665969,
+  "entries": 11990,
+  "numericObservations": 194,
+  "conflicts": [],
+  "query": "Did Microsoft grow R&D faster than sales from 2020 to 2025?",
+  "status": "Derived",
+  "answer": "Microsoft · FY2020 → FY2025 — R&D 68.6024% vs. Revenue 96.9891%. Revenue had the higher rate by 28.3867 pp.",
+  "output": [
+    [
+      {
+        "label": "R&D",
+        "start": 19269000000,
+        "end": 32488000000,
+        "percent": 68.60241839223623
+      },
+      {
+        "label": "Revenue",
+        "start": 143015000000,
+        "end": 281724000000,
+        "percent": 96.98912701464882
+      }
+    ]
+  ],
+  "passed": 18,
+  "checks": [
+    {
+      "label": "Microsoft · Revenue FY2020",
+      "expected": 143015000000,
+      "observed": 143015000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2020",
+          "locator": "Line 692 · FY2020 (header 688, units 687) · currency line 690"
+        },
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 670 · FY2020 (header 666, units 665) · currency line 668"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 688 · FY2020 (header 684, units 683) · currency line 686"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Revenue FY2021",
+      "expected": 168088000000,
+      "observed": 168088000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 670 · FY2021 (header 666, units 665) · currency line 668"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 688 · FY2021 (header 684, units 683) · currency line 686"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 700 · FY2021 (header 696, units 695) · currency line 698"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Revenue FY2022",
+      "expected": 198270000000,
+      "observed": 198270000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 688 · FY2022 (header 684, units 683) · currency line 686"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 700 · FY2022 (header 696, units 695) · currency line 698"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 668 · FY2022 (header 664, units 663) · currency line 666"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Revenue FY2023",
+      "expected": 211915000000,
+      "observed": 211915000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 700 · FY2023 (header 696, units 695) · currency line 698"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 668 · FY2023 (header 664, units 663) · currency line 666"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 571 · FY2023 (header 567, units 566) · currency line 569"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 1474 · FY2023 (header 1457, units 1456, scope 1473: Total)"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Revenue FY2024",
+      "expected": 245122000000,
+      "observed": 245122000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 668 · FY2024 (header 664, units 663) · currency line 666"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 571 · FY2024 (header 567, units 566) · currency line 569"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 1474 · FY2024 (header 1457, units 1456, scope 1473: Total)"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Revenue FY2025",
+      "expected": 281724000000,
+      "observed": 281724000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 571 · FY2025 (header 567, units 566) · currency line 569"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 1474 · FY2025 (header 1457, units 1456, scope 1473: Total)"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · R&D FY2020",
+      "expected": 19269000000,
+      "observed": 19269000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2020",
+          "locator": "Line 698 · FY2020 (header 688, units 687) · currency line 690"
+        },
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 676 · FY2020 (header 666, units 665) · currency line 668"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 694 · FY2020 (header 684, units 683) · currency line 686"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · R&D FY2021",
+      "expected": 20716000000,
+      "observed": 20716000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 676 · FY2021 (header 666, units 665) · currency line 668"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 694 · FY2021 (header 684, units 683) · currency line 686"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 706 · FY2021 (header 696, units 695) · currency line 698"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · R&D FY2022",
+      "expected": 24512000000,
+      "observed": 24512000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 694 · FY2022 (header 684, units 683) · currency line 686"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 706 · FY2022 (header 696, units 695) · currency line 698"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 674 · FY2022 (header 664, units 663) · currency line 666"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · R&D FY2023",
+      "expected": 27195000000,
+      "observed": 27195000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 706 · FY2023 (header 696, units 695) · currency line 698"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 674 · FY2023 (header 664, units 663) · currency line 666"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 577 · FY2023 (header 567, units 566) · currency line 569"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · R&D FY2024",
+      "expected": 29510000000,
+      "observed": 29510000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 674 · FY2024 (header 664, units 663) · currency line 666"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 577 · FY2024 (header 567, units 566) · currency line 569"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · R&D FY2025",
+      "expected": 32488000000,
+      "observed": 32488000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 577 · FY2025 (header 567, units 566) · currency line 569"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Net income FY2020",
+      "expected": 44281000000,
+      "observed": 44281000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2020",
+          "locator": "Line 705 · FY2020 (header 688, units 687)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2020",
+          "locator": "Line 717 · FY2020 (header 716, units 715)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2020",
+          "locator": "Line 774 · FY2020 (header 772, units 771)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2020",
+          "locator": "Line 827 · FY2020 (header 817, units 816) · currency line 819"
+        },
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 683 · FY2020 (header 666, units 665)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 695 · FY2020 (header 694, units 693)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 752 · FY2020 (header 750, units 749)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 803 · FY2020 (header 793, units 792) · currency line 795"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 701 · FY2020 (header 684, units 683)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 713 · FY2020 (header 712, units 711)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 770 · FY2020 (header 768, units 767)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 821 · FY2020 (header 811, units 810) · currency line 813"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Net income FY2021",
+      "expected": 61271000000,
+      "observed": 61271000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 683 · FY2021 (header 666, units 665)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 695 · FY2021 (header 694, units 693)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 752 · FY2021 (header 750, units 749)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2021",
+          "locator": "Line 803 · FY2021 (header 793, units 792) · currency line 795"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 701 · FY2021 (header 684, units 683)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 713 · FY2021 (header 712, units 711)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 770 · FY2021 (header 768, units 767)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 821 · FY2021 (header 811, units 810) · currency line 813"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 713 · FY2021 (header 696, units 695)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 725 · FY2021 (header 724, units 723)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 782 · FY2021 (header 780, units 779)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 833 · FY2021 (header 823, units 822) · currency line 825"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Net income FY2022",
+      "expected": 72738000000,
+      "observed": 72738000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 701 · FY2022 (header 684, units 683)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 713 · FY2022 (header 712, units 711)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 770 · FY2022 (header 768, units 767)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2022",
+          "locator": "Line 821 · FY2022 (header 811, units 810) · currency line 813"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 713 · FY2022 (header 696, units 695)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 725 · FY2022 (header 724, units 723)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 782 · FY2022 (header 780, units 779)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 833 · FY2022 (header 823, units 822) · currency line 825"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 681 · FY2022 (header 664, units 663)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 693 · FY2022 (header 692, units 691)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 751 · FY2022 (header 749, units 748)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 803 · FY2022 (header 793, units 792) · currency line 795"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Net income FY2023",
+      "expected": 72361000000,
+      "observed": 72361000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 713 · FY2023 (header 696, units 695)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 725 · FY2023 (header 724, units 723)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 782 · FY2023 (header 780, units 779)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2023",
+          "locator": "Line 833 · FY2023 (header 823, units 822) · currency line 825"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 681 · FY2023 (header 664, units 663)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 693 · FY2023 (header 692, units 691)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 751 · FY2023 (header 749, units 748)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 803 · FY2023 (header 793, units 792) · currency line 795"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 584 · FY2023 (header 567, units 566)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 596 · FY2023 (header 595, units 594)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 654 · FY2023 (header 652, units 651)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 706 · FY2023 (header 696, units 695) · currency line 698"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Net income FY2024",
+      "expected": 88136000000,
+      "observed": 88136000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 681 · FY2024 (header 664, units 663)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 693 · FY2024 (header 692, units 691)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 751 · FY2024 (header 749, units 748)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2024",
+          "locator": "Line 803 · FY2024 (header 793, units 792) · currency line 795"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 584 · FY2024 (header 567, units 566)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 596 · FY2024 (header 595, units 594)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 654 · FY2024 (header 652, units 651)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 706 · FY2024 (header 696, units 695) · currency line 698"
+        }
+      ]
+    },
+    {
+      "label": "Microsoft · Net income FY2025",
+      "expected": 101832000000,
+      "observed": 101832000000,
+      "unit": "USD",
+      "status": "Reported",
+      "passed": true,
+      "references": [
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 584 · FY2025 (header 567, units 566)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 596 · FY2025 (header 595, units 594)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 654 · FY2025 (header 652, units 651)"
+        },
+        {
+          "document": "Microsoft · Annual report FY2025",
+          "locator": "Line 706 · FY2025 (header 696, units 695) · currency line 698"
+        }
+      ]
+    }
+  ],
+  "searches": [
+    {
+      "question": "Why did Microsoft research and development expenses increase in 2025?",
+      "status": "Matches",
+      "steps": [
+        "Planner",
+        "Archivist",
+        "Indexer",
+        "Retriever",
+        "Calculator",
+        "Resolver",
+        "Planner · revision",
+        "Coverage",
+        "Analyst",
+        "Attribution",
+        "Verifier",
+        "Independent audit"
+      ],
+      "sources": [
+        {
+          "source": "Microsoft · Annual report FY2024",
+          "locator": "Line 674 · FY2024 (header 664, units 663) · currency line 666"
+        },
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 577 · FY2024 (header 567, units 566) · currency line 569"
+        },
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 577 · FY2025 (header 567, units 566) · currency line 569"
+        },
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 418"
+        }
+      ]
+    },
+    {
+      "question": "How did operating efficiently affect the operating margin?",
+      "status": "Unknown",
+      "steps": [
+        "Planner",
+        "Archivist",
+        "Indexer",
+        "Retriever",
+        "Calculator",
+        "Resolver",
+        "Planner · revision",
+        "Verifier",
+        "Independent audit"
+      ],
+      "sources": [
+        {
+          "source": "Microsoft · Q4 FY2025 earnings transcript",
+          "locator": "Line 135"
+        },
+        {
+          "source": "Microsoft · Annual report FY2020",
+          "locator": "Line 408"
+        },
+        {
+          "source": "Microsoft · Annual report FY2020",
+          "locator": "Line 461"
+        },
+        {
+          "source": "Microsoft · Annual report FY2022",
+          "locator": "Line 467"
+        }
+      ]
+    },
+    {
+      "question": "What is the margin impact of Azure efficiency gains?",
+      "status": "Matches",
+      "steps": [
+        "Planner",
+        "Archivist",
+        "Indexer",
+        "Retriever",
+        "Calculator",
+        "Resolver",
+        "Planner · revision",
+        "Verifier",
+        "Independent audit"
+      ],
+      "sources": [
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 355"
+        },
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 399"
+        },
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 391"
+        },
+        {
+          "source": "Microsoft · Q4 FY2025 earnings transcript",
+          "locator": "Line 133"
+        }
+      ]
+    },
+    {
+      "question": "Did the CEO attribute 2025 R&D growth to a management buyout?",
+      "status": "Unknown",
+      "steps": [
+        "Planner",
+        "Archivist",
+        "Indexer",
+        "Retriever",
+        "Calculator",
+        "Resolver",
+        "Planner · revision",
+        "Verifier",
+        "Independent audit"
+      ],
+      "sources": [
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 231"
+        },
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 411"
+        },
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 764"
+        },
+        {
+          "source": "Microsoft · Annual report FY2025",
+          "locator": "Line 1626"
+        }
+      ]
+    }
+  ],
+  "ms": {
+    "html": 285.930334,
+    "mcpAndExtract": 335.872541,
+    "question": 441.770084
+  }
+}

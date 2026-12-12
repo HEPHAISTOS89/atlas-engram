@@ -1,0 +1,430 @@
+{
+  "revision": "6cc7fcc0f659bb893ca9318029c35dc5cb1505dfdc7aba0cf978887dda03f03d",
+  "pages": 6,
+  "question": "Over the last five years, which companies increased their R&D spending significantly faster than their revenue, and what explanations did their executives provide for this divergence?",
+  "status": "Derived",
+  "answer": "R&D growth exceeded revenue growth in 2 of 3 comparable series: Alphabet, Apple. This compares rates only; significance requires a defined threshold or statistical test. Partial-period context only. The sources do not establish a cause for the full period.",
+  "formula": "Growth = (end − start) ÷ start × 100",
+  "steps": [
+    {
+      "actor": "Planner",
+      "ms": 0.6294579999999996,
+      "detail": "Look up over, last, five, years, companies, increased, research; separate an exact finding from related passages."
+    },
+    {
+      "actor": "Archivist",
+      "ms": 0.5813339999999982,
+      "detail": "17 of 17 sources pass dates, revisions and access."
+    },
+    {
+      "actor": "Indexer",
+      "ms": 1.3502909999999986,
+      "detail": "57 records · 110 distinct terms."
+    },
+    {
+      "actor": "Retriever",
+      "ms": 1.4350419999999815,
+      "detail": "39 matches using BM25, sparse concepts and dependency links."
+    },
+    {
+      "actor": "Calculator",
+      "ms": 0.6921669999999835,
+      "detail": "No unique direct result. Try a dimensioned comparison."
+    },
+    {
+      "actor": "Resolver",
+      "ms": 0.435292000000004,
+      "detail": "54 eligible fields. Re-plan from the entities, units and periods in this archive."
+    },
+    {
+      "actor": "Planner · revision",
+      "ms": 1.9799580000000105,
+      "detail": "growth · R&D / Revenue · 2020 → 2025 · seek attributed context"
+    },
+    {
+      "actor": "Coverage",
+      "ms": 0.14883299999999622,
+      "detail": "3 entities · R&D, Revenue · all requested cells filled."
+    },
+    {
+      "actor": "Analyst",
+      "ms": 1.6768329999999878,
+      "detail": "3 of 3 comparisons resolved. No interpolation or currency conversion."
+    },
+    {
+      "actor": "Attribution",
+      "ms": 1.4412080000000174,
+      "detail": "2 of 2 series with period-specific context for R&D. No causal inference."
+    },
+    {
+      "actor": "Verifier",
+      "ms": 0.1249170000000106,
+      "detail": "14 traceable excerpts across 8 sources. Checked scope, not real-world truth."
+    },
+    {
+      "actor": "Independent audit",
+      "ms": 0.41100000000000136,
+      "detail": "14 graph nodes checked · 9 calculations cross-checked against the cited ledger. No claim of source accuracy."
+    }
+  ],
+  "scope": {
+    "known": "2026-12-12",
+    "valid": "2026-12-12",
+    "absent": [],
+    "excluded": []
+  },
+  "statements": [
+    {
+      "kind": "calculation",
+      "title": "Alphabet · FY2020 → FY2025",
+      "body": "R&D: $27,573,000,000 → $61,087,000,000 (121.5464%). Revenue: $182,527,000,000 → $402,836,000,000 (120.6994%). R&D had the higher rate by 0.847 pp.",
+      "series": [
+        {
+          "label": "R&D",
+          "start": 27573000000,
+          "end": 61087000000,
+          "percent": 121.54644035832153
+        },
+        {
+          "label": "Revenue",
+          "start": 182527000000,
+          "end": 402836000000,
+          "percent": 120.6994033759389
+        }
+      ],
+      "proof": [
+        {
+          "op": "change",
+          "value": 121.54644035832153,
+          "label": "Alphabet · FY2020 → FY2025 · R&D growth",
+          "inputs": [
+            "f:alphabet · r&d fy2025",
+            "f:alphabet · r&d fy2020"
+          ]
+        },
+        {
+          "op": "change",
+          "value": 120.6994033759389,
+          "label": "Alphabet · FY2020 → FY2025 · Revenue growth",
+          "inputs": [
+            "f:alphabet · revenue fy2025",
+            "f:alphabet · revenue fy2020"
+          ]
+        },
+        {
+          "op": "difference",
+          "value": 0.8470369823826331,
+          "label": "Alphabet · FY2020 → FY2025 · R&D less Revenue growth",
+          "inputs": [
+            0,
+            1
+          ]
+        }
+      ],
+      "references": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "kind": "calculation",
+      "title": "Apple · FY2020 → FY2025",
+      "body": "R&D: $18,752,000,000 → $34,550,000,000 (84.247%). Revenue: $274,515,000,000 → $416,161,000,000 (51.5986%). R&D had the higher rate by 32.6484 pp.",
+      "series": [
+        {
+          "label": "R&D",
+          "start": 18752000000,
+          "end": 34550000000,
+          "percent": 84.24701365187714
+        },
+        {
+          "label": "Revenue",
+          "start": 274515000000,
+          "end": 416161000000,
+          "percent": 51.598637597216914
+        }
+      ],
+      "proof": [
+        {
+          "op": "change",
+          "value": 84.24701365187714,
+          "label": "Apple · FY2020 → FY2025 · R&D growth",
+          "inputs": [
+            "f:apple · r&d fy2025",
+            "f:apple · r&d fy2020"
+          ]
+        },
+        {
+          "op": "change",
+          "value": 51.598637597216914,
+          "label": "Apple · FY2020 → FY2025 · Revenue growth",
+          "inputs": [
+            "f:apple · revenue fy2025",
+            "f:apple · revenue fy2020"
+          ]
+        },
+        {
+          "op": "difference",
+          "value": 32.648376054660226,
+          "label": "Apple · FY2020 → FY2025 · R&D less Revenue growth",
+          "inputs": [
+            0,
+            1
+          ]
+        }
+      ],
+      "references": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "kind": "calculation",
+      "title": "Microsoft · FY2020 → FY2025",
+      "body": "R&D: $19,269,000,000 → $32,488,000,000 (68.6024%). Revenue: $143,015,000,000 → $281,724,000,000 (96.9891%). Revenue had the higher rate by 28.3867 pp.",
+      "series": [
+        {
+          "label": "R&D",
+          "start": 19269000000,
+          "end": 32488000000,
+          "percent": 68.60241839223623
+        },
+        {
+          "label": "Revenue",
+          "start": 143015000000,
+          "end": 281724000000,
+          "percent": 96.98912701464882
+        }
+      ],
+      "proof": [
+        {
+          "op": "change",
+          "value": 68.60241839223623,
+          "label": "Microsoft · FY2020 → FY2025 · R&D growth",
+          "inputs": [
+            "f:microsoft · r&d fy2025",
+            "f:microsoft · r&d fy2020"
+          ]
+        },
+        {
+          "op": "change",
+          "value": 96.98912701464882,
+          "label": "Microsoft · FY2020 → FY2025 · Revenue growth",
+          "inputs": [
+            "f:microsoft · revenue fy2025",
+            "f:microsoft · revenue fy2020"
+          ]
+        },
+        {
+          "op": "difference",
+          "value": -28.386708622412584,
+          "label": "Microsoft · FY2020 → FY2025 · R&D less Revenue growth",
+          "inputs": [
+            0,
+            1
+          ]
+        }
+      ],
+      "references": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "kind": "quote",
+      "title": "Alphabet · Q4 FY2025 · R&D · Management statement",
+      "body": "R&D expense increased by 42%, driven by compensation and depreciation.",
+      "references": [
+        13
+      ]
+    },
+    {
+      "kind": "quote",
+      "title": "Apple · FY2025 · R&D · Source context",
+      "body": "The growth in R&D expense during 2025 compared to 2024 was primarily driven by increases in headcount-related expenses and infrastructure-related costs.",
+      "references": [
+        14
+      ]
+    },
+    {
+      "kind": "gap",
+      "title": "Apple",
+      "body": "No directly attributable executive explanation for this period was found.",
+      "references": []
+    }
+  ],
+  "citations": [
+    {
+      "id": 1,
+      "title": "Alphabet · FY2022 · 10-K · Income p. 48",
+      "known": "2023-02-03",
+      "valid": "2022-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+      "label": "Alphabet · R&D FY2020",
+      "value": 27573000000,
+      "unit": "USD",
+      "locator": "Record 3 · 2020 · Line 3",
+      "quote": "Research and development,39500,31562,27573"
+    },
+    {
+      "id": 2,
+      "title": "Alphabet · FY2025 · 10-K · Income p. 49",
+      "known": "2026-02-05",
+      "valid": "2025-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "label": "Alphabet · R&D FY2025",
+      "value": 61087000000,
+      "unit": "USD",
+      "locator": "Record 3 · 2025 · Line 3",
+      "quote": "Research and development,61087,49326,45427"
+    },
+    {
+      "id": 3,
+      "title": "Alphabet · FY2022 · 10-K · Income p. 48",
+      "known": "2023-02-03",
+      "valid": "2022-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+      "label": "Alphabet · Revenue FY2020",
+      "value": 182527000000,
+      "unit": "USD",
+      "locator": "Record 2 · 2020 · Line 2",
+      "quote": "Total revenue,282836,257637,182527"
+    },
+    {
+      "id": 4,
+      "title": "Alphabet · FY2025 · 10-K · Income p. 49",
+      "known": "2026-02-05",
+      "valid": "2025-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "label": "Alphabet · Revenue FY2025",
+      "value": 402836000000,
+      "unit": "USD",
+      "locator": "Record 2 · 2025 · Line 2",
+      "quote": "Total revenue,402836,350018,307394"
+    },
+    {
+      "id": 5,
+      "title": "Apple · FY2020 · 10-K · US GAAP",
+      "known": "2020-10-30",
+      "valid": "2020-09-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/0000320193-20-000096-index.html",
+      "label": "Apple · R&D FY2020",
+      "value": 18752000000,
+      "unit": "USD",
+      "locator": "Record 3 · 2020 · Line 3",
+      "quote": "Research and development,18752"
+    },
+    {
+      "id": 6,
+      "title": "Apple · FY2025 · 10-K · US GAAP",
+      "known": "2025-10-31",
+      "valid": "2025-09-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-index.html",
+      "label": "Apple · R&D FY2025",
+      "value": 34550000000,
+      "unit": "USD",
+      "locator": "Record 3 · 2025 · Line 3",
+      "quote": "Research and development,34550"
+    },
+    {
+      "id": 7,
+      "title": "Apple · FY2020 · 10-K · US GAAP",
+      "known": "2020-10-30",
+      "valid": "2020-09-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/0000320193-20-000096-index.html",
+      "label": "Apple · Revenue FY2020",
+      "value": 274515000000,
+      "unit": "USD",
+      "locator": "Record 2 · 2020 · Line 2",
+      "quote": "Total revenue,274515"
+    },
+    {
+      "id": 8,
+      "title": "Apple · FY2025 · 10-K · US GAAP",
+      "known": "2025-10-31",
+      "valid": "2025-09-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-index.html",
+      "label": "Apple · Revenue FY2025",
+      "value": 416161000000,
+      "unit": "USD",
+      "locator": "Record 2 · 2025 · Line 2",
+      "quote": "Total revenue,416161"
+    },
+    {
+      "id": 9,
+      "title": "Microsoft · FY2020 · Annual report · Income",
+      "known": "2020-07-30",
+      "valid": "2020-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar20/index.html",
+      "label": "Microsoft · R&D FY2020",
+      "value": 19269000000,
+      "unit": "USD",
+      "locator": "Record 3 · 2020 · Line 3",
+      "quote": "Research and development,19269"
+    },
+    {
+      "id": 10,
+      "title": "Microsoft · FY2025 · Annual report · Income",
+      "known": "2025-07-30",
+      "valid": "2025-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html",
+      "label": "Microsoft · R&D FY2025",
+      "value": 32488000000,
+      "unit": "USD",
+      "locator": "Record 3 · 2025 · Line 3",
+      "quote": "Research and development,32488"
+    },
+    {
+      "id": 11,
+      "title": "Microsoft · FY2020 · Annual report · Income",
+      "known": "2020-07-30",
+      "valid": "2020-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar20/index.html",
+      "label": "Microsoft · Revenue FY2020",
+      "value": 143015000000,
+      "unit": "USD",
+      "locator": "Record 2 · 2020 · Line 2",
+      "quote": "Total revenue,143015"
+    },
+    {
+      "id": 12,
+      "title": "Microsoft · FY2025 · Annual report · Income",
+      "known": "2025-07-30",
+      "valid": "2025-06-30",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html",
+      "label": "Microsoft · Revenue FY2025",
+      "value": 281724000000,
+      "unit": "USD",
+      "locator": "Record 2 · 2025 · Line 2",
+      "quote": "Total revenue,281724"
+    },
+    {
+      "id": 13,
+      "title": "Alphabet · Q4 FY2025 · Earnings call · CFO · Q4 costs",
+      "known": "2026-02-04",
+      "valid": "2025-12-31",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx",
+      "label": "R&D expense increased by 42%, driven by compensation and depr…",
+      "value": "R&D expense increased by 42%, driven by compensation and depreciation.",
+      "locator": "Line 1",
+      "quote": "R&D expense increased by 42%, driven by compensation and depreciation."
+    },
+    {
+      "id": 14,
+      "title": "Apple · FY2025 · 10-K · Item 7 · Operating Expenses",
+      "known": "2025-10-31",
+      "valid": "2025-09-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "label": "The growth in R&D expense during 2025 compared to 2024 was pr…",
+      "value": "The growth in R&D expense during 2025 compared to 2024 was primarily driven by increases in headcount-related expenses and infrastructure-related costs.",
+      "locator": "Line 1",
+      "quote": "The growth in R&D expense during 2025 compared to 2024 was primarily driven by increases in headcount-related expenses and infrastructure-related costs."
+    }
+  ]
+}

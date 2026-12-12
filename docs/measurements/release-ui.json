@@ -1,0 +1,23 @@
+{
+  "version": "158.0.8127.108",
+  "results": [
+    {
+      "file": "netflix.pdf",
+      "sha256": "d0cf5893dde03d467a3481932dd0ed712eb75073cd7d39a989b2772747fab327",
+      "question": "What was the Netflix operating margin in Q3 FY2025?",
+      "ratio": "28.2203%",
+      "sourcePage": "Page 12",
+      "errors": [],
+      "retainedAfterReload": true
+    },
+    {
+      "file": "att.pdf",
+      "sha256": "d82b6bf734ec55ec109ce98efa6d62bb51e37fbf7ca0c39352a004a5fe4de5b8",
+      "question": "What was the AT&T operating margin in Q4 FY2025?",
+      "ratio": "17.2952%",
+      "sourcePage": "Page 2",
+      "errors": [],
+      "retainedAfterReload": true
+    }
+  ]
+}

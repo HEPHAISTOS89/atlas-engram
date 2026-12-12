@@ -1,0 +1,424 @@
+{
+  "engine": {
+    "digest": "100240ee85eec487c5fd706753af2cb1e089b4076e009653f21323aa5bc23e2f",
+    "files": {
+      "mcp/ask.ts": "e1ab09105a3d1db89911125bdd056a461bcede5b62062e01cbe268fad0a417f2",
+      "mcp/client.ts": "0f6470cb0147cdb793e6202ef10ae1541a7e748381d7ff59611b75b19e8599f5",
+      "mcp/source.mjs": "649c1133c1e8d0390741cc8feee64e0f6ec6512ca7c88d1201d58e5ebeab35e7",
+      "mcp/stress.ts": "c46e269b76d8e7b646eeae8fb7b5b7c3dceead85dd5651925dd5a1491f18fe7a",
+      "src/engine/analysis/attribution.ts": "bf5aca168256e85b21b940911185f1966a57e5613cc2b0c1771a0cdb294f0360",
+      "src/engine/analysis/audit.ts": "ecabec4a0d6b2679a1d66e0696b1b27f1837721df6f835453a420a4d14c024ab",
+      "src/engine/analysis/catalog.ts": "68bd77e99bbf0f6df3b71986fdaa38f7c73ee1f41f2288d606b36c27269a43b6",
+      "src/engine/analysis/compare.ts": "f57a0bf57330c53929d47358f44d9b6cd80a567a6d2381f3249c7a75003c2c86",
+      "src/engine/analysis/links.ts": "0b973ca32e4503900286de40e78a8aefe0aaed926f277e7b33dae14afa181e5e",
+      "src/engine/analysis/paths.ts": "6cf82662bffc99d08d8f5707526ddb6134c88d0491dd5bcee812aa40dbd325cd",
+      "src/engine/analysis/request.ts": "f7c9a30c15a5bd107b5463d894ec49fc68527520074d8f2e6cef248d4e532efc",
+      "src/engine/analysis/results.ts": "968e23488252834e9e0ad79480dfa2851f948d4cf596a0ed3ad2c3179719c67b",
+      "src/engine/analysis/route.ts": "86f549f92d97aae7ec827774de95b4fb1894e5bd8772d6355f80a221dd35cc33",
+      "src/engine/archive.ts": "0aa0a1c1901ff7db2431be0c249cb3298bbfe3020865652b55f5be0f1246b3aa",
+      "src/engine/collection.ts": "a087d4710ed8002d2ac317e20aecdaed6dfc62d8f02b37965b54187182c1be34",
+      "src/engine/enterprise.ts": "f2ab1bc84f237201ec2753d06c77570a76fb4665621b2fafcfdbce9f3780e8d1",
+      "src/engine/evidence.ts": "f77e339596e68be6020a386a6382eac3311fc986d657fbd581b07421db21c789",
+      "src/engine/experiments.ts": "0b1d6dd1f947314f029ec27fe39ae00cd9e50dbca4eb56545b58351c30f8131d",
+      "src/engine/html.ts": "ab619526298d47db7a9e77fd8afd40834df0dd6930df0814f61e72612fd3af3c",
+      "src/engine/ingest.ts": "cc24e3bb463ed8fa9d399c3e42de678b62d355707a69e15f6cc7da02a6169bc0",
+      "src/engine/intake/language.ts": "bab8ea23e026d9ae02e06ad7d53da312436c2dc5e82377122799ff7192cd755f",
+      "src/engine/intake/measure.ts": "6bcfd17f9b4e7942e099a8c2399c838a6882182c79bc1df7fbab3272ac706868",
+      "src/engine/intake/statements.ts": "71a8e6ee6c23311270c9319eef6ee339808604501a7b43a79dd95a7d9290d57b",
+      "src/engine/intake/tables.ts": "9f12b49a16fbf2e5b096f57bf17fe1ec36b55e42b0ba4a6431e49c998ab9966d",
+      "src/engine/investigate.ts": "d8c033700d72d76a4408608d7596f9ccb86b41be7dabe0a43d9d6032c2731579",
+      "src/engine/library.ts": "df64afe4fe835d8edf9c90568ff86cdba630d5029c98116b0e71e9c4587237f6",
+      "src/engine/model.ts": "91bde4f1d86577b24ffefee8b2e016be4ccd12a632bb3c18c2d50f146eeb9643",
+      "src/engine/pdf.ts": "09fa7a246b1819076a3f1e115e6cc46e13705ea5903e4e7b7aa93b9009d43bb8",
+      "src/engine/proofs.ts": "7606bfc377d40613a967a9ca3b0189815352ecfdbdfff8db8c8033740ff3c2cb",
+      "src/engine/relations.ts": "65655fa20443bcb37a767aa46015581d46af2350d0fb4b95826272e26e6e6ebd",
+      "src/engine/review.ts": "332a89caf95c80cb58515968038f393d80ee6b1aaad3dc7b741abf743e93c814",
+      "src/engine/search.ts": "a81be09b9632aa27cda3ad0d01748e7dd32d93126ff66ac0c5aedca477142f26",
+      "src/engine/worlds.ts": "b63274d8c3e84af3fbef598a5a3294ff453dc5b21caf3d33b0abc280b7b69874"
+    }
+  },
+  "elapsedMs": 842.736542,
+  "total": 25,
+  "passed": 25,
+  "cases": [
+    {
+      "entity": "UPS",
+      "sha256": "1bc12e96bd1832cceba0c98975fcacbcec60a157b3125ee8f73a5dfff72344ed",
+      "file": "ups.html",
+      "url": "https://investors.ups.com/sec-filings/all-sec-filings/content/0001628280-26-008432/ups-20251231.htm",
+      "elapsedMs": 731.3544159999999,
+      "pages": 1,
+      "revision": "ee981e790b769e9512e303c66caa0dc9e4436e9b35a72572b836c9a67d7f05db",
+      "indexed": 3324,
+      "checked": 9,
+      "passed": 9,
+      "wrongReported": 0,
+      "rows": [
+        {
+          "label": "UPS · Revenue FY2025",
+          "expected": 88661000000,
+          "found": 88661000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1269 · FY2025 (header 1268, units 1266)",
+            "Line 1519 · FY2025 (header 1504, units 1503)",
+            "Line 2546 · FY2025 (header 2538, units 2536, scope 2545: Consolidated)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "UPS · Revenue FY2024",
+          "expected": 91070000000,
+          "found": 91070000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1269 · FY2024 (header 1268, units 1266)",
+            "Line 1519 · FY2024 (header 1504, units 1503)",
+            "Line 2546 · FY2024 (header 2538, units 2536, scope 2545: Consolidated)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "UPS · Revenue FY2023",
+          "expected": 90958000000,
+          "found": 90958000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1269 · FY2023 (header 1268, units 1266)",
+            "Line 1519 · FY2023 (header 1504, units 1503)",
+            "Line 2546 · FY2023 (header 2538, units 2536, scope 2545: Consolidated)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "UPS · Operating income FY2025",
+          "expected": 7867000000,
+          "found": 7867000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1279 · FY2025 (header 1268, units 1266)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "UPS · Operating income FY2024",
+          "expected": 8468000000,
+          "found": 8468000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1279 · FY2024 (header 1268, units 1266)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "UPS · Operating income FY2023",
+          "expected": 9141000000,
+          "found": 9141000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1279 · FY2023 (header 1268, units 1266)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "UPS · Net income FY2025",
+          "expected": 5572000000,
+          "found": 5572000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 867 · FY2025 (header 866, units 864)",
+            "Line 1286 · FY2025 (header 1268, units 1266)",
+            "Line 1293 · FY2025 (header 1292, units 1290)",
+            "Line 1307 · FY2025 (header 1305, units 1303)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "UPS · Net income FY2024",
+          "expected": 5782000000,
+          "found": 5782000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 867 · FY2024 (header 866, units 864)",
+            "Line 1286 · FY2024 (header 1268, units 1266)",
+            "Line 1293 · FY2024 (header 1292, units 1290)",
+            "Line 1307 · FY2024 (header 1305, units 1303)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "UPS · Net income FY2023",
+          "expected": 6708000000,
+          "found": 6708000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 1286 · FY2023 (header 1268, units 1266)",
+            "Line 1293 · FY2023 (header 1292, units 1290)",
+            "Line 1307 · FY2023 (header 1305, units 1303)"
+          ],
+          "passed": true
+        }
+      ],
+      "queries": [
+        {
+          "question": "How did UPS operating income change from 2023 to 2025?",
+          "status": "Derived",
+          "answer": "Result: -13.9372%",
+          "refs": [
+            "Line 1279 · FY2025 (header 1268, units 1266)",
+            "Line 1279 · FY2023 (header 1268, units 1266)"
+          ]
+        },
+        {
+          "question": "What was UPS revenue in 2024?",
+          "status": "Reported",
+          "answer": "UPS · Revenue FY2024: $91,070,000,000",
+          "refs": [
+            "Line 1269 · FY2024 (header 1268, units 1266)",
+            "Line 1519 · FY2024 (header 1504, units 1503)",
+            "Line 2546 · FY2024 (header 2538, units 2536, scope 2545: Consolidated)"
+          ]
+        },
+        {
+          "question": "UPS research spending in 2024",
+          "status": "Matches",
+          "answer": "Related passages, not a verified answer. Check the excerpts before drawing a conclusion.",
+          "refs": [
+            "Line 1549",
+            "Line 1581",
+            "Line 909",
+            "Line 1278 · FY2024 (header 1268, units 1266)"
+          ]
+        }
+      ]
+    },
+    {
+      "entity": "Home Depot",
+      "sha256": "beb19fbf054010393d95c374eb56d0ea465e50a004e41aaf46203739a0ae1537",
+      "file": "hd.html",
+      "url": "https://ir.homedepot.com/news-releases/2026/02-24-2026-110040985",
+      "elapsedMs": 104.41716700000006,
+      "pages": 1,
+      "revision": "cfd4eaaa2ea4a69bcc420e9002c4e3c3594cbeac38b25497a8c6c8c1ba7f26b5",
+      "indexed": 319,
+      "checked": 16,
+      "passed": 16,
+      "wrongReported": 0,
+      "rows": [
+        {
+          "label": "Home Depot · Revenue Q4 FY2025",
+          "expected": 38198000000,
+          "found": 38198000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 126 · Q4 FY2025 (header 123–125, units 125, fiscal basis 86)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Revenue Q4 FY2024",
+          "expected": 39704000000,
+          "found": 39704000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 126 · Q4 FY2024 (header 123–125, units 125, fiscal basis 86)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Revenue FY2025",
+          "expected": 164683000000,
+          "found": 164683000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 126 · FY2025 (header 123–125, units 125, fiscal basis 86)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Revenue FY2024",
+          "expected": 159514000000,
+          "found": 159514000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 126 · FY2024 (header 123–125, units 125, fiscal basis 86)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Operating income Q4 FY2025",
+          "expected": 3849000000,
+          "found": 3849000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 133 · Q4 FY2025 (header 123–125, units 125, fiscal basis 86) · currency line 126"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Operating income Q4 FY2024",
+          "expected": 4495000000,
+          "found": 4495000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 133 · Q4 FY2024 (header 123–125, units 125, fiscal basis 86) · currency line 126"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Operating income FY2025",
+          "expected": 20890000000,
+          "found": 20890000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 133 · FY2025 (header 123–125, units 125, fiscal basis 86) · currency line 126"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Operating income FY2024",
+          "expected": 21526000000,
+          "found": 21526000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 133 · FY2024 (header 123–125, units 125, fiscal basis 86) · currency line 126"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Gross profit Q4 FY2025",
+          "expected": 12466000000,
+          "found": 12466000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 128 · Q4 FY2025 (header 123–125, units 125, fiscal basis 86) · currency line 126"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Gross profit Q4 FY2024",
+          "expected": 13034000000,
+          "found": 13034000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 128 · Q4 FY2024 (header 123–125, units 125, fiscal basis 86) · currency line 126"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Gross profit FY2025",
+          "expected": 54865000000,
+          "found": 54865000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 128 · FY2025 (header 123–125, units 125, fiscal basis 86) · currency line 126"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Gross profit FY2024",
+          "expected": 53308000000,
+          "found": 53308000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 128 · FY2024 (header 123–125, units 125, fiscal basis 86) · currency line 126"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Net income Q4 FY2025",
+          "expected": 2571000000,
+          "found": 2571000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 140 · Q4 FY2025 (header 123–125, units 125, fiscal basis 86)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Net income Q4 FY2024",
+          "expected": 2997000000,
+          "found": 2997000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 140 · Q4 FY2024 (header 123–125, units 125, fiscal basis 86)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Net income FY2025",
+          "expected": 14156000000,
+          "found": 14156000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 140 · FY2025 (header 123–125, units 125, fiscal basis 86)"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Home Depot · Net income FY2024",
+          "expected": 14806000000,
+          "found": 14806000000,
+          "status": "Reported",
+          "unit": "USD",
+          "locations": [
+            "Line 140 · FY2024 (header 123–125, units 125, fiscal basis 86)"
+          ],
+          "passed": true
+        }
+      ],
+      "queries": [
+        {
+          "question": "Did Home Depot revenue outpace net income growth from 2024 to 2025?",
+          "status": "Derived",
+          "answer": "Home Depot · FY2024 → FY2025 — Revenue 3.2405% vs. Net income -4.3901%. Revenue had the higher rate by 7.6306 pp.",
+          "refs": [
+            "Line 126 · FY2024 (header 123–125, units 125, fiscal basis 86)",
+            "Line 126 · FY2025 (header 123–125, units 125, fiscal basis 86)",
+            "Line 140 · FY2024 (header 123–125, units 125, fiscal basis 86)",
+            "Line 140 · FY2025 (header 123–125, units 125, fiscal basis 86)"
+          ]
+        },
+        {
+          "question": "What was the operating margin for Home Depot in Q4 FY2025?",
+          "status": "Derived",
+          "answer": "Home Depot · Operating income Q4 FY2025 as a share of Home Depot · Revenue Q4 FY2025: 10.0764%.",
+          "refs": [
+            "Line 133 · Q4 FY2025 (header 123–125, units 125, fiscal basis 86) · currency line 126",
+            "Line 126 · Q4 FY2025 (header 123–125, units 125, fiscal basis 86)"
+          ]
+        },
+        {
+          "question": "Home Depot revenue FY2026",
+          "status": "Unknown",
+          "answer": "Missing: Home Depot · Revenue FY2026.",
+          "refs": []
+        }
+      ]
+    }
+  ]
+}

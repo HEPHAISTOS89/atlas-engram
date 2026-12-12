@@ -1,0 +1,228 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "100.000000",
+      "nb_frames": "3000"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "100.000000",
+      "nb_frames": "4689"
+    }
+  ],
+  "format": {
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": "100.000000",
+    "size": "55808613"
+  },
+  "hash": "ccf951f47294dce9e383def1a47ec555eb35e95de2add341c5c32a2f912f9632",
+  "syntheticScore": true,
+  "timeCompressed": true,
+  "capturedFrames": 2925,
+  "actions": [
+    [
+      0,
+      "open",
+      ""
+    ],
+    [
+      117,
+      "drag",
+      [
+        322,
+        534
+      ]
+    ],
+    [
+      150,
+      "open",
+      ""
+    ],
+    [
+      245,
+      "drag",
+      [
+        509,
+        418
+      ]
+    ],
+    [
+      313,
+      "click",
+      [
+        "BUTTON",
+        "Toggle standalone text excerpts. Calculations and their inputs stay visible."
+      ]
+    ],
+    [
+      409,
+      "drag",
+      [
+        509,
+        409
+      ]
+    ],
+    [
+      450,
+      "open",
+      "#/portfolio/investigate"
+    ],
+    [
+      525,
+      "click",
+      [
+        "BUTTON",
+        "Run investigation"
+      ]
+    ],
+    [
+      835,
+      "click",
+      [
+        "BUTTON",
+        "Open reference 1 · Alphabet · FY2022 · 10-K · Income p. 48"
+      ]
+    ],
+    [
+      941,
+      "key",
+      "Escape"
+    ],
+    [
+      993,
+      "click",
+      [
+        "BUTTON",
+        "Trace calculation"
+      ]
+    ],
+    [
+      1125,
+      "open",
+      "#/network/sources"
+    ],
+    [
+      1171,
+      "click",
+      [
+        "BUTTON",
+        "Check claim"
+      ]
+    ],
+    [
+      1350,
+      "open",
+      "#/finance"
+    ],
+    [
+      1490,
+      "click",
+      [
+        "BUTTON",
+        "Break the conclusion"
+      ]
+    ],
+    [
+      1584,
+      "click",
+      [
+        "INPUT",
+        ""
+      ]
+    ],
+    [
+      1766,
+      "click",
+      [
+        "BUTTON",
+        "Restore all"
+      ]
+    ],
+    [
+      1895,
+      "click",
+      [
+        "A",
+        "Time machine"
+      ]
+    ],
+    [
+      1950,
+      "click",
+      [
+        "SUMMARY",
+        " Compare two dates"
+      ]
+    ],
+    [
+      2044,
+      "click",
+      [
+        "BUTTON",
+        "Swap cutoffs"
+      ]
+    ],
+    [
+      2171,
+      "click",
+      [
+        "BUTTON",
+        "Previous disclosure"
+      ]
+    ],
+    [
+      2250,
+      "open",
+      "#/network/stress"
+    ],
+    [
+      2310,
+      "click",
+      [
+        "BUTTON",
+        "Data systems"
+      ]
+    ],
+    [
+      2428,
+      "click",
+      [
+        "BUTTON",
+        "Restore all"
+      ]
+    ],
+    [
+      2550,
+      "open",
+      "#/evaluation"
+    ],
+    [
+      2708,
+      "click",
+      [
+        "BUTTON",
+        "Scale"
+      ]
+    ],
+    [
+      2850,
+      "open",
+      "/"
+    ]
+  ],
+  "integratedLUFS": -14.9,
+  "truePeakDBFS": -2.2,
+  "fullDecode": "FFmpeg -xerror. 3000 frames. No black >=0.36s, freeze >=3s (-55dB) or silence >=1s (-50dB)."
+}

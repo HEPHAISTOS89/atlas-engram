@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "title": "Merck · FY2025 · 10-K · Consolidated Statement of Income",
+      "known": "2026-03-01",
+      "valid": "2025-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "entity": "Merck",
+      "unit": "USD millions",
+      "format": "CSV",
+      "text": "Metric,2025,2024,2023\nSales,65011,64168,60115\nResearch and development,15789,17938,30531\nNet income,18263,17133,377"
+    }
+  ]
+}

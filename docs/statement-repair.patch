@@ -1,0 +1,140 @@
+diff --git a/src/engine/intake/statements.ts b/src/engine/intake/statements.ts
+index 6f97ca9..9fddff0 100644
+--- a/src/engine/intake/statements.ts
++++ b/src/engine/intake/statements.ts
+@@ -15,6 +15,7 @@ export type Alignment = {
+   start: number
+   end: number
+   periods: (string | null)[]
++  percentChanges?: boolean
+   basis?: number
+   units: number
+   scale: NonNullable<Context['scale']>
+@@ -44,6 +45,22 @@ function fiscalBasis(lines: string[], start: number, year: number) {
+   )
+     return { fiscalYear, basis }
+ }
++// Infer the previous quarter only if the two annual dates and their Q4
++// counterparts are identical, and the middle column ends exactly one
++// conventional quarter earlier. Do not guess from a month name alone.
++function comparisonColumns(header: string, years: string[]) {
++  const stops = ['march 31', 'june 30', 'september 30', 'december 31']
++  const dates = Array.from(
++    header.toLowerCase().matchAll(/\b(march 31|june 30|september 30|december 31),?\s+(\d{4})\b/g),
++  )
++  if (dates.length !== 5 || years.length !== 5) return
++  const [end, prior, yearAgo, annual, last] = dates.map(([, d, y]) => Number(y) * 4 + stops.indexOf(d))
++  if (end !== annual || yearAgo !== last || annual - last !== 4 || end - prior !== 1) return
++  const fy = 'FY' + years[3],
++    previous = 'FY' + years[4]
++  return ['Q4 ' + fy, 'Q3 ' + fy, 'Q4 ' + previous, fy, previous]
++}
++
+ export function alignment(lines: string[], start: number): Alignment | undefined {
+   if (
+     !caption.test(lines[start].trim()) ||
+@@ -58,7 +75,9 @@ export function alignment(lines: string[], start: number): Alignment | undefined
+     const row = lines[i].replace(/\s+/g, ' ').trim()
+     if (!row) continue
+     if (row.length > 150 || alternate.test(row) || caption.test(row)) return
+-    const unit = row.match(/\b(?:amounts? )?in (?:[A-Z]{3} |[€$£] )?(?:millions|thousands|billions)\b/i)
++    const unit = row.match(
++      /\b(?:(?:amounts?|dollars?) )?in (?:[A-Z]{3} |[€$£] )?(?:millions|thousands|billions)\b/i,
++    )
+     if (unit) {
+       scale = scaleOf(unit[0])
+       units = i
+@@ -80,6 +99,29 @@ export function alignment(lines: string[], start: number): Alignment | undefined
+       continue
+     const sequential = (ys: string[]) =>
+       ys.length > 1 && ys.length <= 5 && ys.slice(1).every((y, n) => Number(ys[n]) - Number(y) === 1)
++    // Explicit repeated column groups: Q4, % delta, full year, % delta.
++    // Matching the complete caption prevents Q4 columns becoming annual.
++    if (
++      years.length === 4 &&
++      sequential(years.slice(0, 2)) &&
++      years[0] === years[2] &&
++      years[1] === years[3] &&
++      /\bfourth quarter percent year ended percent \d{4} \d{4} change \d{4} \d{4} change$/i.test(h)
++    ) {
++      const [fy, prior] = years.map((y) => 'FY' + y)
++      return {
++        start,
++        end: i,
++        units,
++        scale,
++        percentChanges: true,
++        periods: ['Q4 ' + fy, 'Q4 ' + prior, null, fy, prior, null],
++      }
++    }
++    if (/\b(?:3|three) months ended (?:12|twelve) months ended\b/i.test(h) && !duration.test(h)) {
++      const periods = comparisonColumns(h, years)
++      if (periods) return { start, end: i, units, scale, periods }
++    }
+     if (fiscal.test(h) && !qtr.test(h) && !duration.test(h) && sequential(years))
+       return { start, end: i, units, scale, periods: years.map((y) => 'FY' + y) }
+     // Same two quarter end dates twice, first on their own then YTD.
+diff --git a/src/engine/intake/tables.ts b/src/engine/intake/tables.ts
+index e30adc3..f2b3ab4 100644
+--- a/src/engine/intake/tables.ts
++++ b/src/engine/intake/tables.ts
+@@ -270,7 +270,8 @@ export function statement(
+       .trim()
+       .replace(/^\(/, '')
+       .replace(/\)$/, '')
+-      .split(/,\s*except/i)[0]
++      .replace(/^unaudited(?:\s+|$)/i, '')
++      .split(/,?\s+except\b/i)[0]
+     if (!note) continue
+     const marker = note.match(tableMarker)
+     if (marker) {
+@@ -303,6 +304,9 @@ export function statement(
+     }
+     if (alternative.test(note) || /\b(?:months?|weeks?|quarters?|YTD)\b/i.test(note)) return
+     if (/^(?:fiscal )?years? ended\b/i.test(note)) continue
++    // A distinct interim heading between the date row and denomination
++    // is common in PDF text layers. Only tolerate repeated matching dates.
++    if (/^([a-z]{3,9}\.? \d{1,2},?) \1$/i.test(note)) continue
+     const inherited = scaleOf(note)
+     if (inherited && (inherited.power || /^[A-Z]{3}$/.test(inherited.unit))) {
+       const compatible = combineScale(scale, inherited)
+@@ -367,6 +371,11 @@ export function statement(
+       }
+       continue
+     }
++    if (
++      layout?.percentChanges &&
++      row.cells.some((cell, k) => !periods[k] && !/^(?:\(?-?[\d,.]+\)?|[–—-])%$/.test(cell))
++    )
++      continue
+     // A statement may show currency only on its first or final line (e.g.
+     // "Balance, beginning of period"). Require full row/column alignment.
+     const cells = row.cells.map((cell) => quantity(cell, dimensionless, true))
+@@ -386,7 +395,9 @@ export function statement(
+     if (layout && context.entity && !row.metric) {
+       const beneficiary = row.label.match(/^net (?:earnings|income) attributable to (.{1,80})$/i)?.[1]
+       if (beneficiary && entityOf(beneficiary)?.toLowerCase() === context.entity.toLowerCase())
+-        row.metric = 'Net income'
++        // A separate consolidated line takes precedence over an allocation
++        // to the parent. Never merge the two accounting bases.
++        row.metric = 'Net income attributable to parent'
+     }
+     if (!row.metric) continue
+     // Grouped statements repeat a metric under different segment headings.
+@@ -405,11 +416,15 @@ export function statement(
+     if (!compatible) return
+     scale = compatible
+   }
++  const hasConsolidated = Array.from(rows.values()).some((row) => row.metric === 'Net income')
+   const results = new Map<number, Entry[]>()
+   for (const [line, row] of rows) {
+     const scoped = segmentCaption || repeated
+     if ((scoped && !row.group) || (row.group && alternative.test(row.group.name))) continue
+-    const metric = scopedMetric(row.metric, scoped ? row.group?.name : undefined)
++    const metric = scopedMetric(
++      !hasConsolidated && row.metric === 'Net income attributable to parent' ? 'Net income' : row.metric,
++      scoped ? row.group?.name : undefined,
++    )
+     const effective = combineScale(row.scale, scale)
+     if (!effective) continue
+     const entries: Entry[] = []

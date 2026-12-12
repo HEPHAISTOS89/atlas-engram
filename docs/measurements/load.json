@@ -1,0 +1,413 @@
+{
+  "runtime": {
+    "node": "v24.14.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M2 Pro"
+  },
+  "design": "Per size: new Node process, local synthetic text ingestion (no file read), graph evaluation, term indexing, repeated ranked retrieval with a shared index, and new two-field investigations with no reviews. Warmups 2/2/2/5/3. Pool includes serialization, WAL, cold workers, both reviews, verification and commit, no neural model. Queue residence includes other jobs. CPU and peak RSS are process-wide, including workers. Nearest ranks; with 25 samples p99 is the max.",
+  "scaling": [
+    {
+      "records": 100,
+      "docs": 1,
+      "bytes": 4217,
+      "coldMs": {
+        "parse": 4.36404,
+        "graph": 0.57008,
+        "index": 1.65504
+      },
+      "timings": {
+        "ingestion": {
+          "n": 25,
+          "p50": 0.31413,
+          "p95": 0.44154,
+          "p99": 0.71358,
+          "max": 0.71358,
+          "callsPerSecond": 2908.80963
+        },
+        "evaluation": {
+          "n": 25,
+          "p50": 0.07917,
+          "p95": 0.13975,
+          "p99": 0.15417,
+          "max": 0.15417,
+          "callsPerSecond": 10661.1763
+        },
+        "index": {
+          "n": 25,
+          "p50": 0.42067,
+          "p95": 0.55558,
+          "p99": 0.61933,
+          "max": 0.61933,
+          "callsPerSecond": 2270.8435
+        },
+        "retrieval": {
+          "n": 240,
+          "p50": 0.07179,
+          "p95": 0.12046,
+          "p99": 0.15246,
+          "max": 0.17475,
+          "callsPerSecond": 13081.09708
+        },
+        "newInvestigation": {
+          "n": 110,
+          "p50": 1.16088,
+          "p95": 1.35408,
+          "p99": 1.42912,
+          "max": 1.55617,
+          "callsPerSecond": 845.41359
+        }
+      },
+      "medianEntriesPerSecond": 318339.54095,
+      "elapsedMs": 188.39996,
+      "userMs": 229.111,
+      "systemMs": 5.101,
+      "processPeakBytes": 125501440,
+      "heapUsedBytes": 17169192
+    },
+    {
+      "records": 1000,
+      "docs": 10,
+      "bytes": 42625,
+      "coldMs": {
+        "parse": 8.5455,
+        "graph": 2.02754,
+        "index": 6.30837
+      },
+      "timings": {
+        "ingestion": {
+          "n": 25,
+          "p50": 2.44508,
+          "p95": 3.44604,
+          "p99": 3.49108,
+          "max": 3.49108,
+          "callsPerSecond": 380.37422
+        },
+        "evaluation": {
+          "n": 25,
+          "p50": 0.8125,
+          "p95": 1.115,
+          "p99": 1.12346,
+          "max": 1.12346,
+          "callsPerSecond": 1166.92688
+        },
+        "index": {
+          "n": 25,
+          "p50": 3.96954,
+          "p95": 4.62887,
+          "p99": 4.71975,
+          "max": 4.71975,
+          "callsPerSecond": 254.30506
+        },
+        "retrieval": {
+          "n": 240,
+          "p50": 0.53208,
+          "p95": 0.70033,
+          "p99": 0.82337,
+          "max": 0.89096,
+          "callsPerSecond": 1813.73338
+        },
+        "newInvestigation": {
+          "n": 110,
+          "p50": 11.63421,
+          "p95": 15.97021,
+          "p99": 35.42788,
+          "max": 89.52554,
+          "callsPerSecond": 75.95943
+        }
+      },
+      "medianEntriesPerSecond": 408984.5731,
+      "elapsedMs": 1850.75917,
+      "userMs": 1893.841,
+      "systemMs": 46.011,
+      "processPeakBytes": 301236224,
+      "heapUsedBytes": 28535584
+    },
+    {
+      "records": 10000,
+      "docs": 100,
+      "bytes": 444426,
+      "coldMs": {
+        "parse": 60.21325,
+        "graph": 17.09737,
+        "index": 53.04608
+      },
+      "timings": {
+        "ingestion": {
+          "n": 25,
+          "p50": 24.738,
+          "p95": 26.80771,
+          "p99": 34.01358,
+          "max": 34.01358,
+          "callsPerSecond": 40.04958
+        },
+        "evaluation": {
+          "n": 25,
+          "p50": 9.56254,
+          "p95": 15.80408,
+          "p99": 26.21517,
+          "max": 26.21517,
+          "callsPerSecond": 88.87371
+        },
+        "index": {
+          "n": 25,
+          "p50": 43.49425,
+          "p95": 46.78733,
+          "p99": 54.37708,
+          "max": 54.37708,
+          "callsPerSecond": 22.63735
+        },
+        "retrieval": {
+          "n": 240,
+          "p50": 5.36717,
+          "p95": 6.27829,
+          "p99": 7.80908,
+          "max": 13.61362,
+          "callsPerSecond": 182.38625
+        },
+        "newInvestigation": {
+          "n": 110,
+          "p50": 121.5655,
+          "p95": 133.78142,
+          "p99": 134.61246,
+          "max": 136.47717,
+          "callsPerSecond": 8.15492
+        }
+      },
+      "medianEntriesPerSecond": 404236.39745,
+      "elapsedMs": 17641.20729,
+      "userMs": 20383.302,
+      "systemMs": 514.769,
+      "processPeakBytes": 501186560,
+      "heapUsedBytes": 117232792
+    },
+    {
+      "records": 24000,
+      "docs": 200,
+      "bytes": 1094526,
+      "coldMs": {
+        "parse": 81.22183,
+        "graph": 30.61833,
+        "index": 159.01958
+      },
+      "timings": {
+        "ingestion": {
+          "n": 25,
+          "p50": 59.76925,
+          "p95": 61.938,
+          "p99": 62.38233,
+          "max": 62.38233,
+          "callsPerSecond": 16.66695
+        },
+        "evaluation": {
+          "n": 25,
+          "p50": 32.67908,
+          "p95": 69.20596,
+          "p99": 85.34858,
+          "max": 85.34858,
+          "callsPerSecond": 25.64457
+        },
+        "index": {
+          "n": 25,
+          "p50": 121.30896,
+          "p95": 156.38108,
+          "p99": 165.36479,
+          "max": 165.36479,
+          "callsPerSecond": 7.83768
+        },
+        "retrieval": {
+          "n": 240,
+          "p50": 15.65887,
+          "p95": 18.29908,
+          "p99": 21.77917,
+          "max": 24.77229,
+          "callsPerSecond": 63.02914
+        },
+        "newInvestigation": {
+          "n": 110,
+          "p50": 325.47683,
+          "p95": 378.80529,
+          "p99": 508.12967,
+          "max": 806.17571,
+          "callsPerSecond": 2.97333
+        }
+      },
+      "medianEntriesPerSecond": 401544.27235,
+      "elapsedMs": 48290.27208,
+      "userMs": 56285.49,
+      "systemMs": 1880.344,
+      "processPeakBytes": 811352064,
+      "heapUsedBytes": 221832920
+    }
+  ],
+  "pool": [
+    {
+      "workers": 1,
+      "load": 120,
+      "recordsPerProject": 600,
+      "elapsedMs": 4687.99829,
+      "submitMs": 4.96896,
+      "jobsPerSecond": 25.59728,
+      "correct": 120,
+      "verified": 120,
+      "duplicate": 0,
+      "accepted": 480,
+      "workerTerminations": 0,
+      "workerRestarts": 0,
+      "retried": 0,
+      "recovered": 0,
+      "stageMs": {
+        "n": 480,
+        "p50": 9.39546,
+        "p95": 18.2655,
+        "p99": 20.65975,
+        "max": 26.63279
+      },
+      "inQueueThroughCommitMs": {
+        "n": 120,
+        "p50": 2410,
+        "p95": 4453,
+        "p99": 4645,
+        "max": 4683
+      },
+      "firstClaimThroughCommitMs": {
+        "n": 120,
+        "p50": 37,
+        "p95": 43,
+        "p99": 49,
+        "max": 66
+      },
+      "totalProcessMs": 4712.02508,
+      "userMs": 5401.478,
+      "systemMs": 204.904,
+      "processPeakBytes": 296566784,
+      "heapUsedBytes": 13007056
+    },
+    {
+      "workers": 2,
+      "load": 120,
+      "recordsPerProject": 600,
+      "elapsedMs": 2621.24917,
+      "submitMs": 4.62717,
+      "jobsPerSecond": 45.7797,
+      "correct": 120,
+      "verified": 120,
+      "duplicate": 0,
+      "accepted": 480,
+      "workerTerminations": 0,
+      "workerRestarts": 0,
+      "retried": 0,
+      "recovered": 0,
+      "stageMs": {
+        "n": 480,
+        "p50": 9.77121,
+        "p95": 20.07633,
+        "p99": 28.5845,
+        "max": 46.51346
+      },
+      "inQueueThroughCommitMs": {
+        "n": 120,
+        "p50": 1396,
+        "p95": 2465,
+        "p99": 2564,
+        "max": 2583
+      },
+      "firstClaimThroughCommitMs": {
+        "n": 120,
+        "p50": 39,
+        "p95": 52,
+        "p99": 85,
+        "max": 88
+      },
+      "totalProcessMs": 2641.39629,
+      "userMs": 5787.857,
+      "systemMs": 232.705,
+      "processPeakBytes": 483524608,
+      "heapUsedBytes": 13040160
+    },
+    {
+      "workers": 4,
+      "load": 120,
+      "recordsPerProject": 600,
+      "elapsedMs": 1397.35304,
+      "submitMs": 4.48733,
+      "jobsPerSecond": 85.87665,
+      "correct": 120,
+      "verified": 120,
+      "duplicate": 0,
+      "accepted": 480,
+      "workerTerminations": 0,
+      "workerRestarts": 0,
+      "retried": 0,
+      "recovered": 0,
+      "stageMs": {
+        "n": 480,
+        "p50": 9.94617,
+        "p95": 19.94421,
+        "p99": 24.96037,
+        "max": 42.53746
+      },
+      "inQueueThroughCommitMs": {
+        "n": 120,
+        "p50": 737,
+        "p95": 1289,
+        "p99": 1340,
+        "max": 1345
+      },
+      "firstClaimThroughCommitMs": {
+        "n": 120,
+        "p50": 40,
+        "p95": 52,
+        "p99": 77,
+        "max": 78
+      },
+      "totalProcessMs": 1418.33575,
+      "userMs": 5970.24,
+      "systemMs": 274.487,
+      "processPeakBytes": 815693824,
+      "heapUsedBytes": 13114288
+    }
+  ],
+  "interrupted": {
+    "workers": 4,
+    "load": 120,
+    "recordsPerProject": 600,
+    "elapsedMs": 2660.18329,
+    "submitMs": 4.90283,
+    "jobsPerSecond": 45.10967,
+    "correct": 120,
+    "verified": 120,
+    "duplicate": 0,
+    "accepted": 480,
+    "workerTerminations": 3,
+    "workerRestarts": 3,
+    "retried": 3,
+    "recovered": 3,
+    "stageMs": {
+      "n": 480,
+      "p50": 10.125,
+      "p95": 21.56433,
+      "p99": 25.93742,
+      "max": 39.40167
+    },
+    "inQueueThroughCommitMs": {
+      "n": 120,
+      "p50": 806,
+      "p95": 1377,
+      "p99": 2604,
+      "max": 2609
+    },
+    "firstClaimThroughCommitMs": {
+      "n": 120,
+      "p50": 42,
+      "p95": 69,
+      "p99": 2549,
+      "max": 2552
+    },
+    "totalProcessMs": 2680.47754,
+    "userMs": 6545.332,
+    "systemMs": 314.219,
+    "processPeakBytes": 812498944,
+    "heapUsedBytes": 11476472
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "method": "Two publishers; likely shared origin. Secondary known date is the observation date. Dispute is synthetic.",
+  "urls": [
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-index.html",
+    "https://stockanalysis.com/stocks/aapl/financials/income-statement/"
+  ],
+  "combined": {
+    "answer": "Apple · R&D FY2025 as a share of Apple · Revenue FY2025: 8.3021%.",
+    "status": "Derived",
+    "citations": 4,
+    "sources": 2,
+    "inputs": [
+      34550000000,
+      416161000000
+    ]
+  },
+  "before": {
+    "answer": "Apple · R&D FY2025 as a share of Apple · Revenue FY2025: 8.3021%.",
+    "status": "Derived",
+    "citations": 2,
+    "sources": 1,
+    "inputs": [
+      34550000000,
+      416161000000
+    ]
+  },
+  "withdrawals": [
+    {
+      "answer": "Apple · R&D FY2025 as a share of Apple · Revenue FY2025: 8.3021%.",
+      "status": "Derived",
+      "citations": 2,
+      "sources": 1,
+      "inputs": [
+        34550000000,
+        416161000000
+      ]
+    },
+    {
+      "answer": "Apple · R&D FY2025 as a share of Apple · Revenue FY2025: 8.3021%.",
+      "status": "Derived",
+      "citations": 2,
+      "sources": 1,
+      "inputs": [
+        34550000000,
+        416161000000
+      ]
+    }
+  ],
+  "missing": {
+    "answer": "No available evidence matched. Try a field name, another date or a new source.",
+    "status": "Unknown",
+    "citations": 0,
+    "sources": 0,
+    "inputs": [
+      null,
+      null
+    ]
+  },
+  "disputed": {
+    "answer": "Simulated · The inputs disagree. No calculation.",
+    "status": "Conflict",
+    "citations": 4,
+    "sources": 2,
+    "inputs": [
+      34550000000,
+      null
+    ]
+  }
+}

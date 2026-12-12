@@ -1,0 +1,50 @@
+{
+  "version": "158.0.8127.108",
+  "url": "http://127.0.0.1:14911/",
+  "errors": [],
+  "axe": [
+    {
+      "scope": ".folio",
+      "url": "http://127.0.0.1:14911/",
+      "violations": []
+    },
+    {
+      "scope": ".spatial",
+      "url": "http://127.0.0.1:14911/#/portfolio",
+      "violations": []
+    },
+    {
+      "scope": ".spatial",
+      "url": "http://127.0.0.1:14911/#/portfolio",
+      "violations": []
+    },
+    {
+      "scope": ".spatial",
+      "url": "http://127.0.0.1:14911/#/finance/stress",
+      "violations": []
+    },
+    {
+      "scope": ".graph",
+      "url": "http://127.0.0.1:14911/#/portfolio",
+      "violations": []
+    }
+  ],
+  "checks": [
+    "Home: WebGL rotation, Home resets to a deterministic pose",
+    "portfolio: Home CTA, map, 3D orbit keyboard → source, back, both projections and zoom",
+    "finance: Home CTA, map, 3D orbit keyboard → source, back, both projections and zoom",
+    "lab: Home CTA, map, 3D orbit keyboard → source, back, both projections and zoom",
+    "software: Home CTA, map, 3D orbit keyboard → source, back, both projections and zoom",
+    "university: Home CTA, map, 3D orbit keyboard → source, back, both projections and zoom",
+    "network: Home CTA, map, 3D orbit keyboard → source, back, both projections and zoom",
+    "Investigation form present; evaluation route hash resolved (body checked outside this graph suite)",
+    "Drag rotates physical graph; deterministic fit; simulated withdrawal marks six points and restores",
+    "Time Machine hides future sources, simulation labels distinguish assumption and dispute from withdrawal",
+    "Simulated team loss and four handoffs propagate to graph",
+    "Real WebGL context loss switches to focused flat projection",
+    "Private empty project created in isolated browser, CTA opens source import",
+    "Emulated phone: every case including lower rows, tap → map point → back → whole graph → pick earliest source, evaluation",
+    "No WebGL2: 2D cover and focused & full map fallback usable at 320px"
+  ],
+  "passed": true
+}
