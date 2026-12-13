@@ -1,3 +1,4 @@
+import { readOriginals } from './original.ts'
 import type { Evaluation, Finding, Op, Ref, Run } from '../model.ts'
 
 // Independent arithmetic checker. It deliberately imports neither compute()
@@ -75,10 +76,62 @@ export function confirms(operation: Op, args: Scalar[], result: Scalar) {
   const abs = (v: bigint) => (v < 0n ? -v : v)
   return abs(r * denominator - numerator * s) * 1000000000000n <= abs(denominator * s) + abs(numerator * s)
 }
+
+// A narrative inference is not an equation. For the supported types, bind
+// the exact numeric role as well: gross ≠ after tax; a change ≠ a level.
+// Inspect only the references for this statement, never the entire corpus.
+function checkDisclosure(e: Evaluation, s: NonNullable<Run['report']>[number]) {
+  const text = s.refs.map((r) => e.byId.get(r.doc)?.entries[r.index]?.quote ?? '')
+  const numbers = (str: string) =>
+    [...str.matchAll(/\$\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\s+(million|billion)\b/gi)].map(
+      (m) => m[1].replaceAll(',', '') + '/' + m[2].toLowerCase(),
+    )
+  const figures = numbers(s.body)
+  const cad = /\bCA\$/.test(s.body)
+  if (cad && !text.some((t) => /amounts are expressed in Canadian dollars/i.test(t))) return -1
+  if (s.title === 'After-tax gain') {
+    if (figures.length !== 1) return -1
+    const pair = text.flatMap((t) => [...t.matchAll(/\((\$[\d,.]+ (?:million|billion)) after tax\b/gi)])
+    return pair.length === 1 && numbers(pair[0][1])[0] === figures[0] ? 1 : -1
+  }
+  if (s.title.startsWith('Adjusted net income · ')) {
+    const pairs = text.filter((t) => /adjusted net income was/i.test(t)).map(numbers)
+    if (figures.length !== 2 || pairs.length !== 1 || pairs[0].join() !== figures.join()) return -1
+    const [a, b] = figures.map((v) => Number(v.split('/')[0]))
+    if (s.body.endsWith('higher') ? a <= b : !s.body.endsWith('lower') || a >= b) return -1
+    return 2
+  }
+  if (s.title === 'Transaction impact · CET1') {
+    const clause = s.body.match(/^([+-][\d.]+) bp\b/)
+    const changes = text.flatMap((t) => [
+      ...t.matchAll(
+        /\b(increased|decreased)\b[^.]{0,82}?\bCET1\b[^.]{0,45}?\b(\d+(?:\.\d+)?) (?:basis points|bps)\b/gi,
+      ),
+    ])
+    if (!clause || changes.length !== 1) return -1
+    const [, direction, delta] = changes[0]
+    return Number(clause[1]) === Number(delta) * (/^increased$/i.test(direction) ? 1 : -1) ? 1 : -1
+  }
+  return 0
+}
+
 const token = (r: Ref) => r.doc + '\0' + r.index
-type Candidate = Pick<Run, 'report' | 'selected' | 'cited' | 'status'>
+type Candidate = Pick<Run, 'report' | 'selected' | 'cited' | 'status'> & Partial<Pick<Run, 'answer'>>
+// Check the delivered statement too, not just the agreement of its inputs.
+// Single literal reports have an unambiguous label + amount contract.
+function matchesDisplay(f: Finding, text: string) {
+  const x = f.value
+  if (typeof x !== 'number') return true
+  const v =
+    x !== 0 && Math.abs(x) < 0.0001
+      ? Number(x.toPrecision(4)).toExponential()
+      : x.toLocaleString('en-US', { maximumFractionDigits: 4 })
+  const rendered = f.unit === 'USD' ? '$' + v : v + (f.unit ? (f.unit === '%' ? '' : ' ') + f.unit : '')
+  return text === f.label + ': ' + rendered
+}
 export function independent(e: Evaluation, proposal: Candidate) {
-  let arithmetic = 0
+  let arithmetic = 0,
+    disclosures = 0
   const evidence = new Set(proposal.cited.map(token))
   const selected = new Set(proposal.selected)
   const visited = new Set<string>()
@@ -110,6 +163,24 @@ export function independent(e: Evaluation, proposal: Candidate) {
     return n
   }
   if (proposal.status !== 'Unknown') selected.forEach(visit)
+  if (
+    proposal.status === 'Reported' &&
+    proposal.answer !== undefined &&
+    proposal.selected.length === 1 &&
+    proposal.report?.length === 1
+  ) {
+    const finding = e.nodes.get(proposal.selected[0]),
+      s = proposal.report[0]
+    if (
+      finding &&
+      !finding.rule &&
+      s.kind === 'fact' &&
+      s.title === finding.label &&
+      typeof finding.value === 'number' &&
+      (s.body !== proposal.answer || !matchesDisplay(finding, proposal.answer))
+    )
+      ok = false
+  }
   for (const s of proposal.report || []) {
     if (s.refs.some((r) => !evidence.has(token(r)))) ok = false
     const seq: Scalar[] = []
@@ -119,6 +190,11 @@ export function independent(e: Evaluation, proposal: Candidate) {
       leaves.add(id)
       const n = e.nodes.get(id)
       n?.rule?.inputs.forEach(collect)
+    }
+    if (s.kind === 'inference') {
+      const grounded = checkDisclosure(e, s)
+      if (grounded < 0) ok = false
+      else disclosures += grounded
     }
     if (s.kind !== 'calculation') continue
     for (const step of s.proof || []) {
@@ -165,5 +241,6 @@ export function independent(e: Evaluation, proposal: Candidate) {
       }
     }
   }
-  return { ok, arithmetic, visited: visited.size }
+  const originals = readOriginals(e, proposal.cited)
+  return { ok: ok && originals.ok, arithmetic, disclosures, visited: visited.size, originals }
 }

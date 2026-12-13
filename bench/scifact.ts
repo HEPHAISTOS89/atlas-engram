@@ -1,5 +1,6 @@
 // External binary relevance judgments. No training, no development split,
 // no citation text in the results. A row is one paper (title + abstract).
+import { rerank } from '../src/engine/analysis/rerank.ts'
 import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import { encoder } from './models.ts'
@@ -93,7 +94,7 @@ for (const { _id, text } of queries) {
     vector: metric(ranked),
     sparse: metric(sparse),
     hybrid: metric(merged),
-    browser: metric(reranked),
+    browser: metric(rerank(e, text, reranked)),
     sparseMs: start - t,
     allMs: end - t,
   })

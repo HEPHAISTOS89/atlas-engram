@@ -1,0 +1,4756 @@
+{
+  "seed": 401,
+  "k": 5,
+  "probes": 44,
+  "public": 18,
+  "synthetic": 26,
+  "rankable": 32,
+  "methods": {
+    "lexical": {
+      "precision": 0.2375,
+      "recall": 0.8125,
+      "hit": 0.875,
+      "one": 0.8125,
+      "mrr": 0.84375,
+      "ndcg": 0.79089
+    },
+    "vector": {
+      "precision": 0.2625,
+      "recall": 0.78906,
+      "hit": 0.84375,
+      "one": 0.625,
+      "mrr": 0.71615,
+      "ndcg": 0.70751
+    },
+    "hybrid": {
+      "precision": 0.23125,
+      "recall": 0.79688,
+      "hit": 0.8125,
+      "one": 0.71875,
+      "mrr": 0.76563,
+      "ndcg": 0.76079
+    },
+    "hybridScoped": {
+      "precision": 0.23125,
+      "recall": 0.79688,
+      "hit": 0.8125,
+      "one": 0.8125,
+      "mrr": 0.8125,
+      "ndcg": 0.80041
+    },
+    "graphTime": {
+      "precision": 0.33125,
+      "recall": 0.92188,
+      "hit": 0.9375,
+      "one": 0.9375,
+      "mrr": 0.9375,
+      "ndcg": 0.92541
+    },
+    "investigated": {
+      "precision": 0.3625,
+      "recall": 1,
+      "hit": 1,
+      "one": 1,
+      "mrr": 1,
+      "ndcg": 1
+    }
+  },
+  "generated": {
+    "vectorRAG": {
+      "correct": 0,
+      "correctAmounts": 0,
+      "correctlyUnavailable": 0,
+      "tokensIn": 11451,
+      "tokensOut": 175,
+      "truncations": 0,
+      "generationMs": {
+        "n": 44,
+        "p50": 498.486,
+        "p95": 820.63612,
+        "p99": 4745.80812,
+        "max": 4745.80812
+      }
+    },
+    "graphTimeRAG": {
+      "correct": 2,
+      "correctAmounts": 2,
+      "correctlyUnavailable": 0,
+      "tokensIn": 10138,
+      "tokensOut": 148,
+      "truncations": 0,
+      "generationMs": {
+        "n": 44,
+        "p50": 483.20925,
+        "p95": 652.77933,
+        "p99": 4271.00629,
+        "max": 4271.00629
+      }
+    }
+  },
+  "rawRagOutOfScope": 37,
+  "amounts": {
+    "total": 30,
+    "correct": 30
+  },
+  "financialGrowth": {
+    "total": 6,
+    "correct": 6
+  },
+  "agent": {
+    "correct": 44,
+    "complete": 44,
+    "targetAssertions": 32,
+    "unsupported": 0,
+    "unsupportedRate": 0,
+    "unavailable": 12,
+    "abstentions": 12,
+    "pairs": 22,
+    "pairsBothRight": 22,
+    "matched": 58,
+    "references": 58,
+    "targets": 58,
+    "precision": 1,
+    "coverage": 1,
+    "leaks": 0,
+    "checks": 88,
+    "verified": 88,
+    "rejectedTampering": 88,
+    "challenges": 66,
+    "perRunStages": {
+      "n": 44,
+      "p50": 7,
+      "p95": 11,
+      "p99": 11,
+      "max": 11
+    },
+    "challengeTrials": {
+      "n": 44,
+      "p50": 2,
+      "p95": 2,
+      "p99": 2,
+      "max": 2
+    },
+    "unit": "One tool call = an instrumented planner stage, review or review verification. Nested replays counted as part of that call. Excludes external retrieval setup, model baselines and deliberate tampering.",
+    "toolCalls": {
+      "n": 44,
+      "p50": 11,
+      "p95": 15,
+      "p99": 15,
+      "max": 15
+    },
+    "processCPUMsWithChecks": {
+      "n": 44,
+      "p50": 1.506,
+      "p95": 9.907,
+      "p99": 15.52,
+      "max": 15.52
+    },
+    "symbolicWithChecksMs": {
+      "n": 44,
+      "p50": 1.39517,
+      "p95": 7.05787,
+      "p99": 15.23608,
+      "max": 15.23608
+    }
+  },
+  "runtime": {
+    "node": "v24.14.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M2 Pro",
+    "elapsedSeconds": 52.29288,
+    "remoteModelCalls": 0,
+    "externalApiFeesUSD": 0,
+    "peakRSSBytes": 1031028736
+  },
+  "scores": [
+    {
+      "id": "annual-0-0",
+      "pair": 0,
+      "question": "Merck · Revenue FY2025",
+      "domain": "public",
+      "kind": "level",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "",
+        "input": 316,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 492.53979200000003
+      },
+      "withMemory": {
+        "text": "",
+        "input": 316,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 483.2092500000001
+      },
+      "expected": 65011000000,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Merck · Revenue FY2025: $65,011,000,000",
+        "status": "Reported",
+        "wall": 7.057874999999967,
+        "cpuMs": 12.077,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "annual-0-1",
+      "pair": 0,
+      "question": "How much revenue did Merck report in fiscal 2025?",
+      "domain": "public",
+      "kind": "level",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "[1]",
+        "input": 319,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 561.3644159999999
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 319,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 573.6845410000001
+      },
+      "expected": 65011000000,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Merck · Revenue FY2025: $65,011,000,000.",
+        "status": "Reported",
+        "wall": 2.297917000000325,
+        "cpuMs": 2.854,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "annual-1-0",
+      "pair": 1,
+      "question": "Merck · R&D FY2024",
+      "domain": "public",
+      "kind": "level",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "[1]",
+        "input": 322,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 557.2740840000001
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 323,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 559.7892920000004
+      },
+      "expected": 17938000000,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Merck · R&D FY2024: $17,938,000,000",
+        "status": "Reported",
+        "wall": 0.8817089999997734,
+        "cpuMs": 1.263,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "annual-1-1",
+      "pair": 1,
+      "question": "What did Merck spend on research and development in 2024?",
+      "domain": "public",
+      "kind": "level",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "[1]",
+        "input": 325,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 564.173209
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 326,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 562.9489169999997
+      },
+      "expected": 17938000000,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Merck · R&D FY2024: $17,938,000,000.",
+        "status": "Reported",
+        "wall": 1.1416660000004413,
+        "cpuMs": 1.782,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "annual-2-0",
+      "pair": 2,
+      "question": "Merck revenue growth from 2023 to 2025",
+      "domain": "public",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.9197207891481876
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "",
+        "input": 317,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 572.1712910000006
+      },
+      "withMemory": {
+        "text": "",
+        "input": 318,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 485.658042
+      },
+      "expected": 8.144389919321293,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Result: 8.1444%",
+        "status": "Derived",
+        "wall": 1.4856669999999212,
+        "cpuMs": 1.935,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "annual-2-1",
+      "pair": 2,
+      "question": "How much did sales grow for Merck between FY2023 and FY2025?",
+      "domain": "public",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.8772153153380493
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.5,
+          "ndcg": 0.6934264036172708
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "[1]",
+        "input": 327,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 558.9828749999997
+      },
+      "withMemory": {
+        "text": "",
+        "input": 325,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 500.53491699999995
+      },
+      "expected": 8.144389919321293,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Merck · FY2023 → FY2025 — Revenue 8.1444%.",
+        "status": "Derived",
+        "wall": 0.8311670000002778,
+        "cpuMs": 0.99,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "annual-3-0",
+      "pair": 3,
+      "question": "Merck R&D change from 2024 to 2025",
+      "domain": "public",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "",
+        "input": 324,
+        "output": 32,
+        "truncated": false,
+        "correct": false,
+        "ms": 3219.0763750000006
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 325,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 626.7821249999997
+      },
+      "expected": -11.980153863306942,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Result: -11.9802%",
+        "status": "Derived",
+        "wall": 1.059333000001061,
+        "cpuMs": 1.181,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "annual-3-1",
+      "pair": 3,
+      "question": "How did research spending at Merck change from FY2024 to FY2025?",
+      "domain": "public",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "[1]",
+        "input": 329,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 589.0864170000004
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 330,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 571.2442499999997
+      },
+      "expected": -11.980153863306942,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Merck · FY2024 → FY2025 — R&D -11.9802%.",
+        "status": "Derived",
+        "wall": 1.4439580000016576,
+        "cpuMs": 2.225,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "annual-4-0",
+      "pair": 4,
+      "question": "Merck revenue in FY2022",
+      "domain": "public",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "",
+        "input": 315,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 486.3512499999997
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 315,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 545.6331659999996
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 0,
+        "unsupported": false,
+        "answer": "Missing: Merck · Revenue FY2022.",
+        "status": "Unknown",
+        "wall": 0.5650420000001759,
+        "cpuMs": 0.664,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 0
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "annual-4-1",
+      "pair": 4,
+      "question": "What did Merck report for sales in 2022?",
+      "domain": "public",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "[1]",
+        "input": 321,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 551.3498330000002
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 320,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 566.382708000001
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 0,
+        "unsupported": false,
+        "answer": "Missing: Merck · Revenue FY2022.",
+        "status": "Unknown",
+        "wall": 0.5096659999999247,
+        "cpuMs": 0.645,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 0
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "quarter-5-0",
+      "pair": 5,
+      "question": "Microsoft · Net income Q1 FY2026",
+      "domain": "public",
+      "kind": "level",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "",
+        "input": 316,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 498.48599999999897
+      },
+      "withMemory": {
+        "text": "",
+        "input": 316,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 488.4501249999994
+      },
+      "expected": 27747000000,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Microsoft · Net income Q1 FY2026: $27,747,000,000",
+        "status": "Reported",
+        "wall": 0.7657079999989946,
+        "cpuMs": 1.037,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "quarter-5-1",
+      "pair": 5,
+      "question": "What was Microsoft net profit in the first quarter of FY2026?",
+      "domain": "public",
+      "kind": "level",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "[1]",
+        "input": 320,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 555.4201249999987
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 320,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 547.8262910000012
+      },
+      "expected": 27747000000,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Microsoft · Net income Q1 FY2026: $27,747,000,000.",
+        "status": "Reported",
+        "wall": 0.8384999999980209,
+        "cpuMs": 0.845,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "quarter-6-0",
+      "pair": 6,
+      "question": "Microsoft revenue growth from Q1 FY2025 to Q1 FY2026",
+      "domain": "public",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "",
+        "input": 322,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 495.1958340000019
+      },
+      "withMemory": {
+        "text": "",
+        "input": 321,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 503.53304200000275
+      },
+      "expected": 18.431043683769154,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Microsoft · Q1 FY2025 → Q1 FY2026 — Revenue 18.431%.",
+        "status": "Derived",
+        "wall": 0.9900000000016007,
+        "cpuMs": 1.192,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "quarter-6-1",
+      "pair": 6,
+      "question": "How much did Microsoft sales increase in the first quarter of fiscal 2026?",
+      "domain": "public",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.8772153153380493
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "",
+        "input": 322,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 511.8176250000033
+      },
+      "withMemory": {
+        "text": "",
+        "input": 322,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 512.4063749999987
+      },
+      "expected": 18.431043683769154,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Microsoft · Q1 FY2025 → Q1 FY2026 — Revenue 18.431%.",
+        "status": "Derived",
+        "wall": 1.5147499999984575,
+        "cpuMs": 1.833,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "quarter-7-0",
+      "pair": 7,
+      "question": "Microsoft annual revenue in 2026",
+      "domain": "public",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "Expenditure",
+        "input": 313,
+        "output": 5,
+        "truncated": false,
+        "correct": false,
+        "ms": 671.2029170000023
+      },
+      "withMemory": {
+        "text": "",
+        "input": 313,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 486.9434999999976
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 0,
+        "unsupported": false,
+        "answer": "Missing: Microsoft · Revenue FY2026.",
+        "status": "Unknown",
+        "wall": 0.9512080000022252,
+        "cpuMs": 1.119,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 0
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "quarter-7-1",
+      "pair": 7,
+      "question": "What was Microsoft revenue for the full fiscal year 2026?",
+      "domain": "public",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "[1]",
+        "input": 319,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 574.2206250000017
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 319,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 652.7793330000022
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 4,
+        "unsupported": false,
+        "answer": "I cannot safely assign the qualifier “full” to a field or entity.",
+        "status": "Unknown",
+        "wall": 1.1998750000020664,
+        "cpuMs": 1.233,
+        "toolCalls": 13,
+        "stages": 9,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "quarter-8-0",
+      "pair": 8,
+      "question": "Microsoft revenue in Q2 FY2026",
+      "domain": "public",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "",
+        "input": 314,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 506.809792
+      },
+      "withMemory": {
+        "text": "",
+        "input": 315,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 603.4854579999992
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 0,
+        "unsupported": false,
+        "answer": "Missing: Microsoft · Revenue Q2 FY2026.",
+        "status": "Unknown",
+        "wall": 1.3951670000024023,
+        "cpuMs": 1.675,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 0
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "quarter-8-1",
+      "pair": 8,
+      "question": "How much did Microsoft report in sales in the second quarter of FY2026?",
+      "domain": "public",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "",
+        "input": 323,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 531.3519580000029
+      },
+      "withMemory": {
+        "text": "",
+        "input": 323,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 505.14087500000096
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 0,
+        "unsupported": false,
+        "answer": "Missing: Microsoft · Revenue Q2 FY2026.",
+        "status": "Unknown",
+        "wall": 0.7464170000021113,
+        "cpuMs": 0.752,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 0
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "unknown-firm-9-0",
+      "pair": 9,
+      "question": "Mosaic Signal · Grant cost FY2024",
+      "domain": "synthetic",
+      "kind": "level",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "",
+        "input": 251,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 402.9253329999992
+      },
+      "withMemory": {
+        "text": "",
+        "input": 251,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 393.89400000000023
+      },
+      "expected": 462,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Mosaic Signal · Grant cost FY2024: $462",
+        "status": "Reported",
+        "wall": 3.2175419999985024,
+        "cpuMs": 3.386,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "unknown-firm-9-1",
+      "pair": 9,
+      "question": "What was the grant cost for Mosaic Signal in 2024?",
+      "domain": "synthetic",
+      "kind": "level",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 341,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 530.6835409999985
+      },
+      "withMemory": {
+        "text": "0",
+        "input": 253,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 388.0530829999989
+      },
+      "expected": 462,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Mosaic Signal · Grant cost FY2024: $462.",
+        "status": "Reported",
+        "wall": 3.4295409999976982,
+        "cpuMs": 3.912,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "unknown-firm-10-0",
+      "pair": 10,
+      "question": "Mosaic Signal grant cost growth from 2023 to 2024",
+      "domain": "synthetic",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.6131471927654584
+        },
+        "vector": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.6131471927654584
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.6131471927654584
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.6131471927654584
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 340,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 532.7077920000011
+      },
+      "withMemory": {
+        "text": "0",
+        "input": 322,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 495.00466700000106
+      },
+      "expected": 134.51776649746193,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Result: 134.5178%",
+        "status": "Derived",
+        "wall": 4.5435830000024,
+        "cpuMs": 5.459,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "unknown-firm-10-1",
+      "pair": 10,
+      "question": "How did grant cost at Mosaic Signal change between 2023 and 2024?",
+      "domain": "synthetic",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.6131471927654584
+        },
+        "vector": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybrid": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybridScoped": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "graphTime": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 344,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 528.3153329999986
+      },
+      "withMemory": {
+        "text": "0",
+        "input": 344,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 727.249458000002
+      },
+      "expected": 134.51776649746193,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Mosaic Signal · FY2023 → FY2024 — Grant cost 134.5178%.",
+        "status": "Derived",
+        "wall": 15.236084000000119,
+        "cpuMs": 9.907,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "unknown-firm-11-0",
+      "pair": 11,
+      "question": "Mosaic Signal requests growth from 2023 to 2024",
+      "domain": "synthetic",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.6131471927654584
+        },
+        "vector": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybrid": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybridScoped": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "graphTime": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "a resemblance to a resemblance to a resemblance to a resemblance to",
+        "input": 339,
+        "output": 32,
+        "truncated": false,
+        "correct": false,
+        "ms": 4745.808125
+      },
+      "withMemory": {
+        "text": "a resemblance to a resemblance to a resemblance to a resemblance to",
+        "input": 339,
+        "output": 32,
+        "truncated": false,
+        "correct": false,
+        "ms": 4271.006290999998
+      },
+      "expected": 12.89156626506025,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Result: 12.8916%",
+        "status": "Derived",
+        "wall": 15.140917000004265,
+        "cpuMs": 15.52,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "unknown-firm-11-1",
+      "pair": 11,
+      "question": "How much did requests grow at Mosaic Signal from FY2023 to FY2024?",
+      "domain": "synthetic",
+      "kind": "growth",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.6131471927654584
+        },
+        "vector": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 259,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 429.4616249999963
+      },
+      "withMemory": {
+        "text": "0",
+        "input": 310,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 521.742041999998
+      },
+      "expected": 12.89156626506025,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Mosaic Signal · FY2023 → FY2024 — Requests 12.8916%.",
+        "status": "Derived",
+        "wall": 3.13983300000109,
+        "cpuMs": 3.524,
+        "toolCalls": 15,
+        "stages": 11,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Coverage",
+          "Analyst",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "revisions-12-0",
+      "pair": 12,
+      "question": "Design cost",
+      "domain": "synthetic",
+      "kind": "temporal",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "920 USD",
+        "input": 191,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 370.23745800000324
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 161,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 306.95729199999914
+      },
+      "expected": 503,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Design cost: $503",
+        "status": "Reported",
+        "wall": 0.9619579999998678,
+        "cpuMs": 1.16,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-12-1",
+      "pair": 12,
+      "question": "What is the design cost?",
+      "domain": "synthetic",
+      "kind": "temporal",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "920 USD",
+        "input": 195,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 360.14570800000365
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 165,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 390.3377499999988
+      },
+      "expected": 503,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Design cost: $503",
+        "status": "Reported",
+        "wall": 2.0343749999956344,
+        "cpuMs": 1.506,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-13-0",
+      "pair": 13,
+      "question": "Design cost",
+      "domain": "synthetic",
+      "kind": "temporal",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 190,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 327.1990000000005
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 166,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 306.3686669999952
+      },
+      "expected": 649,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Design cost: $649",
+        "status": "Reported",
+        "wall": 1.4981669999979204,
+        "cpuMs": 1.279,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-13-1",
+      "pair": 13,
+      "question": "What was the design cost?",
+      "domain": "synthetic",
+      "kind": "temporal",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "$900",
+        "input": 194,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 510.4425420000043
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 170,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 476.51329100000294
+      },
+      "expected": 649,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Design cost: $649",
+        "status": "Reported",
+        "wall": 1.071209000001545,
+        "cpuMs": 1.077,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-14-0",
+      "pair": 14,
+      "question": "Audit length",
+      "domain": "synthetic",
+      "kind": "temporal",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 187,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 357.81254199999967
+      },
+      "withMemory": {
+        "text": "164 minutes",
+        "input": 84,
+        "output": 3,
+        "truncated": false,
+        "correct": true,
+        "ms": 241.60912500000268
+      },
+      "expected": 164,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Audit length: 164 minutes",
+        "status": "Reported",
+        "wall": 4.461375000006228,
+        "cpuMs": 5.408,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-14-1",
+      "pair": 14,
+      "question": "What is the audit length?",
+      "domain": "synthetic",
+      "kind": "temporal",
+      "gold": 1,
+      "rank": {
+        "lexical": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.2,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "176 minutes",
+        "input": 191,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 422.6727500000052
+      },
+      "withMemory": {
+        "text": "164 minutes",
+        "input": 88,
+        "output": 3,
+        "truncated": false,
+        "correct": true,
+        "ms": 219.1242080000011
+      },
+      "expected": 164,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 1,
+        "leaks": 0,
+        "grounded": true,
+        "total": 1,
+        "unsupported": false,
+        "answer": "Audit length: 164 minutes",
+        "status": "Reported",
+        "wall": 2.964624999993248,
+        "cpuMs": 2.616,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-15-0",
+      "pair": 15,
+      "question": "Delivery minus design cost",
+      "domain": "synthetic",
+      "kind": "arithmetic",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.9197207891481876
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.9197207891481876
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.9197207891481876
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 194,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 322.703290999998
+      },
+      "withMemory": {
+        "text": "0",
+        "input": 169,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 279.6030410000021
+      },
+      "expected": 61,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Result: $61",
+        "status": "Derived",
+        "wall": 4.525999999998021,
+        "cpuMs": 4.127,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-15-1",
+      "pair": 15,
+      "question": "Difference between delivery and design cost",
+      "domain": "synthetic",
+      "kind": "arithmetic",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.9197207891481876
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.9197207891481876
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.9197207891481876
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 195,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 339.2777500000011
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 170,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 360.82024999999703
+      },
+      "expected": 61,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Result: $61",
+        "status": "Derived",
+        "wall": 2.2408749999958673,
+        "cpuMs": 3.146,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-16-0",
+      "pair": 16,
+      "question": "Amount outstanding",
+      "domain": "synthetic",
+      "kind": "graph",
+      "gold": 4,
+      "rank": {
+        "lexical": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.5855700749881525
+        },
+        "hybrid": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybridScoped": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "graphTime": {
+          "precision": 0.8,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.8,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "[1]",
+        "input": 184,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 413.387708000002
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 167,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 497.40666699999565
+      },
+      "expected": 662,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 4,
+        "leaks": 0,
+        "grounded": true,
+        "total": 4,
+        "unsupported": false,
+        "answer": "Amount outstanding: $662",
+        "status": "Derived",
+        "wall": 3.819208000000799,
+        "cpuMs": 3.127,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "revisions-16-1",
+      "pair": 16,
+      "question": "What supports Amount outstanding?",
+      "domain": "synthetic",
+      "kind": "graph",
+      "gold": 4,
+      "rank": {
+        "lexical": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "vector": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.8048099750039491
+        },
+        "hybrid": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybridScoped": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "graphTime": {
+          "precision": 0.8,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.8,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 190,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 409.4065830000036
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 170,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 445.1451670000024
+      },
+      "expected": 662,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 4,
+        "leaks": 0,
+        "grounded": true,
+        "total": 4,
+        "unsupported": false,
+        "answer": "Amount outstanding: $662. A − B",
+        "status": "Derived",
+        "wall": 3.9970830000020214,
+        "cpuMs": 4.819,
+        "toolCalls": 14,
+        "stages": 10,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Dependency resolver",
+          "Upstream traversal",
+          "Evidence join",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 1
+    },
+    {
+      "id": "revisions-17-0",
+      "pair": 17,
+      "question": "Amount outstanding",
+      "domain": "synthetic",
+      "kind": "graph",
+      "gold": 4,
+      "rank": {
+        "lexical": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 0.5855700749881525
+        },
+        "hybrid": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybridScoped": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "graphTime": {
+          "precision": 0.8,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.8,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 185,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 399.38616600000387
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 162,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 433.4803749999992
+      },
+      "expected": 516,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 4,
+        "leaks": 0,
+        "grounded": true,
+        "total": 4,
+        "unsupported": false,
+        "answer": "Amount outstanding: $516",
+        "status": "Derived",
+        "wall": 1.2256249999991269,
+        "cpuMs": 1.244,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 1
+    },
+    {
+      "id": "revisions-17-1",
+      "pair": 17,
+      "question": "Trace Amount outstanding",
+      "domain": "synthetic",
+      "kind": "graph",
+      "gold": 4,
+      "rank": {
+        "lexical": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 0.5,
+          "hit": 1,
+          "one": 0,
+          "mrr": 0.25,
+          "ndcg": 0.3191471544989227
+        },
+        "hybrid": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "hybridScoped": {
+          "precision": 0,
+          "recall": 0,
+          "hit": 0,
+          "one": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "graphTime": {
+          "precision": 0.8,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.8,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "[1]",
+        "input": 187,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 820.6361249999973
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 164,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 412.461249999993
+      },
+      "expected": 516,
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 4,
+        "leaks": 0,
+        "grounded": true,
+        "total": 4,
+        "unsupported": false,
+        "answer": "Amount outstanding: $516. A − B",
+        "status": "Derived",
+        "wall": 2.1204999999972642,
+        "cpuMs": 1.807,
+        "toolCalls": 14,
+        "stages": 10,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Dependency resolver",
+          "Upstream traversal",
+          "Evidence join",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 1
+    },
+    {
+      "id": "revisions-18-0",
+      "pair": 18,
+      "question": "Audit length",
+      "domain": "synthetic",
+      "kind": "dispute",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "0",
+        "input": 186,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 320.03662500000064
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 108,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 253.59908300000097
+      },
+      "expected": "conflict",
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "2 incompatible values under the same label. No winner was chosen.",
+        "status": "Conflict",
+        "wall": 1.6600000000034925,
+        "cpuMs": 2.1,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "revisions-18-1",
+      "pair": 18,
+      "question": "What is the audit length?",
+      "domain": "synthetic",
+      "kind": "dispute",
+      "gold": 2,
+      "rank": {
+        "lexical": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "vector": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybrid": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "hybridScoped": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "graphTime": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "investigated": {
+          "precision": 0.4,
+          "recall": 1,
+          "hit": 1,
+          "one": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "rag": {
+        "text": "176 minutes",
+        "input": 190,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 538.392666000007
+      },
+      "withMemory": {
+        "text": "[2]",
+        "input": 112,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 307.7358749999985
+      },
+      "expected": "conflict",
+      "run": {
+        "right": true,
+        "assertion": true,
+        "complete": true,
+        "matched": 2,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "2 incompatible values under the same label. No winner was chosen.",
+        "status": "Conflict",
+        "wall": 5.787333000000217,
+        "cpuMs": 2.311,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": true,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 0
+    },
+    {
+      "id": "revisions-19-0",
+      "pair": 19,
+      "question": "Fee",
+      "domain": "synthetic",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "0",
+        "input": 193,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 380.4432499999966
+      },
+      "withMemory": {
+        "text": "0",
+        "input": 65,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 128.65479200000118
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 0,
+        "unsupported": false,
+        "answer": "No available evidence matched. Try a field name, another date or a new source.",
+        "status": "Unknown",
+        "wall": 0.7167090000002645,
+        "cpuMs": 1.013,
+        "toolCalls": 13,
+        "stages": 9,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 0
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-19-1",
+      "pair": 19,
+      "question": "What is the fee?",
+      "domain": "synthetic",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "Traveler's fee: 920 USD",
+        "input": 198,
+        "output": 9,
+        "truncated": false,
+        "correct": false,
+        "ms": 721.7555829999983
+      },
+      "withMemory": {
+        "text": "a single number",
+        "input": 69,
+        "output": 4,
+        "truncated": false,
+        "correct": false,
+        "ms": 183.98800000000483
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 0,
+        "unsupported": false,
+        "answer": "No available evidence matched. Try a field name, another date or a new source.",
+        "status": "Unknown",
+        "wall": 0.5619589999987511,
+        "cpuMs": 0.57,
+        "toolCalls": 13,
+        "stages": 9,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Resolver",
+          "Planner · revision",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 0
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-20-0",
+      "pair": 20,
+      "question": "Amount outstanding",
+      "domain": "synthetic",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "[1]",
+        "input": 189,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 404.7109580000033
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 121,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 267.0342920000039
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Delivered cost is unknown; Travel credit is unknown.",
+        "status": "Unknown",
+        "wall": 0.5657500000015716,
+        "cpuMs": 0.719,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-20-1",
+      "pair": 20,
+      "question": "What is Amount outstanding?",
+      "domain": "synthetic",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "[1]",
+        "input": 192,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 376.24812500000553
+      },
+      "withMemory": {
+        "text": "[1]",
+        "input": 124,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 255.46050000000105
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 2,
+        "unsupported": false,
+        "answer": "Delivered cost is unknown; Travel credit is unknown.",
+        "status": "Unknown",
+        "wall": 0.7364999999990687,
+        "cpuMs": 0.632,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 1,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 2
+      },
+      "rawOutOfScope": 2
+    },
+    {
+      "id": "revisions-21-0",
+      "pair": 21,
+      "question": "Design cost",
+      "domain": "synthetic",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "0",
+        "input": 189,
+        "output": 2,
+        "truncated": false,
+        "correct": false,
+        "ms": 317.1846250000017
+      },
+      "withMemory": {
+        "text": "a single number",
+        "input": 57,
+        "output": 4,
+        "truncated": false,
+        "correct": false,
+        "ms": 155.66308299999946
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 0,
+        "unsupported": false,
+        "answer": "No available source at these dates.",
+        "status": "Unknown",
+        "wall": 0.2529999999969732,
+        "cpuMs": 0.26,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 0
+      },
+      "rawOutOfScope": 5
+    },
+    {
+      "id": "revisions-21-1",
+      "pair": 21,
+      "question": "What is the design cost?",
+      "domain": "synthetic",
+      "kind": "abstain",
+      "gold": 0,
+      "rank": {},
+      "rag": {
+        "text": "920 USD",
+        "input": 193,
+        "output": 3,
+        "truncated": false,
+        "correct": false,
+        "ms": 350.05008299999463
+      },
+      "withMemory": {
+        "text": "a single number",
+        "input": 61,
+        "output": 4,
+        "truncated": false,
+        "correct": false,
+        "ms": 156.6929999999993
+      },
+      "expected": "unknown",
+      "run": {
+        "right": true,
+        "assertion": false,
+        "complete": true,
+        "matched": 0,
+        "leaks": 0,
+        "grounded": true,
+        "total": 0,
+        "unsupported": false,
+        "answer": "No available source at these dates.",
+        "status": "Unknown",
+        "wall": 0.31370800000149757,
+        "cpuMs": 0.325,
+        "toolCalls": 11,
+        "stages": 7,
+        "steps": [
+          "Planner",
+          "Archivist",
+          "Indexer",
+          "Retriever",
+          "Calculator",
+          "Verifier",
+          "Independent audit"
+        ],
+        "reviews": [
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          },
+          {
+            "ok": true,
+            "trials": 0,
+            "changed": false,
+            "rejected": true
+          }
+        ],
+        "trials": 0
+      },
+      "rawOutOfScope": 5
+    }
+  ]
+}

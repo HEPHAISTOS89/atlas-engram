@@ -26,7 +26,7 @@ export function Blank() {
       <Orbit className="big" />
       <h2>{p.question || 'Start with a source'}</h2>
       <p>
-        Drop in a text PDF, a spreadsheet or a note. Atlas turns fields into points you can inspect, compare
+        Drop in a text PDF, a spreadsheet or a note. Tracefold turns fields into points you can inspect, compare
         and connect.
       </p>
       {frozen ? (

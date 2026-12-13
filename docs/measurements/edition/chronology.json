@@ -1,0 +1,39 @@
+{
+  "runtime": {
+    "node": "v24.14.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M2 Pro"
+  },
+  "elapsedMs": 217.72646,
+  "counts": {
+    "cutoffs": 1728,
+    "correctAvailability": 1728,
+    "correctResult": 1728,
+    "correctQuery": 1728,
+    "correctCitationSets": 1728,
+    "eligibleFuture": 6795,
+    "futureCited": 0,
+    "futureInResult": 0,
+    "staleExpected": 862,
+    "staleDetected": 862,
+    "staleFalsePositive": 0,
+    "conflicts": 50,
+    "detectedConflicts": 50,
+    "falseConflicts": 0,
+    "assessedTransitions": 10368,
+    "shouldInvalidate": 2711,
+    "invalidated": 2711,
+    "missedInvalidations": 0,
+    "unnecessaryInvalidations": 0,
+    "postCutIncorrect": 0,
+    "expectedImpact": 2410,
+    "affected": 2410,
+    "falseImpacts": 0,
+    "missedImpacts": 0,
+    "retentionChecks": 1728,
+    "historicalExact": 1728
+  },
+  "issues": [],
+  "method": "Six synthetic records. All combinations of twelve monthly effective, disclosure and recorded dates, including dates implying an empty view. Staleness means a previously eligible source superseded by a revision. Invalidated means support identity, status or value changed. Impact counts status/value only. Check all six withdrawals per cutoff. An existing disagreement has precedence over missing operands. No statistical independence assumed."
+}

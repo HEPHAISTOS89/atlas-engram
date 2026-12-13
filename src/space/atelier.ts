@@ -14,8 +14,8 @@ import {
   Mesh,
   MeshBasicMaterial,
   Object3D,
-  OctahedronGeometry,
   OrthographicCamera,
+  PlaneGeometry,
   Quaternion,
   Scene,
   ShaderMaterial,
@@ -27,23 +27,22 @@ import {
 import { LineSegments2 } from 'three/examples/jsm/lines/LineSegments2.js'
 import { LineSegmentsGeometry } from 'three/examples/jsm/lines/LineSegmentsGeometry.js'
 import { LineMaterial } from 'three/examples/jsm/lines/LineMaterial.js'
-import { connected, tau } from './arrangement.ts'
+import { shelves } from './shelves.ts'
+import { pathway } from './layers.ts'
+import { terrain } from './terrain.ts'
+import { connected } from './arrangement.ts'
 import type { Frame, Member } from './arrangement.ts'
 
-const ochre = '#986124',
-  blue = '#124ac0',
-  ink = '#152d60',
-  gold = '#d5a65d',
-  red = '#d13b18',
-  ivory = '#fff9e5'
+const ochre = '#8b5823',
+  blue = '#008574',
+  ink = '#143332',
+  alloy = '#84ac9f',
+  red = '#b73b24',
+  ivory = '#eaf4f1'
 const xAxis = new Vector3(1, 0, 0),
-  yAxis = new Vector3(0, 1, 0),
-  zAxis = new Vector3(0, 0, 1)
+  yAxis = new Vector3(0, 1, 0)
 const turn = (axis: Vector3, a: number) => new Quaternion().setFromAxisAngle(axis, a)
 const layers = 10000
-const horizon = new Quaternion().setFromEuler(new Euler(1.19, -0.08, 0.34, 'ZXY'))
-const normal = zAxis.clone().applyQuaternion(horizon)
-
 // An analytical studio reflection. Broad overhead light, narrow key and
 // opposing rim give the turned parts a readable silhouette at phone sizes.
 // No HDR bundle, textures, postprocessing or time-varying shader noise.
@@ -63,28 +62,57 @@ varying vec3 vCol;
 void main() {
   vec3 n = normalize(vN);
   vec3 r = reflect(vec3(0.,0.,-1.), n);
-  float edge = pow(1. - max(0.,n.z), 3.);
-  float day = max(0.,dot(n,normalize(vec3(-.5,.69,.67))));
-  float warm = step(vCol.b,vCol.r);
-  vec3 satin = vCol * (.23 + .59 * max(0., n.y) + .49*day + .24 * max(0.,n.x));
-  vec3 strip = normalize(vec3(-.6,.6,.47));
-  float spec = pow(max(0.,dot(strip,r)),18.);
-  float light = smoothstep(.15,.2,r.y+.15*r.x) * (1.-smoothstep(.3,.75,r.y+.15*r.x));
-  float top = smoothstep(.62,.67,r.y) * (1.-smoothstep(.9,.95,r.y));
-  float rim = smoothstep(.76,.81,abs(r.x))*(1.-smoothstep(.88,.92,abs(r.x)));
-  vec3 reflected = (vec3(.84,.89,1.) * (.14*light + .13*rim + .24*top)
-    + vec3(1.)*(.68*spec + .22 * edge)) * mix(vec3(.89,.94,1.),vec3(1.,.95,.78),warm);
-  vec3 col = satin + reflected*mix(.5,1.,warm) + (.24*day*day+edge*.41)*vCol;
+  // Two rectilinear studio softboxes, a dark horizon and a warm bounce.
+  // Work in linear light until the final colour transform.
+  float edge=pow(1.-clamp(n.z,0.,1.),3.5);
+  float day=max(0.,dot(n,normalize(vec3(-.49,.66,.74))));
+  float fresnel=.035+.965*edge;
+  vec3 key=normalize(vec3(-.54,.66,.60));
+  float head=pow(max(0.,dot(key,r)),55.);
+  float door=smoothstep(.33,.39,-r.x)*(1.-smoothstep(.67,.73,-r.x))*
+    smoothstep(.13,.23,r.y)*(1.-smoothstep(.73,.79,r.y))*smoothstep(-.12,.05,r.z);
+  float ceiling=smoothstep(.47,.53,r.y+.13*r.x)*(1.-smoothstep(.61,.69,r.y+.13*r.x));
+  float seam=smoothstep(.80,.84,r.x)*(1.-smoothstep(.88,.92,r.x))*
+    smoothstep(-.48,.12,r.y)*smoothstep(-.1,.3,r.z);
+  float floorBounce=pow(clamp(-n.y,0.,1.),3.);
+  float under=pow(max(0.,dot(n,normalize(vec3(.28,-.68,.61)))),7.);
+  vec3 paper=vec3(.92,.98,1.);
+  vec3 body=vCol*(.13+day*1.32+.22*max(n.y,0.)+floorBounce*.42+under*1.3);
+  body*=.6+.4*smoothstep(-.4,.7,r.y);
+  vec3 col=body+vec3(.78,.94,.9)*(.12*under*sqrt(vCol.g)+.03*floorBounce)
+    +paper*(.63*head+.36*door+.125*ceiling+.35*seam+fresnel*.55)
+    +vCol*(.32*ceiling+.65*edge);
   gl_FragColor = vec4(col, 1.);
   #include <colorspace_fragment>
 }`
 
 type Shape = 'point' | 'gem' | 'orb' | 'ball' | 'ring' | 'thread' | 'drum' | 'block'
 type Dimensions = [number, number, number]
+// A square-cut glass crystal. Keep four sharp points for the derived
+// quantity silhouette, and cut the crown to catch the rectangular lights.
+function crystal() {
+  const coords: number[] = []
+  const corner = (j: number, r: number, z: number) => [
+    Math.cos((Math.PI * j) / 2) * r,
+    Math.sin((Math.PI * j) / 2) * r,
+    z,
+  ]
+  for (let i = 0; i < 4; i++) {
+    const a = corner(i, 1, 0),
+      b = corner(i + 1, 1, 0),
+      c = corner(i, 0.61, 0.37),
+      d = corner(i + 1, 0.61, 0.37)
+    coords.push(...a, ...b, ...d, ...a, ...d, ...c, ...c, ...d, 0, 0, 0.53, ...b, ...a, 0, 0, -0.74)
+  }
+  const g = new BufferGeometry()
+  g.setAttribute('position', new Float32BufferAttribute(coords, 3))
+  g.computeVertexNormals()
+  return g
+}
 const model = {
   point: () => new CylinderGeometry(0, 1, 1, 12),
-  gem: () => new OctahedronGeometry(1),
-  orb: () => new SphereGeometry(1, 30, 20),
+  gem: crystal,
+  orb: () => new SphereGeometry(1, 40, 28),
   ball: () => new SphereGeometry(1, 10, 7),
   ring: () => new TorusGeometry(1, 0.018, 8, 96),
   thread: () => new TorusGeometry(1, 0.0064, 6, 128),
@@ -92,22 +120,22 @@ const model = {
   block: () => new BoxGeometry(1, 1, 1),
 }
 const V = (p: Member) => new Vector3(p.x, p.y, p.z)
-const zero = new Vector3()
+
 function palette(p: Member) {
   return p.lost || p.state === 'Conflict'
     ? red
     : p.state === 'Unknown'
-      ? '#99a4a9'
+      ? '#65736c'
       : p.assumed
         ? ochre
         : p.kind === 'source'
           ? ink
           : p.kind === 'calculation'
-            ? '#0d388f'
+            ? '#006e5d'
             : blue
 }
 
-// Instance engravings, ticks and jewellery by shape, not per node or per edge.
+// Batch graphic primitives by geometry, not by document.
 function cast(parent: Group) {
   const parts = new Map<Shape, { matrices: Matrix4[]; colors: Color[] }>()
   function part(
@@ -138,105 +166,85 @@ function cast(parent: Group) {
   return { part, finish }
 }
 
-function armature(radius: number) {
-  const root = new Group()
-  const { part, finish } = cast(root)
-  const bearing = new Quaternion().setFromEuler(new Euler(0.19, 0.14, -0.39, 'ZXY'))
-  const at = (x = 0, y = 0, z = 0, q = bearing) => new Vector3(x, y, z).applyQuaternion(q)
-  const band = (r: number, q: Quaternion, count: number) => {
-    const w = 0.069
-    const ring = (offset: number) => at(0, 0, offset, q)
-    const accent = '#1649a6'
-    for (const sign of [-1, 1]) {
-      part('thread', gold, ring(sign * w * 0.53), r, q)
-      part('thread', gold, ring(sign * w * 0.53), r - 0.035, q)
-    }
-    // Turned metal hoops. The inner drum remains empty so the document
-    // clusters and their connections can be inspected from both sides.
-    for (let i = 0; i < count; i++) {
-      const a = (i * tau) / count
-      const pivot = q.clone().multiply(turn(zAxis, a))
-      const angle = (d: number, z: number) => at(d, 0, z, pivot)
-      const step = (r * tau) / count
-      part('block', accent, angle(r - 0.017, 0), [0.034, step * 1.04, w], pivot)
-      const length = i % 10 === 0 ? 0.87 : i % 5 === 0 ? 0.61 : 0.32
-      part(
-        'block',
-        i % 10 === 0 ? ivory : gold,
-        angle(r + 0.001, w * (0.46 - length * 0.5)),
-        [0.003, i % 10 === 0 ? 0.011 : 0.0045, w * length],
-        pivot,
-      )
-      if (i % (count / 4) === 0) {
-        const head = pivot.clone().multiply(turn(yAxis, Math.PI / 2))
-        part('drum', gold, angle(r + 0.015, 0), [0.046, 0.046, 0.043], head)
-        part('orb', i === 0 ? red : ink, angle(r + 0.036, 0), [0.031, 0.031, 0.018], head)
-      }
-    }
-  }
-  band(1.035, bearing, 180)
-  band(1.302, horizon, 200)
-  const meridian = new Quaternion().setFromEuler(new Euler(-0.7, 1.04, -0.55, 'ZXY'))
-  part('ring', gold, zero, 1.107, meridian)
-  part('thread', ink, zero, 1.14, meridian)
-  // Bearing through the polar endpoints. Do not pierce the information field.
-  for (const sign of [-1, 1]) {
-    const pivot = bearing.clone().multiply(turn(xAxis, (Math.PI * sign) / 2))
-    const along = (d: number) => at(0, sign * d, 0)
-    part('drum', gold, along(1.026), [0.024, 0.024, 0.3], pivot)
-    part('drum', ink, along(1.076), [0.052, 0.052, 0.066], pivot)
-    for (const distance of [1.049, 1.101, 1.119])
-      part('drum', gold, along(distance), [0.054, 0.054, 0.009], pivot)
-    part('orb', gold, along(1.17), 0.039)
-  }
-  // Delicate engraved parallels and meridians.
-  for (let i = 0; i < 5; i++)
-    part('thread', '#bf996d', zero, 0.88, bearing.clone().multiply(turn(yAxis, (Math.PI * i) / 5)))
-  for (const y of [-0.53, -0.28, 0, 0.28, 0.53]) {
-    part(
-      'thread',
-      y === 0 ? gold : '#a7bbd5',
-      at(0, y, 0),
-      Math.sqrt(0.88 ** 2 - y * y),
-      bearing.clone().multiply(turn(xAxis, Math.PI / 2)),
-    )
-  }
-  root.scale.setScalar(radius)
-  finish()
-  return root
-}
-
 function instruments(frame: Frame) {
   const root = new Group()
   const { part, finish } = cast(root)
+  // Contact patches are instanced as one draw call; dense archives skip
+  // them entirely, so a 12k-point graph still fits the original budget.
+  if (frame.shelves && frame.points.length && frame.points.length <= 520) {
+    const patch = new PlaneGeometry(1, 1)
+    const shade = new ShaderMaterial({
+      transparent: true,
+      depthWrite: false,
+      side: DoubleSide,
+      vertexShader: `
+        varying vec2 at;
+        void main(){at=uv-.5;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(position,1.);}
+      `,
+      fragmentShader: `
+        varying vec2 at;
+        void main(){gl_FragColor=vec4(.035,.097,.084,.36*exp(-dot(at,at)*22.));}
+      `,
+    })
+    const spots = new InstancedMesh(patch, shade, frame.points.length)
+    spots.frustumCulled = false
+    const m = new Matrix4()
+    frame.points.forEach((p, i) => {
+      const u = p.size * 4
+      m.set(
+        u,
+        0.49 * u,
+        0,
+        p.x + 0.2 * p.size,
+        -0.1 * u,
+        0.27 * u,
+        0,
+        p.y - 0.73 * p.size,
+        -0.33 * u,
+        u,
+        1,
+        p.z - 1,
+        0,
+        0,
+        0,
+        1,
+      )
+      spots.setMatrixAt(i, m)
+    })
+    root.add(spots)
+  }
   const { points, view } = frame
   const dense = points.length > 520
   const trace = view === 'trace'
-  const tilt = new Quaternion().setFromEuler(new Euler(-0.34, 0.22, 0.26))
+  const tilt = new Quaternion().setFromEuler(new Euler(-0.44, 0.32, 0.06))
   for (const p of points) {
     const pos = V(p),
       a = p.size
-    const color = dense && p.id.startsWith('t:') && !p.lost && !p.selected ? '#819bb9' : palette(p)
+    const color = dense && p.id.startsWith('t:') && !p.lost && !p.selected ? '#89aaa3' : palette(p)
+    if (view === 'cover') {
+      const axis = turn(xAxis, 0.53)
+      const pin = new Vector3(0, 1, 0).applyQuaternion(axis)
+      part(
+        'block',
+        ink,
+        pos.clone().addScaledVector(pin, -0.067 * frame.radius),
+        [0.85, frame.radius * 0.14, 0.85],
+        axis,
+      )
+      part('orb', '#066651', pos, a * 1.3)
+      part('ring', '#acd1c6', pos, a * 1.42)
+      continue
+    }
     if (p.selected) {
-      part('ring', p.lost ? red : gold, pos, a * 1.37)
-      part(trace ? 'ring' : 'thread', color, pos, a * 1.6)
-      if (trace) {
-        const axis = new Quaternion().setFromEuler(new Euler(1.18, 0.18, 0.34, 'ZXY'))
-        part('ring', p.lost ? red : gold, pos, a * 2.21, axis)
-        part('ring', color, pos, a * 2.08, axis)
-        for (let i = 0; i < 48; i++) {
-          const tilt = turn(zAxis, (i * tau) / 48)
-          const at = new Vector3(1.49 * a, 0, 0).applyQuaternion(tilt).add(pos)
-          part('block', i % 4 === 0 ? ink : gold, at, [a * (i % 4 === 0 ? 0.16 : 0.095), 0.88, 1], tilt)
-        }
-      }
+      part('ring', p.lost ? red : color, pos, a * 1.33)
+      part('thread', p.lost ? red : alloy, pos, a * 1.52)
     }
     if (p.lost || p.state === 'Unknown') {
       part('ring', color, pos, a)
       part('ring', color, pos, a * 0.78, tilt)
       part('ball', color, pos, a * 0.34)
     } else if (p.kind === 'source') {
-      if (trace) {
+      if (trace || (view === 'plate' && !dense)) {
         for (let k = 0; k < 3; k++) {
           const off = new Vector3(0, k * 0.42 * a, -k * 0.18 * a).applyQuaternion(tilt)
           const slot = pos
@@ -254,14 +262,10 @@ function instruments(frame: Frame) {
         }
       } else {
         part('ball', color, pos, a)
-        if (!dense || p.selected) part('ring', gold, pos, a * 1.3)
+        if (!dense || p.selected) part('ring', alloy, pos, a * 1.3)
       }
     } else if (p.kind === 'calculation') {
-      part('gem', color, pos, a * 1.17, new Quaternion().setFromEuler(new Euler(0.31, -0.72, -0.16)))
-      if (trace || p.selected) {
-        part('thread', gold, pos, a * 1.12, turn(xAxis, 1.03).premultiply(turn(zAxis, 0.53)))
-        part('ring', color, pos, a * 1.17, turn(yAxis, 0.92).premultiply(turn(zAxis, 0.32)))
-      }
+      part('gem', color, pos, a * 1.18, new Quaternion().setFromEuler(new Euler(-0.32, 0.23, -0.07)))
     } else part(dense ? 'ball' : 'orb', color, pos, a)
   }
   finish()
@@ -294,7 +298,9 @@ function filaments(frame: Frame, active: number) {
     substituted: number[] = []
   const trace = frame.view === 'trace',
     dense = frame.edges.length > 384
+  const sparseLayers = !!frame.shelves && frame.edges.length <= 48
   const current = active >= 0 ? active : frame.points.findIndex((p) => p.selected)
+  const branch = current < 0 || dense ? null : pathway(frame, current)
   const a = new Vector3(),
     b = new Vector3()
   const fan =
@@ -305,7 +311,7 @@ function filaments(frame: Frame, active: number) {
   for (const [from, to] of frame.edges) {
     const p = frame.points[from],
       q = frame.points[to]
-    const bright = from === current || to === current
+    const bright = branch ? branch.has(from) && branch.has(to) : from === current || to === current
     // A substituted value isn't backed by the old quote. Keep that link
     // only as a dashed reference, distinct from a live proof or a dispute.
     const broken = unavailable(p) || unavailable(q) || q.assumed
@@ -319,28 +325,45 @@ function filaments(frame: Frame, active: number) {
       if (!broken || i % 2 === 1) buf.push(a.x, a.y, a.z, b.x, b.y, b.z)
       a.copy(b)
     }
-    if (trace && !broken) {
+    if ((trace || (sparseLayers && bright)) && !broken) {
       const turnAt = at(0.54, b).sub(at(0.5, a)).normalize()
       const pointing = new Quaternion().setFromUnitVectors(yAxis, turnAt)
-      const m = frame.width < 710 ? 0.72 : 1
-      casts.part('point', bright ? ink : '#758aa7', at(0.52, a), [m * 3.1, m * 8.4, m * 3.1], pointing)
+      const m = frame.width < 710 ? 0.72 : trace ? 1 : 1.12
+      casts.part('point', bright ? ink : '#78998f', at(0.52, a), [m * 3.1, m * 8.4, m * 3.1], pointing)
     }
   }
   casts.finish()
   for (const [data, color, opacity, width] of [
     [
       plain,
-      '#27477a',
-      dense ? Math.min(0.16, 3 / Math.sqrt(frame.edges.length)) : active >= 0 ? 0.14 : trace ? 0.58 : 0.34,
-      1.15,
+      '#226256',
+      dense
+        ? Math.min(0.16, 3 / Math.sqrt(frame.edges.length))
+        : sparseLayers
+          ? active >= 0
+            ? 0.14
+            : 0.34
+          : active >= 0
+            ? 0.12
+            : trace
+              ? 0.55
+              : frame.shelves
+                ? 0.17
+                : 0.27,
+      sparseLayers ? 0.94 : 1.15,
     ],
-    [lit, '#163fa1', isBundle ? Math.min(0.33, 2.1 / Math.sqrt(fan)) : 1, active >= 0 ? 2.15 : 1.55],
+    [
+      lit,
+      '#005c50',
+      isBundle ? Math.min(0.33, 2.1 / Math.sqrt(fan)) : 1,
+      active >= 0 ? 2.35 : trace ? 1.4 : 1.95,
+    ],
     [damaged, '#b0371b', 0.97, 1.55],
     [undetermined, '#697687', 0.92, 1.5],
     [substituted, ochre, 1, 1.55],
   ] as const) {
     if (!data.length) continue
-    if (trace || (data === lit && !isBundle)) {
+    if (trace || sparseLayers || (data === lit && !isBundle) || (data === damaged && !dense)) {
       const material = new LineMaterial({ color, transparent: true, opacity, depthWrite: false })
       material.linewidth = width
       root.add(new LineSegments2(new LineSegmentsGeometry().setPositions(data), material))
@@ -446,6 +469,7 @@ export function atelier(canvas: HTMLCanvasElement) {
     mount = new Group()
   let active = -1
   let projected: Coordinates[] = []
+  let legend: Coordinates[] = []
   const scratch = new Vector3()
   let change: ReturnType<typeof cascade>
   function replace(d: Frame, animate: boolean) {
@@ -466,10 +490,11 @@ export function atelier(canvas: HTMLCanvasElement) {
       lens.top = h / 2
       lens.bottom = -h / 2
       lens.updateProjectionMatrix()
-      dispose(mount)
-      mount = frame.view === 'plate' ? armature(frame.radius) : new Group()
-      wheel.add(mount)
     }
+    dispose(mount)
+    mount = frame.view === 'cover' ? terrain(frame) : frame.shelves ? shelves(frame) : new Group()
+    wheel.add(mount)
+    legend = (d.shelves ?? []).map(() => ({ x: 0, y: 0, z: 0 }))
     projected = frame.points.map(() => ({ x: 0, y: 0, z: 0 }))
     dispose(beads)
     beads = instruments(frame)
@@ -482,7 +507,7 @@ export function atelier(canvas: HTMLCanvasElement) {
   function highlight(idx: number) {
     if (active === idx) return
     active = idx
-    adjacent = idx >= 0 ? connected(frame, idx) : new Set()
+    adjacent = idx >= 0 ? (frame.view === 'trace' ? pathway(frame, idx) : connected(frame, idx)) : new Set()
     dispose(paths)
     paths = filaments(frame, idx)
     wheel.add(paths)
@@ -490,7 +515,7 @@ export function atelier(canvas: HTMLCanvasElement) {
     if (pointer.visible) {
       const point = frame.points[idx]
       pointer.scale.setScalar(point.size * 1.7 + 2)
-      pointer.material.color.set(point.lost ? red : blue)
+      pointer.material.color.set(point.lost ? red : frame.view === 'cover' ? '#fafefd' : blue)
     }
   }
   function paint(pose: Pose, phase: number) {
@@ -502,14 +527,22 @@ export function atelier(canvas: HTMLCanvasElement) {
     }
     view.position.set(pose.x, -pose.y, 0)
     wheel.rotation.set(-pose.pitch, pose.yaw, 0, 'YXZ')
-    // The wide horizon ring projects taller as the user tips the globe.
-    let scale = pose.scale
-    if (frame.view === 'plate') {
-      const ny = Math.abs(scratch.copy(normal).applyQuaternion(wheel.quaternion).y)
-      const reach = 1.37 * Math.sqrt(Math.max(0, 1 - ny * ny)) + 0.04 * ny
-      scale *= Math.min(1, frame.height / (2.03 * frame.radius * reach))
+    // As the real glass planes turn, keep the outer corners in the open
+    // space above the count strip. Only the neutral fit changes; zoom and pan
+    // remain under user control. The same matrix drives drawing and picking.
+    let fit = 1
+    if (frame.shelves) {
+      for (const shelf of frame.shelves)
+        for (const corner of shelf.corners) {
+          scratch.set(corner.x, corner.y, corner.z).applyQuaternion(wheel.quaternion)
+          fit = Math.min(
+            fit,
+            Math.max(1, frame.width / 2 - 12) / Math.max(1, Math.abs(scratch.x)),
+            Math.max(1, frame.height / 2 - (scratch.y < 0 ? 32 : 14)) / Math.max(1, Math.abs(scratch.y)),
+          )
+        }
     }
-    view.scale.setScalar(scale)
+    view.scale.setScalar(pose.scale * fit)
     if (pointer.visible) pointer.position.copy(V(frame.points[active])).applyQuaternion(wheel.quaternion)
     renderer.render(scene, lens)
     for (let i = 0; i < frame.points.length; i++) {
@@ -520,7 +553,13 @@ export function atelier(canvas: HTMLCanvasElement) {
       spot.y = frame.height / 2 - scratch.y
       spot.z = scratch.z
     }
-    return { projected, adjacent }
+    for (const [i, { corners }] of (frame.shelves ?? []).entries()) {
+      const { x, y, z } = corners[3]
+      scratch.set(x, y, z).applyMatrix4(wheel.matrixWorld)
+      legend[i].x = scratch.x + frame.width / 2
+      legend[i].y = frame.height / 2 - scratch.y
+    }
+    return { projected, adjacent, legend }
   }
   function close() {
     dispose(view)

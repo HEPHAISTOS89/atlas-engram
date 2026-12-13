@@ -8,7 +8,7 @@ import { createHash } from 'node:crypto'
 import assert from 'node:assert/strict'
 const url = process.env.BASE || 'http://127.0.0.1:4311/'
 assert.ok(['localhost', '127.0.0.1'].includes(new URL(url).hostname))
-const raw = await readFile('work/transfer/full.atlas.json')
+const raw = await readFile(process.env.ATLAS_FILINGS || 'work/transfer/full.atlas.json')
 const profile = await mkdtemp(join(tmpdir(), 'atlas-profile-'))
 const log = {
   sha256: createHash('sha256').update(raw).digest('hex'),

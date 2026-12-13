@@ -1,0 +1,31 @@
+{
+  "browser": "158.0.8127.108",
+  "remote": 0,
+  "errors": [],
+  "checks": [
+    {
+      "branch": "worker",
+      "prevented": 0,
+      "channels": [
+        "Separate worker · replay checked",
+        "Separate worker · replay checked"
+      ]
+    },
+    {
+      "branch": "local",
+      "prevented": 2,
+      "channels": [
+        "Local fallback · replay checked",
+        "Local fallback · replay checked"
+      ]
+    },
+    {
+      "branch": "import",
+      "prevented": 0,
+      "channels": [
+        "Separate worker · replay checked",
+        "Separate worker · replay checked"
+      ]
+    }
+  ]
+}

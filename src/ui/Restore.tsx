@@ -44,7 +44,7 @@ export function RestoreArchive() {
     <details className="reading">
       <summary>Restore archive as a copy</summary>
       <p>
-        Choose an ATLAS project export, up to 32 MiB. Sources, formulas and snapshots are copied as local
+        Choose a Tracefold or legacy ATLAS project export, up to 32 MiB. Sources, formulas and snapshots are copied as local
         data. Past questions become bookmarks; answers must be recomputed.
       </p>
       <input

@@ -1,6 +1,6 @@
 {
-  "name": "atlas-engram",
-  "version": "2.0.1",
+  "name": "tracefold",
+  "version": "2.3.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -25,15 +25,20 @@
     "test:reports": "node test/field.mjs",
     "test:space": "node test/spatial/e2e.mjs && node test/spatial/readability.mjs && node test/spatial/routes.mjs",
     "test:frames": "node test/spatial/perf.mjs",
-    "test:flows": "playwright test test/desk.spec.ts test/research.spec.ts test/private.spec.ts test/lab.spec.ts",
+    "test:flows": "playwright test test/desk.spec.ts test/research.spec.ts test/private.spec.ts test/lab.spec.ts test/chart.spec.ts test/edition.spec.ts test/countercheck.spec.ts test/chain.spec.ts test/scan.spec.ts test/tracefold.spec.ts test/studio.spec.ts",
     "test:models": "node bench/verify-models.mjs",
-    "verify": "npm run test:models && npm test && npm run evaluate && npm run build",
-    "engram": "node engram/cli.ts"
+    "verify": "npm run test:models && npm test && npm run evaluate && npm run evaluate:disclosures && npm run build",
+    "engram": "node engram/cli.ts",
+    "shelf": "node engram/shelf-cli.ts",
+    "evaluate:tables": "node bench/statement-tables.ts",
+    "evaluate:disclosures": "node bench/disclosures.ts north-711",
+    "evaluate:shelf": "node bench/shelf.ts"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",
     "@fontsource-variable/newsreader": "^5.3.1",
     "@huggingface/tokenizers": "^0.2.0",
+    "@tesseract.js-data/eng": "1.0.0",
     "idb": "^8.0.4",
     "lucide-react": "^1.91.0",
     "onnxruntime-web": "^1.31.1",
@@ -42,6 +47,8 @@
     "pdfjs-dist": "^6.5.438",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "tesseract.js": "6.0.1",
+    "tesseract.js-core": "6.0.0",
     "three": "^0.187.0",
     "valibot": "^1.6.0"
   },

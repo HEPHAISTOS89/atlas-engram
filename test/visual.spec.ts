@@ -8,17 +8,25 @@ async function settled(p: Page) {
   )
   await p.mouse.move(3, 3)
 }
+// The former perceptual tolerance could miss thin topology and ink changes
+// on a large white canvas. Keep responsive baselines for the actual release.
+const exactInk = { threshold: 0.06, maxDiffPixelRatio: 0.0009 }
 for (const width of [1440, 390]) {
   test('Visual regression · ' + width + ' · home, graph and withdrawal', async ({ page: p }) => {
     await p.setViewportSize({ width, height: width === 1440 ? 900 : 844 })
     await p.goto('/')
     await expect(p.locator('.armillary .space-stage[data-ready] canvas')).toBeVisible()
     await settled(p)
-    await expect(p).toHaveScreenshot('library-' + width + '.png')
+    await expect(p).toHaveScreenshot('library-' + width + '.png', exactInk)
     await p.goto('/#/finance')
     await expect(p.locator('.space-stage[data-ready] .map-node')).toHaveCount(9)
     await settled(p)
-    await expect(p).toHaveScreenshot('trace-' + width + '.png')
+    await expect(p).toHaveScreenshot('trace-' + width + '.png', exactInk)
+    await p.getByRole('button', { name: 'Layers', exact: true }).click()
+    await expect(p.locator('.space-stage.layers[data-ready] canvas')).toBeVisible()
+    await settled(p)
+    await expect(p).toHaveScreenshot('layers-' + width + '.png', exactInk)
+    await p.getByRole('button', { name: 'Focus map', exact: true }).click()
     await p.getByRole('link', { name: 'Stress tests' }).click()
     await p.getByRole('checkbox', { name: /FY2026/ }).check()
     await expect(p.locator('.map-node.core')).toContainText('Unknown')
@@ -27,7 +35,7 @@ for (const width of [1440, 390]) {
     if (width === 1440) await expect(withheld).toContainText('Unavailable')
     await p.evaluate(() => window.scrollTo(0, 0))
     await settled(p)
-    await expect(p).toHaveScreenshot('withdrawal-' + width + '.png')
+    await expect(p).toHaveScreenshot('withdrawal-' + width + '.png', exactInk)
   })
 }
 test('All seed graph labels clear the canvas and other points at five breakpoints', async ({ page: p }) => {

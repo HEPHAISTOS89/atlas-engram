@@ -1,5 +1,6 @@
 // Pull from a trusted stdio server. No shell, network fallback, URL fetches,
 // recursive tool use, or executable instructions read from the corpus.
+import { createHash } from 'node:crypto'
 import { spawn } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { createInterface } from 'node:readline'
@@ -8,11 +9,27 @@ import type { Project, Scope } from '../src/engine/model.ts'
 import { investigate } from '../src/engine/investigate.ts'
 import { parseCollection } from '../src/engine/collection.ts'
 const server = fileURLToPath(new URL('source.mjs', import.meta.url))
-export async function readResearch(path: string, program = server) {
-  const child = spawn(process.execPath, [program, path], {
-    stdio: ['pipe', 'pipe', 'inherit'],
-    env: { PATH: process.env.PATH },
-  })
+export type ResourcePin = { uri: string; sha256: string }
+// A resource may only be selected by the trusted caller. Never follow
+// a resource link from a document or invoke an arbitrary advertised tool.
+export async function readResearch(
+  path: string,
+  program = server,
+  resource?: ResourcePin,
+  indexed?: { keyFile: string; query: string; asOf: string },
+) {
+  if (indexed && (resource || program !== server))
+    throw Error('Indexed archives require the fixed bundled server.')
+  if (resource && (!resource.uri || resource.uri.length > 2048 || !/^[a-f0-9]{64}$/.test(resource.sha256)))
+    throw Error('Resource URI and SHA-256 required.')
+  const child = spawn(
+    process.execPath,
+    [program, path, ...(indexed ? ['--indexed', indexed.keyFile] : [])],
+    {
+      stdio: ['pipe', 'pipe', 'inherit'],
+      env: { PATH: process.env.PATH },
+    },
+  )
   let received = 0
   const maxBytes = 32 * 1024 * 1024
   child.stdout.on('data', (b) => {
@@ -40,6 +57,28 @@ export async function readResearch(path: string, program = server) {
       return msg.result
     }
   }
+  async function discover(kind: 'tools' | 'resources', wanted: string) {
+    let cursor: string | undefined,
+      matches = 0
+    const seen = new Set<string>()
+    for (let pages = 0; pages < 16; pages++) {
+      const result = await request(kind + '/list', cursor === undefined ? {} : { cursor })
+      const items = result[kind]
+      if (!Array.isArray(items) || items.length > 1000) throw Error('Invalid MCP listing.')
+      for (const item of items) {
+        if ((kind === 'tools' ? item?.name : item?.uri) === wanted) matches++
+      }
+      cursor = result.nextCursor
+      if (cursor === undefined) {
+        if (matches !== 1) throw Error('Missing or ambiguous MCP entry.')
+        return
+      }
+      if (typeof cursor !== 'string' || !cursor || cursor.length > 4096 || seen.has(cursor))
+        throw Error('Invalid or repeated MCP cursor.')
+      seen.add(cursor)
+    }
+    throw Error('MCP listing exceeds 16 pages.')
+  }
   try {
     const protocolVersion = '2025-06-18'
     const init = await request('initialize', {
@@ -47,15 +86,52 @@ export async function readResearch(path: string, program = server) {
       capabilities: {},
       clientInfo: { name: 'atlas', version: '1.0.0' },
     })
-    if (!init.capabilities?.tools || init.protocolVersion !== protocolVersion)
+    if (!init.capabilities?.[resource ? 'resources' : 'tools'] || init.protocolVersion !== protocolVersion)
       throw Error('Incompatible MCP version or capabilities.')
     send({ method: 'notifications/initialized' })
-    const { tools } = await request('tools/list', {})
-    if (!tools.some((t: { name: string }) => t.name === 'read_research'))
-      throw Error('Missing research tool.')
+    if (resource) {
+      await discover('resources', resource.uri)
+      const { contents } = await request('resources/read', { uri: resource.uri })
+      if (
+        !Array.isArray(contents) ||
+        contents.length !== 1 ||
+        contents[0]?.uri !== resource.uri ||
+        typeof contents[0].text !== 'string' ||
+        contents[0].blob !== undefined ||
+        (contents[0].mimeType !== undefined && contents[0].mimeType !== 'application/json')
+      )
+        throw Error('Invalid MCP resource.')
+      const collection: string = contents[0].text
+      if (Buffer.byteLength(collection) > 12 * 1024 * 1024) throw Error('Collection exceeds 12 MiB.')
+      const revision = createHash('sha256').update(collection).digest('hex')
+      if (revision !== resource.sha256) throw Error('Resource digest mismatch.')
+      const project = makeProject('mcp', 'Imported research')
+      project.docs = parseCollection(collection)
+      return { project, revision, pages: 1, collection }
+    }
+    await discover('tools', 'read_research')
     let cursor = 0,
       revision = '',
       pages = 0
+    let expected: number | undefined
+    if (indexed) {
+      await discover('tools', 'select_archive')
+      const selected = await request('tools/call', {
+        name: 'select_archive',
+        arguments: { query: indexed.query, asOf: indexed.asOf },
+      })
+      const pin = JSON.parse(selected.content[0].text)
+      if (
+        !Number.isInteger(pin.count) ||
+        pin.count < 0 ||
+        pin.count > 200 ||
+        !/^[a-f0-9]{64}$/.test(pin.revision)
+      )
+        throw Error('Invalid archive selection.')
+      if (!pin.count) throw Error('No matching records in the selected time window.')
+      revision = pin.revision
+      expected = pin.count
+    }
     const sources: unknown[] = []
     for (;;) {
       const result = await request('tools/call', { name: 'read_research', arguments: { cursor } })
@@ -65,7 +141,8 @@ export async function readResearch(path: string, program = server) {
         !page.revision ||
         (revision && page.revision !== revision) ||
         !Array.isArray(page.sources) ||
-        !page.sources.length
+        !page.sources.length ||
+        page.sources.length + sources.length > 200
       )
         throw Error('Invalid page or changed revision; refusing partial results.')
       revision = page.revision
@@ -80,6 +157,15 @@ export async function readResearch(path: string, program = server) {
     if (Buffer.byteLength(collection) > 12 * 1024 * 1024) throw Error('Collection exceeds 12 MiB.')
     const project = makeProject('mcp', 'Imported research')
     project.docs = parseCollection(collection)
+    if (
+      indexed &&
+      (expected !== sources.length ||
+        createHash('sha256').update(collection).digest('hex') !== revision ||
+        project.docs.some(
+          (d) => d.known > indexed.asOf || d.valid > indexed.asOf || (d.until && d.until <= indexed.asOf),
+        ))
+    )
+      throw Error('Archive result does not match the pinned scope.')
     return { project, revision, pages, collection }
   } finally {
     clearTimeout(timer)
@@ -87,6 +173,9 @@ export async function readResearch(path: string, program = server) {
     child.stdin.end()
     child.kill()
   }
+}
+export function readShelf(path: string, keyFile: string, query: string, asOf: string) {
+  return readResearch(path, server, undefined, { keyFile, query, asOf })
 }
 export function ask(p: Project, question: string, scope: Scope = cleared()) {
   const run = investigate(p, scope, question)

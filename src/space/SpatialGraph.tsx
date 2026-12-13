@@ -1,5 +1,16 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { ArrowLeft, Focus, Maximize, Minus, Network, Orbit, Plus, Rotate3d, Search } from 'lucide-react'
+import {
+  Layers3,
+  ArrowLeft,
+  Focus,
+  Maximize,
+  Minus,
+  Network,
+  Orbit,
+  Plus,
+  Rotate3d,
+  Search,
+} from 'lucide-react'
 import { clip } from '../engine/model.ts'
 import type { GraphProps } from '../ui/Graph.tsx'
 import { IconButton } from '../ui/common.tsx'
@@ -7,31 +18,6 @@ import { arrange } from './arrangement.ts'
 import type { Frame } from './arrangement.ts'
 import { Stage, clamp } from './Stage.tsx'
 import './instrument.css'
-
-function Dial({ frame }: { frame: Frame }) {
-  const x = frame.width / 2,
-    y = frame.height * (frame.view === 'trace' ? 0.46 : 0.5)
-  const radius = frame.view === 'trace' ? frame.radius * 0.68 : frame.radius * 1.05
-  return (
-    <svg className="chart-plate" aria-hidden="true" width="100%" height="100%">
-      <g transform={'translate(' + x + ',' + y + ')'} fill="none" strokeWidth=".8" stroke="currentColor">
-        <circle r={radius} opacity=".42" />
-        <circle r={radius * 0.96} opacity=".4" />
-        <circle r={radius * 0.78} opacity=".37" strokeDasharray="2 6" />
-        {Array.from({ length: 120 }, (_, i) => (
-          <path
-            key={i}
-            d={'M0 ' + radius + 'v' + (i % 10 === 0 ? 9 : i % 5 === 0 ? 5 : 2)}
-            transform={'rotate(' + i * 3 + ')'}
-            opacity={i % 5 === 0 ? '.63' : '.45'}
-          />
-        ))}
-        <ellipse rx={x * 0.89} ry={y * 0.84} opacity=".37" strokeDasharray="2 5" />
-        <ellipse rx={x * 0.74} ry={y * 0.69} opacity=".27" />
-      </g>
-    </svg>
-  )
-}
 
 function Labels({
   frame,
@@ -49,7 +35,13 @@ function Labels({
       {points.map((p, i) => {
         const small = Math.abs(p.x) > 0.4 * w
         const width = compact ? Math.min(142, w * 0.303) : Math.min(178, w * (small ? 0.141 : 0.195))
-        const desc = clip(p.detail, 24)
+        const desc =
+          p.kind === 'record' &&
+          p.state === 'Reported' &&
+          !p.lost &&
+          (p.label === p.detail || (p.label.length >= 24 && p.label.slice(0, 23) === p.detail.slice(0, 23)))
+            ? ''
+            : clip(p.detail, 24)
         const label = clip(p.label.replace(/FY20/g, '’'), compact ? 32 : 52)
         return (
           <button
@@ -79,7 +71,7 @@ function Labels({
             <span aria-hidden="true" className="vertex" />
             <span className="node-caption">
               <b>{label}</b>
-              {(!compact || p.selected) && <small>{desc}</small>}
+              {desc && (!compact || p.selected) && <small>{desc}</small>}
             </span>
           </button>
         )
@@ -154,8 +146,20 @@ function Picker({
 }
 
 type Props = GraphProps & { flat: () => void; failed: () => void }
-export function SpatialGraph({ base, e, focus, root, goBack, find, select, flat, failed }: Props) {
-  const [wide, toggle] = useState(false)
+export function SpatialGraph({
+  initialLayers,
+  base,
+  e,
+  focus,
+  root,
+  goBack,
+  find,
+  select,
+  flat,
+  failed,
+}: Props) {
+  const [mode, switchView] = useState<'trace' | 'universe' | 'plate'>(initialLayers ? 'plate' : 'trace')
+  const wide = mode !== 'trace'
   const [filtered, filter] = useState(false)
   const hasText = useMemo(
     () =>
@@ -178,10 +182,16 @@ export function SpatialGraph({ base, e, focus, root, goBack, find, select, flat,
     return () => observer.disconnect()
   }, [])
   const frame = useMemo(
-    () => arrange(base, e, focus, wide ? 'universe' : 'trace', size.width, size.height, fieldsOnly),
-    [base, e, focus, wide, size, fieldsOnly],
+    () => arrange(base, e, focus, mode, size.width, size.height, fieldsOnly),
+    [base, e, focus, mode, size, fieldsOnly],
+  )
+  const canLabel = wide && frame.width > 650 && frame.points.length <= 520
+  const active = useMemo(
+    () => (canLabel ? frame.points.findIndex((p) => p.selected) : -1),
+    [frame, canLabel],
   )
   const preview = wide && frame.points[hover]
+  const caption = frame.points[preview ? hover : active]
   const max = wide ? 7.5 : 3
   const rescale = (v: number) => scale(clamp(v, 0.68, max))
   function fit() {
@@ -189,11 +199,11 @@ export function SpatialGraph({ base, e, focus, root, goBack, find, select, flat,
     scale(1)
     point(-1)
   }
-  useEffect(fit, [focus, wide, fieldsOnly])
+  useEffect(fit, [focus, mode, fieldsOnly])
   useEffect(() => filter(false), [focus])
   useEffect(() => point(-1), [frame])
   const choose = (id: string) => {
-    toggle(false)
+    switchView('trace')
     select(id)
   }
   const names = useMemo(
@@ -224,7 +234,23 @@ export function SpatialGraph({ base, e, focus, root, goBack, find, select, flat,
             2D
           </button>
           {count > 0 && (
-            <button className="bare find-in-map" aria-pressed={wide} onClick={() => toggle(!wide)}>
+            <button
+              className="bare layers-view"
+              title="Arrange by evidence type"
+              aria-label="Layers"
+              aria-pressed={mode === 'plate'}
+              onClick={() => switchView(mode === 'plate' ? 'universe' : 'plate')}
+            >
+              <Layers3 />
+              <span>Layers</span>
+            </button>
+          )}
+          {count > 0 && (
+            <button
+              className="bare find-in-map"
+              aria-pressed={wide}
+              onClick={() => switchView(wide ? 'trace' : 'universe')}
+            >
               {wide ? (
                 <>
                   <Network /> Focus map
@@ -239,7 +265,6 @@ export function SpatialGraph({ base, e, focus, root, goBack, find, select, flat,
         </div>
       </div>
       <div className="graph-canvas" ref={host}>
-        <Dial frame={frame} />
         {wide && hasText && (
           <button
             className="orbit-filter"
@@ -263,6 +288,16 @@ export function SpatialGraph({ base, e, focus, root, goBack, find, select, flat,
             label="Three-dimensional evidence map. Drag or use arrows to rotate. Hold Shift to pan. Plus or minus or Alt-wheel zooms. Home resets."
             select={wide ? choose : undefined}
           >
+            {frame.shelves?.map((s) => (
+              <span className="shelf-label" key={s.name}>
+                {s.name} <b>{s.count}</b>
+              </span>
+            ))}
+            {canLabel && (
+              <span className="layer-caption" aria-hidden="true" data-index={preview ? hover : active}>
+                <span>{caption && clip(caption.label, 30)}</span>
+              </span>
+            )}
             {wide ? (
               <Picker frame={frame} hover={hover} select={choose} point={point} />
             ) : (
@@ -274,10 +309,18 @@ export function SpatialGraph({ base, e, focus, root, goBack, find, select, flat,
           <div className="orbit-note" aria-live="polite">
             {preview ? (
               <>
-                <b>{clip(preview.label, 60)}</b> · {clip(preview.detail, 32)}
+                <span className="repeat-name">
+                  <b>{clip(preview.label, 60)}</b>
+                  {!preview.detail.startsWith(preview.label) && ' · '}
+                </span>
+                {!preview.detail.startsWith(preview.label) && clip(preview.detail, 42)}
               </>
+            ) : mode === 'plate' ? (
+              <span className="shelf-counts">
+                {frame.shelves?.map((s) => s.count + ' ' + s.name.toLowerCase()).join(' · ')}
+              </span>
             ) : (
-              <>Sources by date. Select a point or use search.</>
+              <>Sources in disclosure order</>
             )}
           </div>
         )}
@@ -329,7 +372,7 @@ export function SpatialGraph({ base, e, focus, root, goBack, find, select, flat,
         </div>
         <span className="drag-hint">
           <Rotate3d />
-          Drag to turn <i /> Shift to pan
+          Drag to turn
         </span>
         <div className="toolset zoom">
           <IconButton label="Zoom out" disabled={zoom <= 0.68} onClick={() => rescale(zoom / 1.25)}>

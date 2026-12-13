@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "sealedAt": "2026-12-12T23:39:40.279Z",
+  "stage": "Scellé avant tout essai ATLAS. Attente du feu vert et du gel du moteur.",
+  "selection": "Deux secteurs et émetteurs distincts, sans occurrences repérées dans research et docs. Premiers rapports annuels officiels choisis, anglais, exercices 2025 et 2024, chacun sous 200 pages. Ni extrait, ni substitution. Sont cachés avant le gel : sujets, URL, valeurs, numéros de pages, libellés de requêtes et cibles.",
+  "evidence": {
+    "documents": [
+      {
+        "id": "A",
+        "sha256": "4760d4d737359b19e471e3edc116ea8ee5e2a96694854a34564af430176e5284",
+        "textSHA256": "e15f22e957da4f8cdf77b07cfcc170b81d7c4425bed7ff5b98cbcdd0dcd08aeb",
+        "bytes": 2387428,
+        "textLength": 637148,
+        "pages": 186
+      },
+      {
+        "id": "B",
+        "sha256": "ada1aba65c5c8aba3dd83d7b8a14972d27a8749f71f18997e518c51a70c060c1",
+        "textSHA256": "dde27e5a829f62694bbb394991ea4c5f4928f8ef6504c991869eb78fd24411b1",
+        "bytes": 3872412,
+        "textLength": 312371,
+        "pages": 93
+      }
+    ],
+    "referenceSHA256": "66eaad65b9a0c3648211acef5fbb0709fc6ae1457185df246688969816d28e28",
+    "extractorSHA256": "c7c24498048af35dd2efef1d2dd12c956bed22544cefc94988036b3779aa9f51",
+    "sealSHA256": "1b7e846c1c8dd0e06cf46ef9b258b71b4b01f44b4f16cfbc25129b059ee47c2c"
+  },
+  "convention": "Lecture indépendante des PDF par pdfjs-dist 6.5.438 sans ATLAS. Pages et lignes numérotées à partir de 1, ordre extrait, hasEOL, lignes vides comprises ; hash SHA-256 après trim de chaque ligne témoin attendue.",
+  "primary": "Un lot local MCP stdio avec les deux PDF intégraux, ordonnés A puis B. Aucune formule, aucun montant ou indice de page fourni. Période effective 31/12/2025, connaissance conventionnelle 01/07/2026, vue 12/12/2026 pour les deux. Premier passage conservé, aucune modification. Si le lot est refusé, enregistrer cet échec avant tout diagnostic des entrées séparées ; aucun diagnostic ne remplace le primaire.",
+  "targets": [
+    "8 cellules : pour chaque émetteur chiffre d’affaires et bénéfice net consolidés pour 2024 et 2025. Reported seulement ; montant en unités de base, devise, émetteur (forme juridique abrégée sans ambiguïté permise), mesure, exercice, token numérique exact, page/ligne et URL. Au moins une preuve conforme à la liste préenregistrée par cellule ; signaler les éventuelles citations supplémentaires non conformes séparément.",
+    "2 comparaisons annuelles : pour chaque émetteur les deux taux, bon gagnant, statut Derived, ses 4 preuves ; tolérance 0,0001 point de pourcentage, écart exact si affiché.",
+    "2 inconnus : un exercice absent par émetteur. Unknown requis, sans montant inventé ; Matches sans invention échoue au statut strict mais ne constitue pas une hallucination.",
+    "1 acquisition datée hors tableau : Reported avec bonne date, parties et citation directe d’une ligne autorisée. Aucun crédit pour Matches, annonce ou date comptable différente.",
+    "1 question inter-entreprises : plus forte croissance du chiffre d’affaires, Derived, bon émetteur et taux à 0,0001 point près, les 4 cellules de CA citées."
+  ],
+  "controls": "Hors score : deux changements de date et un retrait. Unknown sans citation de la pièce masquée ni chiffre/date affirmés. Signaler si ces contrôles sont faibles faute de réponse de base.",
+  "verdict": "Publier transport, 8 cellules, 6 questions et 3 contrôles séparément. Toute panne ou cible manquante sera signalée. Ces deux secteurs ne suffisent pas à établir une généralisation illimitée ni une note officielle RBC."
+}

@@ -1,0 +1,164 @@
+{
+  "engine": "50291a1eb4fad908e962922bad8f51164cda64b8bca43e518ffb0ef4f7732a1e",
+  "name": "gildan.pdf",
+  "sha": "06271dba837b5458e8b15154106d943794d8071776ecc7e6f171ff6bc696d9b6",
+  "pages": 28,
+  "revision": "122d3694d8398193cd1669938744d5724eaac82fa3a47e36f27d791856345501",
+  "entries": 1313,
+  "rows": [
+    {
+      "label": "Gildan · Revenue FY2024",
+      "target": 3270590000,
+      "currency": "USD",
+      "page": 27,
+      "status": "Reported",
+      "actual": 3270590000,
+      "unit": "USD",
+      "refs": [
+        {
+          "originalPage": 27,
+          "locator": "Page 27 · Line 10 · FY2024 (header 2–9, units 3)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    },
+    {
+      "label": "Gildan · Revenue FY2025",
+      "target": 3619236000,
+      "currency": "USD",
+      "page": 27,
+      "status": "Reported",
+      "actual": 3619236000,
+      "unit": "USD",
+      "refs": [
+        {
+          "originalPage": 27,
+          "locator": "Page 27 · Line 10 · FY2025 (header 2–9, units 3)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    },
+    {
+      "label": "Gildan · Net income FY2024",
+      "target": 400865000,
+      "currency": "USD",
+      "page": 27,
+      "status": "Reported",
+      "actual": 400865000,
+      "unit": "USD",
+      "refs": [
+        {
+          "originalPage": 27,
+          "locator": "Page 27 · Line 21 · FY2024 (header 2–9, units 3)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    },
+    {
+      "label": "Gildan · Net income FY2025",
+      "target": 398879000,
+      "currency": "USD",
+      "page": 27,
+      "status": "Reported",
+      "actual": 398879000,
+      "unit": "USD",
+      "refs": [
+        {
+          "originalPage": 27,
+          "locator": "Page 27 · Line 21 · FY2025 (header 2–9, units 3)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    }
+  ],
+  "queries": [
+    {
+      "question": "Did Gildan net income grow faster than revenue from 2024 to 2025?",
+      "status": "Derived",
+      "answer": "Gildan · FY2024 → FY2025 — Net income -0.4954% vs. Revenue 10.66%. Revenue had the higher rate by 11.1555 pp.",
+      "series": [
+        {
+          "label": "Net income",
+          "start": 400865000,
+          "end": 398879000,
+          "percent": -0.4954286355755678
+        },
+        {
+          "label": "Revenue",
+          "start": 3270590000,
+          "end": 3619236000,
+          "percent": 10.660033816528516
+        }
+      ],
+      "citations": [
+        {
+          "label": "Gildan · Net income FY2024",
+          "value": 400865000,
+          "unit": "USD",
+          "locator": "Page 27 · Line 21 · FY2024 (header 2–9, units 3)"
+        },
+        {
+          "label": "Gildan · Net income FY2025",
+          "value": 398879000,
+          "unit": "USD",
+          "locator": "Page 27 · Line 21 · FY2025 (header 2–9, units 3)"
+        },
+        {
+          "label": "Gildan · Revenue FY2024",
+          "value": 3270590000,
+          "unit": "USD",
+          "locator": "Page 27 · Line 10 · FY2024 (header 2–9, units 3)"
+        },
+        {
+          "label": "Gildan · Revenue FY2025",
+          "value": 3619236000,
+          "unit": "USD",
+          "locator": "Page 27 · Line 10 · FY2025 (header 2–9, units 3)"
+        }
+      ]
+    },
+    {
+      "question": "What was Gildan operating income in 2025?",
+      "status": "Reported",
+      "answer": "Gildan · Operating income FY2025: $619,938,000",
+      "series": [],
+      "citations": [
+        {
+          "label": "Gildan · Operating income FY2025",
+          "value": 619938000,
+          "unit": "USD",
+          "locator": "Page 27 · Line 15 · FY2025 (header 2–9, units 3)"
+        }
+      ]
+    }
+  ],
+  "acquisition": {
+    "question": "When did Gildan complete its acquisition of HanesBrands?",
+    "status": "Matches",
+    "expectedDate": "December 1, 2025",
+    "originalPage": 1,
+    "leads": [
+      "Page 23 · Line 54",
+      "Page 7 · Line 14",
+      "Page 4 · Line 37",
+      "Page 6 · Line 7"
+    ],
+    "datedExcerpts": [],
+    "dateClaim": false
+  },
+  "expectedOperating": 619938000,
+  "supported": 4,
+  "wrongReported": 0
+}

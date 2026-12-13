@@ -1,9 +1,46 @@
-import { defineConfig } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
+import { readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+const opticalAssets = new Map([
+  ['worker.min.js', 'tesseract.js/dist/worker.min.js'],
+  ['tesseract-core-lstm.wasm.js', 'tesseract.js-core/tesseract-core-lstm.wasm.js'],
+  ['eng.traineddata.gz', '@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz'],
+])
+function localOCR(): Plugin {
+  const files = new Map(
+    [...opticalAssets].map(([name, path]) => {
+      const data = readFileSync('node_modules/' + path)
+      const expected = JSON.parse(readFileSync('bench/ocr.json', 'utf-8'))[name]
+      if (createHash('sha256').update(data).digest('hex') !== expected)
+        throw Error('Unexpected OCR file: ' + name)
+      return ['ocr/' + name, data] as const
+    }),
+  )
+  return {
+    name: 'local-ocr',
+    generateBundle() {
+      for (const [fileName, source] of files) this.emitFile({ type: 'asset', fileName, source })
+    },
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const path = req.url?.slice(1) || ''
+        const data = files.get(path)
+        if (!data) return next()
+        res.setHeader(
+          'Content-Type',
+          path.endsWith('.js') ? 'application/javascript' : 'application/octet-stream',
+        )
+        res.end(data)
+      })
+    },
+  }
+}
 import react from '@vitejs/plugin-react'
 export default defineConfig({
   base: './',
   plugins: [
     react(),
+    localOCR(),
     {
       name: 'local-only',
       apply: 'build',

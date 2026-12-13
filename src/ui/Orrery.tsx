@@ -36,8 +36,8 @@ export function Orrery({ e, base, focus, select, width: w, height: h }: Props) {
     const n = e.nodes.get(id)
     if (n?.status === 'Conflict' || (e.byId.has(id) && e.state.get(id) !== 'Available')) return '#ac3825'
     if (n?.status === 'Unknown' || (!n && !e.byId.has(id))) return '#727b87'
-    if (e.byId.has(id)) return '#192c47'
-    return '#184da8'
+    if (e.byId.has(id)) return '#182e29'
+    return '#076552'
   }
   return (
     <>
@@ -50,7 +50,7 @@ export function Orrery({ e, base, focus, select, width: w, height: h }: Props) {
             rx={Rx * k}
             ry={Ry * k}
             fill="none"
-            stroke="#94acc4"
+            stroke="#89afa5"
             strokeWidth=".8"
             opacity=".53"
             strokeDasharray={k === 0.56 || k === 0.86 ? '2 4' : ''}
@@ -73,7 +73,7 @@ export function Orrery({ e, base, focus, select, width: w, height: h }: Props) {
                 ' ' +
                 (cy + Ry * d * y)
               }
-              stroke="#8eacc5"
+              stroke="#80a79e"
               strokeWidth=".7"
             />
           )

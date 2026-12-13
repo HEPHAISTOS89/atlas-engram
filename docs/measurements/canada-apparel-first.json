@@ -1,0 +1,105 @@
+{
+  "engine": "e2bbff41623d2023a0bc5ed53f7e92473b44101c7f620d8ba0adc18f50e88af5",
+  "name": "gildan.pdf",
+  "sha": "06271dba837b5458e8b15154106d943794d8071776ecc7e6f171ff6bc696d9b6",
+  "pages": 28,
+  "revision": "122d3694d8398193cd1669938744d5724eaac82fa3a47e36f27d791856345501",
+  "entries": 1297,
+  "rows": [
+    {
+      "label": "Gildan · Revenue FY2024",
+      "target": 3270590000,
+      "currency": "USD",
+      "page": 27,
+      "status": "Absent",
+      "refs": [],
+      "wrong": false,
+      "supported": false
+    },
+    {
+      "label": "Gildan · Revenue FY2025",
+      "target": 3619236000,
+      "currency": "USD",
+      "page": 27,
+      "status": "Reported",
+      "actual": 3403000000,
+      "unit": "USD",
+      "refs": [
+        {
+          "originalPage": 2,
+          "locator": "Page 2 · Line 44",
+          "literal": false,
+          "fromURL": true
+        }
+      ],
+      "wrong": true,
+      "supported": false
+    },
+    {
+      "label": "Gildan · Net income FY2024",
+      "target": 400865000,
+      "currency": "USD",
+      "page": 27,
+      "status": "Absent",
+      "refs": [],
+      "wrong": false,
+      "supported": false
+    },
+    {
+      "label": "Gildan · Net income FY2025",
+      "target": 398879000,
+      "currency": "USD",
+      "page": 27,
+      "status": "Absent",
+      "refs": [],
+      "wrong": false,
+      "supported": false
+    }
+  ],
+  "queries": [
+    {
+      "question": "Did Gildan net income grow faster than revenue from 2024 to 2025?",
+      "status": "Unknown",
+      "answer": "I cannot safely assign the qualifier “net income” to a field or entity.",
+      "series": [],
+      "citations": [
+        {
+          "label": "2024",
+          "value": "2024",
+          "locator": "Page 26 · Line 6"
+        },
+        {
+          "label": "2024",
+          "value": "2024",
+          "locator": "Page 27 · Line 9"
+        },
+        {
+          "label": "2024",
+          "value": "2024",
+          "locator": "Page 28 · Line 9"
+        },
+        {
+          "label": "improved gross margins compared to operating income of $618 m…",
+          "value": "improved gross margins compared to operating income of $618 million or 18.9% of net sales in 2024. Excluding",
+          "locator": "Page 3 · Line 16"
+        }
+      ]
+    },
+    {
+      "question": "What was Gildan operating income in 2025?",
+      "status": "Unknown",
+      "answer": "Missing: Gildan · Operating income FY2025.",
+      "series": [],
+      "citations": []
+    },
+    {
+      "question": "When did Gildan complete its acquisition of HanesBrands?",
+      "status": "Matches",
+      "datedExcerpts": [],
+      "dateClaim": false
+    }
+  ],
+  "expectedOperating": 619938000,
+  "supported": 0,
+  "wrongReported": 1
+}

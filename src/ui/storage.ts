@@ -1,6 +1,6 @@
 import { openDB } from 'idb'
 import type { Project, Frame } from '../engine/model.ts'
-import { worlds } from '../engine/library.ts'
+import { worlds } from './cases.ts'
 
 export type Pending = Frame & { id: string; question: string; project: string; at: string }
 const db = openDB('atlas-engram', 2, {

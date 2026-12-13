@@ -3,8 +3,13 @@ import { challenge, verifyReview } from '../engine/review.ts'
 import type { Brief, Review } from '../engine/review.ts'
 import type { Project, Scope } from '../engine/model.ts'
 
+function inline(brief: Brief) {
+  const r = challenge(brief)
+  r.trace.channel = 'local'
+  return r
+}
 function delegate(brief: Brief): Promise<Review> {
-  if (typeof Worker === 'undefined') return Promise.resolve(challenge(brief))
+  if (typeof Worker === 'undefined') return Promise.resolve(inline(brief))
   return new Promise<Review>((resolve, reject) => {
     const child = new Worker(new URL('./audit.worker.ts', import.meta.url), { type: 'module' })
     const timer = setTimeout(() => {
@@ -14,6 +19,7 @@ function delegate(brief: Brief): Promise<Review> {
     child.onmessage = ({ data }) => {
       child.terminate()
       clearTimeout(timer)
+      data.trace.channel = 'worker'
       resolve(data)
     }
     child.onerror = (e) => {
@@ -23,7 +29,7 @@ function delegate(brief: Brief): Promise<Review> {
       reject(Error('Cannot load review worker.'))
     }
     child.postMessage(brief)
-  }).catch(() => challenge(brief)) // engines without nested module workers
+  }).catch(() => inline(brief)) // engines without nested module workers
 }
 
 self.onmessage = async ({
@@ -34,16 +40,19 @@ self.onmessage = async ({
   try {
     const t = performance.now()
     const run = investigate(project, scope, question, (step) => postMessage({ step }), neural)
+    postMessage({ dispatch: true })
+    const completed: Review[] = []
     const messages = await Promise.all(
       (['withdrawal', 'chronology'] as const).map(async (kind) => {
         const brief = { kind, project, run }
         const review = await delegate(brief)
         if (!verifyReview(brief, review)) throw Error('Counterexample could not be reproduced.')
+        completed.push(review)
         postMessage({ step: review.trace })
         return { kind, ...review }
       }),
     )
-    run.steps.push(...messages.map((r) => r.trace))
+    run.steps.push(...completed.map((r) => r.trace))
     run.challenges = messages.flatMap(({ kind, scenario, changed, trials, effect }) =>
       scenario ? [{ kind, scenario, changed, trials, effect }] : [],
     )

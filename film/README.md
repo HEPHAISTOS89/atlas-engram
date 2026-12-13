@@ -1,3 +1,25 @@
+**Current: [Tracefold 2.3 — reproduce the 56-second launch cut](launch/README.md).** The instructions below belong to earlier editions.
+
+# The missing source · reading room edition
+
+60 s · 1920 × 1080 · 30 fps. Each scene is a production browser capture. The first review actually runs a withdrawal, then switches back to the saved original before inspecting a row. The cursor, framing, chapter captions and original score are part of the edit; waiting time is condensed. The opening portfolio case, Apple withdrawal and Canadian import are three different workspaces. Canada uses the full text layers of three public filings, **not** the small example CSVs. Document acquisition and selection happen off camera. No sponsor materials, performance claims or external inference.
+
+After preparing the three Canadian PDFs, building the app, starting the preview, and installing the film dependencies and Python requirements described below:
+
+```sh
+mkdir -p work/screen/atlas
+python film/type.py
+python film/score.py
+node research/canada.ts --packet  # if work/canada/raw.atlas.json does not exist
+node film/reading.mjs
+STILLS=1 node film/edition-render.mjs
+node film/edition-render.mjs
+```
+
+The new output is `work/screen/atlas/Edition.mp4`. The older release script below documents v2.0.0 and predates the new UI.
+
+---
+
 # When does a finding fail?
 
 [MP4](https://github.com/HEPHAISTOS89/atlas-engram/releases/download/v2.0.0/Atlas.mp4) · [Media probe and action log](../docs/measurements/capture.json) · [Evidence behind the numbers](../docs/evaluation.md)

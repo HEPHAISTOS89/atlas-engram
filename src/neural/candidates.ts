@@ -1,3 +1,4 @@
+import { passageRank } from '../engine/analysis/rerank.ts'
 import { retrieve } from '../engine/search.ts'
 import type { Evaluation, Hit } from '../engine/model.ts'
 export function candidates(e: Evaluation, query: string, ranked?: Hit[]) {
@@ -5,9 +6,12 @@ export function candidates(e: Evaluation, query: string, ranked?: Hit[]) {
 
   const choices = new Set<string>()
   if (eligible.length > 128) {
+    // Reserve slots for full-body witnesses, then retain a small
+    // exploration budget when the document headings are repetitive.
+    for (const row of passageRank(e, query).slice(0, 24)) choices.add(row.id)
     for (const row of ranked ?? retrieve(e, query)) {
       if (e.nodes.get(row.id)?.refs.length) choices.add(row.id)
-      if (choices.size === 96) break
+      if (choices.size >= 112) break
     }
   }
   const rest = eligible.filter((n) => !choices.has(n.id)),

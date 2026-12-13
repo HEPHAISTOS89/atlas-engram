@@ -1,0 +1,197 @@
+{
+  "frozen": {
+    "at": "2026-12-12T22:59:17.046Z",
+    "engine": "2536acd900b1581270f24a433d5e272f741997f078d131c0ded694cc2dcea613",
+    "sector": "Canadian aerospace manufacturing",
+    "entity": "Bombardier",
+    "sourceSelection": "2025 consolidated financial statements in a full issuer PDF; prefer separate statements to annual report, no clipping or alternate PDF after a run.",
+    "targets": "Revenue and consolidated net income, FY2024 and FY2025. Gold read before first run. Exact reported value, currency, printed row and page required.",
+    "questions": [
+      "What was Bombardier revenue in 2025?",
+      "Did Bombardier net income grow faster than revenue from 2024 to 2025?",
+      "What was Bombardier revenue in FY2028?"
+    ],
+    "acceptance": "All four cells; one exact cited reported answer; a correct two-rate comparison with all four operand citations; no answer for FY2028. Retain first observation whether pass or fail. No tuning."
+  },
+  "engine": "663cda93e6b9ab9de61c98fad79f54e70712f6242fd8d9028baebf470985dc5e",
+  "originalEngine": false,
+  "checker": "b069a7cc99732d8de6f3b8c2e1126354c4f630bf814458973b128b2710336c9c",
+  "source": {
+    "entity": "Bombardier",
+    "name": "bombardier.pdf",
+    "title": "Bombardier · FY2025 financial report",
+    "valid": "2025-12-31",
+    "known": "2026-03-31",
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/42603/2026/RNS/42603_rns_2026-02-12_89053b4a-86f3-4e9a-9e44-f3613c55f76d.pdf",
+    "sha": "92cfb1f809ae4d6af23da9fd56861140bf4354306198d2f31947b09a94e894e3",
+    "pages": 172,
+    "page": 103,
+    "currency": "USD",
+    "divisor": 1000000,
+    "revenue": [
+      8665000000,
+      9551000000
+    ],
+    "net": [
+      370000000,
+      928000000
+    ]
+  },
+  "revision": "0020f4e01bc2466bf22e5a54f44870b01455d069eba04cdcead588d9b86897da",
+  "entries": 1138,
+  "rows": [
+    {
+      "label": "Bombardier · Revenue FY2024",
+      "target": 8665000000,
+      "currency": "USD",
+      "page": 103,
+      "status": "Reported",
+      "actual": 8665000000,
+      "unit": "USD",
+      "refs": [
+        {
+          "originalPage": 103,
+          "locator": "Page 103 · Line 6 · FY2024 (header 2–5, units 4)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    },
+    {
+      "label": "Bombardier · Revenue FY2025",
+      "target": 9551000000,
+      "currency": "USD",
+      "page": 103,
+      "status": "Reported",
+      "actual": 9551000000,
+      "unit": "USD",
+      "refs": [
+        {
+          "originalPage": 103,
+          "locator": "Page 103 · Line 6 · FY2025 (header 2–5, units 4)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    },
+    {
+      "label": "Bombardier · Net income FY2024",
+      "target": 370000000,
+      "currency": "USD",
+      "page": 103,
+      "status": "Reported",
+      "actual": 370000000,
+      "unit": "USD",
+      "refs": [
+        {
+          "originalPage": 103,
+          "locator": "Page 103 · Line 22 · FY2024 (header 2–5, units 4)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    },
+    {
+      "label": "Bombardier · Net income FY2025",
+      "target": 928000000,
+      "currency": "USD",
+      "page": 103,
+      "status": "Reported",
+      "actual": 928000000,
+      "unit": "USD",
+      "refs": [
+        {
+          "originalPage": 103,
+          "locator": "Page 103 · Line 22 · FY2025 (header 2–5, units 4)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    }
+  ],
+  "queries": [
+    {
+      "question": "What was Bombardier revenue in 2025?",
+      "status": "Reported",
+      "answer": "Bombardier · Revenue FY2025: $9,551,000,000",
+      "citations": [
+        {
+          "label": "Bombardier · Revenue FY2025",
+          "value": 9551000000,
+          "unit": "USD",
+          "locator": "Page 103 · Line 6 · FY2025 (header 2–5, units 4)"
+        }
+      ],
+      "series": []
+    },
+    {
+      "question": "Did Bombardier net income grow faster than revenue from 2024 to 2025?",
+      "status": "Derived",
+      "answer": "Bombardier · FY2024 → FY2025 — Net income 150.8108% vs. Revenue 10.225%. Net income had the higher rate by 140.5858 pp.",
+      "citations": [
+        {
+          "label": "Bombardier · Net income FY2024",
+          "value": 370000000,
+          "unit": "USD",
+          "locator": "Page 103 · Line 22 · FY2024 (header 2–5, units 4)"
+        },
+        {
+          "label": "Bombardier · Net income FY2025",
+          "value": 928000000,
+          "unit": "USD",
+          "locator": "Page 103 · Line 22 · FY2025 (header 2–5, units 4)"
+        },
+        {
+          "label": "Bombardier · Revenue FY2024",
+          "value": 8665000000,
+          "unit": "USD",
+          "locator": "Page 103 · Line 6 · FY2024 (header 2–5, units 4)"
+        },
+        {
+          "label": "Bombardier · Revenue FY2025",
+          "value": 9551000000,
+          "unit": "USD",
+          "locator": "Page 103 · Line 6 · FY2025 (header 2–5, units 4)"
+        }
+      ],
+      "series": [
+        {
+          "label": "Net income",
+          "start": 370000000,
+          "end": 928000000,
+          "percent": 150.8108108108108
+        },
+        {
+          "label": "Revenue",
+          "start": 8665000000,
+          "end": 9551000000,
+          "percent": 10.225043277553375
+        }
+      ]
+    },
+    {
+      "question": "What was Bombardier revenue in FY2028?",
+      "status": "Unknown",
+      "answer": "Missing: Bombardier · Revenue FY2028.",
+      "citations": [],
+      "series": []
+    }
+  ],
+  "supported": 4,
+  "wrongReported": 0,
+  "checks": {
+    "allFour": true,
+    "revenueAnswer": true,
+    "comparison": true,
+    "futureRefusal": true
+  },
+  "pass": true
+}

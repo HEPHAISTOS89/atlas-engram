@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import type { ButtonHTMLAttributes, ReactNode, KeyboardEventHandler } from 'react'
 import {
   AlertTriangle,
   BookOpen,
@@ -18,12 +18,9 @@ import { shortExcerpt } from '../engine/search.ts'
 
 export function Mark() {
   return (
-    <a href="#/" className="mark" aria-label="Atlas × Engram home">
+    <a href="#/" className="mark" aria-label="Tracefold home">
       <img width="33" height="33" src="./mark.svg" alt="" />
-      <b>ATLAS</b>
-      <span className="mark-more">
-        <i>×</i> ENGRAM
-      </span>
+      <b>Tracefold</b>
     </a>
   )
 }
@@ -44,11 +41,13 @@ export function Dialog({
   onClose,
   children,
   wide = false,
+  onKeyDown,
 }: {
   title: string
   onClose: () => void
   children: ReactNode
   wide?: boolean
+  onKeyDown?: KeyboardEventHandler<HTMLDialogElement>
 }) {
   const ref = useRef<HTMLDialogElement>(null)
   useEffect(() => {
@@ -60,6 +59,7 @@ export function Dialog({
   }, [])
   return (
     <dialog
+      onKeyDown={onKeyDown}
       ref={ref}
       aria-label={title}
       className={wide ? 'wide' : ''}
@@ -91,14 +91,20 @@ export function FieldGuide({ close }: { close: () => void }) {
     <Dialog title="Field guide" onClose={close}>
       <div className="guide">
         <p className="intro">
-          Atlas connects a finding to the records behind it. Engram preserves the state of that evidence
-          over time.
+          Tracefold connects answers to their sources and tracks what changes when a source is updated or
+          removed.
+        </p>
+        <h3>Browse a case</h3>
+        <p>
+          Each pin on the cover marks one source. Terrain height reflects the local density of extracted
+          entries, not performance or confidence. The largest archives show up to 120 sampled pins in
+          disclosure order. Use the arrows to inspect them.
         </p>
         <h3>Trace a finding</h3>
         <p>
-          Select any point on the map to recenter it. Follow a diamond to its inputs or a circle to the
-          underlying document. The map shows a neighborhood, not the entire archive. Search finds other
-          branches.
+          Select any point on the map to recenter it. Diamonds are calculations, dots are reported values
+          and a stack is a document. The map shows a neighborhood, not the entire archive. Search finds
+          other branches.
         </p>
         <div className="guide-key">
           {(['Reported', 'Derived', 'Conflict', 'Unknown'] as Status[]).map((s) => (
@@ -106,15 +112,15 @@ export function FieldGuide({ close }: { close: () => void }) {
           ))}
         </div>
         <p>
-          Reported means a source says it, not that it is true. Derived means a formula could run.
-          Conflicting or missing inputs block results.
+          Reported means a source says it. Derived means a calculation or a chain of evidence passed its
+          checks. Conflicting or missing inputs block results.
         </p>
         <h3>Bring your own records</h3>
         <p>
-          Use a text-layer PDF, HTML, CSV, Markdown or a pasted note. Scans need OCR first. For a filing,
-          name the issuer and check units and periods in the preview. For a note, try <b>Power: 116 W</b>.
-          Use the same label to compare accounts. Use distinct labels for different dates or units. Mark a
-          correction as a replacement to retire an older record.
+          Use a PDF, HTML, CSV, Markdown or a note. Check the text we read from English scans before saving.
+          For a filing, name the issuer and check units and periods in the preview. For a note, try{' '}
+          <b>Power: 116 W</b>. Use the same label to compare accounts. Use distinct labels for different
+          dates or units. Mark a correction as a replacement to retire an older record.
         </p>
         <h3>Ask and inspect</h3>
         <p>
@@ -124,8 +130,12 @@ export function FieldGuide({ close }: { close: () => void }) {
           highlighted phrase is not a verified answer.
         </p>
         <p>
+          For ownership, choose <b>Trace ownership</b> when adding a source. Ask{' '}
+          <b>Who ultimately owns Tideglass?</b> The investigation stops if a link is missing or disputed.
+        </p>
+        <p>
           To connect notes, write <b>See [[Survey log]]</b> using the exact title of another source. When a
-          question returns passages, Atlas can follow two such links within the current view.
+          question returns passages, Tracefold can follow two such links within the current view.
         </p>
         <h3>Rewind or remove</h3>
         <p>
@@ -184,6 +194,7 @@ export function Item({
   const f = e.nodes.get(id),
     doc = e.byId.get(id)
   if (!f && !doc) return null
+  const value = f && present(f, true)
   const stat = f?.status || 'Source'
   const Icon = emblems[stat]
   return (
@@ -194,7 +205,7 @@ export function Item({
         {f?.label || doc?.title}
         {after && <small>{after}</small>}
       </span>
-      {f && <span className="item-value">{clip(present(f, true), 28)}</span>}
+      {value && value !== f?.label && <span className="item-value">{clip(value, 28)}</span>}
       <ChevronRight className="chev" />
     </button>
   )

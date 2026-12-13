@@ -4,7 +4,7 @@
 import { scaleOf } from './measure.ts'
 import type { Context } from './measure.ts'
 const caption =
-  /\bconsolidated statements? of (?:operations|income|earnings|profit(?: and loss)?)(?:\s*\(unaudited\))?\s*$/i
+  /\bconsolidated statements? of (?:operations|income|earnings|profit(?: and loss)?)(?: and comprehensive income)?(?:\s*\(unaudited\))?(\d{1,2})?\s*$/i
 const alternate =
   /\b(?:pro[ -]?forma|forecast|adjusted|estimate|guidance|illustrative|hypothetical|non[ -]?gaap|projection|as if)\b/i
 const fiscal = /\b(?:(?:fiscal )?years?|(?:12|twelve) months|5[23] weeks) ended\b/i
@@ -61,6 +61,66 @@ function comparisonColumns(header: string, years: string[]) {
   return ['Q4 ' + fy, 'Q3 ' + fy, 'Q4 ' + previous, fy, previous]
 }
 
+// Retail fiscal year ends can move by one or two days. Require two identical
+// quarter/year pairs with consecutive 52- or 53-week closes in the same
+// month. January and February need a separate fiscal-year anchor (below).
+function sameWeekCalendar(ends: string[], years: string[]) {
+  if (ends.length !== 4 || ends[0] !== ends[2] || ends[1] !== ends[3]) return false
+  const months = [
+    'march',
+    'april',
+    'may',
+    'june',
+    'july',
+    'august',
+    'september',
+    'october',
+    'november',
+    'december',
+  ]
+  const [current, prior] = ends.map((end, i) => {
+    const [word, day] = end.split(/\s+/)
+    const index = months.indexOf(word)
+    if (index === -1 || Number(day) < 1) return
+    const time = Date.UTC(Number(years[i]), index + 2, Number(day))
+    if (new Date(time).getUTCMonth() !== index + 2) return
+    return { time, index }
+  })
+  if (!current || !prior || current.index !== prior.index) return false
+  const weeks = (current.time - prior.time) / 604_800_000
+  return weeks === 52 || weeks === 53
+}
+
+// Some PDF text layers put numbered notes between the statement title and
+// the dates. Permit only bounded, sentence-terminated notes, never an arbitrary
+// search for the next set of years. Keep every intervening line as evidence.
+function noteEnd(lines: string[], start: number, marker?: string) {
+  const body = lines[start].trim()
+  const next = /^(?:\(\d{1,2}\)|Note:)\s+[A-Z]/
+  if (marker ? !body.startsWith(marker + ' ') : !/^\(\d{1,2}\)\s+[A-Z]/.test(body)) return
+  let complete = false
+  for (let j = start; j < Math.min(start + 12, lines.length); j++) {
+    const text = lines[j].trim()
+    if (!text || text.length > 256 || caption.test(text) || /^\d{4}\b/.test(text)) return
+    // A note that describes the whole statement as projected or adjusted
+    // is disqualifying. A standalone definition of a non-GAAP measure is
+    // not a license to use that measure in the data rows.
+    if (alternate.test(text) && !/\bis a non[ -]GAAP financial measure\b/i.test(text)) return
+    if (j > start && !complete && !/^(?:[a-z]|[A-Z][a-z]+ \d{1,2}, \d{4}\b)/.test(text)) return
+    complete = text.endsWith('.')
+    if (complete && !next.test(lines[j + 1]?.trim() || '')) return j
+  }
+}
+
+// Keep the printed magnitude tied to the stated denomination. A bare
+// dollar glyph cannot substitute for this note, especially on mixed reports.
+export function denomination(line: string) {
+  const named = line.match(
+    /^\(?(?:in )?(millions|thousands|billions) of (Canadian|United States|U\.?S\.?) dollars\b/i,
+  )
+  return named && (/^Canadian$/i.test(named[2]) ? 'CAD ' : 'USD ') + named[1]
+}
+
 export function alignment(lines: string[], start: number): Alignment | undefined {
   if (
     !caption.test(lines[start].trim()) ||
@@ -71,15 +131,30 @@ export function alignment(lines: string[], start: number): Alignment | undefined
   let h = '',
     scale,
     units = -1
-  for (let i = start + 1; i < Math.min(lines.length, start + 14); i++) {
+  const marker = lines[start].trim().match(caption)?.[1]
+  let allowance = 0
+  for (let i = start + 1; i < Math.min(lines.length, start + 14 + allowance); i++) {
+    if (!allowance && (i === start + 1 || i === units + 1)) {
+      const last = noteEnd(lines, i, marker)
+      if (last !== undefined) {
+        allowance = last - i + 1
+        i = last
+        continue
+      }
+      if (marker) return
+    }
     const row = lines[i].replace(/\s+/g, ' ').trim()
     if (!row) continue
     if (row.length > 150 || alternate.test(row) || caption.test(row)) return
     const unit = row.match(
-      /\b(?:(?:amounts?|dollars?) )?in (?:[A-Z]{3} |[€$£] )?(?:millions|thousands|billions)\b/i,
+      /\b(?:(?:amounts?|dollars?) )?in (?:(?:[A-Z]{3}|US\s*\$|[€$£]) )?(?:millions|thousands|billions)\b/i,
     )
-    if (unit) {
-      scale = scaleOf(unit[0])
+    const named = denomination(row)
+    if (!named && /\b(?:millions|thousands|billions) of \S/i.test(row)) return
+    if (unit || named) {
+      const found = scaleOf(named || unit![0])
+      if (!found || (scale && (scale.power !== found.power || scale.unit !== found.unit))) return
+      scale = found
       units = i
     }
     h += ' ' + row
@@ -168,7 +243,10 @@ export function alignment(lines: string[], start: number): Alignment | undefined
         if (!changes) return { start, end: i, units, scale, basis: basis.basis, periods: dates }
         return
       }
-      if ((ends.length === 2 || ends.length === 4) && new Set(ends).size === 1)
+      if (
+        ((ends.length === 2 || ends.length === 4) && new Set(ends).size === 1) ||
+        sameWeekCalendar(ends, years)
+      )
         return {
           start,
           end: i,

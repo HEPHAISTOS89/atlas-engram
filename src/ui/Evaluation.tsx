@@ -2,15 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { ArrowLeft, ArrowUpRight, Download, Play, RotateCcw } from 'lucide-react'
 import { Mark } from './common.tsx'
 import { navigate, download } from './storage.ts'
-import docs from '../../docs/measurements/scifact.json'
-import sentences from '../../docs/measurements/evidence.json'
-import questions from '../../docs/measurements/answers.json'
-import rows from '../../docs/measurements/finqa.json'
-import filings from '../../docs/measurements/filings.json'
+import study from '../../docs/measurements/local-22.json'
 import qwen from '../../docs/measurements/instruct.json'
-import load from '../../docs/measurements/load.json'
-import timeline from '../../docs/measurements/chronology.json'
-import { knownPassage, retrieved } from '../../docs/measurements/reading.json'
 import { passed as first } from '../../docs/measurements/frozen-first.json'
 import { passed as repeat, total as checked } from '../../docs/measurements/frozen.json'
 import './evaluation.css'
@@ -18,7 +11,20 @@ import './evaluation.css'
 const pct = (x: number) => (x * 100).toFixed(1) + '%'
 const metricLabels = { ndcg: 'nDCG', recall: 'Recall', precision: 'Precision', mrr: 'MRR' }
 type Metric = keyof typeof metricLabels
-const repo = 'https://github.com/HEPHAISTOS89/atlas-engram'
+const {
+  docs,
+  sentences,
+  questions,
+  rows,
+  filings,
+  load,
+  timeline,
+  knownPassage,
+  retrieved,
+  tables,
+  ownership,
+  archive,
+} = study
 const sections = ['Papers', 'Passages', 'Answers', 'Scale', 'Reproduce'] as const
 const nf = (n: number) => n.toLocaleString('en-US')
 function Ranking({ papers }: { papers: boolean }) {
@@ -30,7 +36,7 @@ function Ranking({ papers }: { papers: boolean }) {
         ['Lexical', r.lexical],
         ['Vector only', r.vector],
         ['Lexical + concepts', r.sparse],
-        ['ATLAS · bounded', r.browser],
+        ['Tracefold · bounded', r.browser],
         ['Hybrid · full index', r.hybrid],
       ]
     : [
@@ -89,8 +95,8 @@ function Ranking({ papers }: { papers: boolean }) {
         {papers ? (
           <>
             <p>
-              The browser method reranks at most 128 candidates per query with MiniLM. In a separate nDCG@10
-              analysis, its score improved over lexical search for{' '}
+              MiniLM scores up to 128 candidates. A separate full-passage index can recover missed matches.
+              In a separate nDCG@10 analysis, its score improved over lexical search for{' '}
               {docs.differencesFromLexical.browser.better} claims and fell for{' '}
               {docs.differencesFromLexical.browser.worse}. Vector search alone did worse on average.
             </p>
@@ -165,15 +171,16 @@ function Answers() {
               <td>{qwen.summary.graphTime.correct}</td>
             </tr>
             <tr>
-              <th>ATLAS · tools and reviews</th>
+              <th>Tracefold · tools and reviews</th>
               <td>{a.complete}</td>
             </tr>
           </tbody>
         </table>
         <p>
-          The local generators saw up to five records. ATLAS could inspect the whole eligible set. These are
-          strict scalar, conflict or abstention tasks. They favor deterministic tools and cannot establish
-          superiority to a general-purpose language model.
+          The local generators saw up to five records. Tracefold could inspect the whole eligible set. These
+          are strict scalar, conflict or abstention tasks. They favor deterministic tools and cannot
+          establish superiority to a general-purpose language model. Qwen outputs are from an earlier run
+          with identical inputs.
         </p>
         <details>
           <summary>Inspect the individual prompts</summary>
@@ -182,7 +189,7 @@ function Answers() {
               <b>{r.question}</b>
               <span>{r.run.answer}</span>
               <small>
-                Expected: {r.expected} · ATLAS: {r.run.complete ? 'pass' : 'miss'} · {r.run.status}
+                Expected: {r.expected} · Tracefold: {r.run.complete ? 'pass' : 'miss'} · {r.run.status}
               </small>
               <small>
                 Qwen: {qwen.summary.vector.results.find((x) => x.id === r.id)?.text || 'empty'} · with graph
@@ -217,11 +224,29 @@ function Answers() {
             On {rows.n} FinQA development questions, given the correct page, the top three results recovered{' '}
             {pct(rows.methods.atlas.recall)} of the evidence on average, versus{' '}
             {pct(rows.methods.lexical.recall)} for lexical search and {pct(rows.methods.vector.recall)} for
-            vectors. Full hybrid search tied ATLAS.
+            vectors. Full hybrid search tied Tracefold.
           </p>
           <p>
             All needed rows appeared in the top three on {pct(rows.methods.atlas.allThree)} of questions.
             This tests retrieval, not financial reasoning.
+          </p>
+        </details>
+        <details>
+          <summary>Did the amounts keep their scale?</summary>
+          <p>
+            On {tables.eligible} of {tables.pages} distinct FinQA pages with year columns and an explicit
+            scale, the parser read {tables.correct} of {tables.scored} amounts from tables converted to CSV.
+            A second reader checked {tables.audited}, including {tables.negative} negatives. This is a
+            regression test, not a PDF-layout score.
+          </p>
+        </details>
+        <details>
+          <summary>What if one link goes missing?</summary>
+          <p>
+            Tracefold followed an alias through one to fourteen parents to a reported amount in{' '}
+            {ownership.amountAndEntity.passed} of {ownership.amountAndEntity.n} synthetic cases. It withheld
+            the amount in {nf(ownership.removeEachRequiredSource.passed)} of{' '}
+            {nf(ownership.removeEachRequiredSource.n)} single-source removals.
           </p>
         </details>
         <a href="#/portfolio/investigate">
@@ -311,6 +336,15 @@ function Scale() {
           {nf(t.shouldInvalidate)} cases requiring invalidation, {nf(t.invalidated)} were caught.
         </p>
         <p>Six synthetic sources, not a production archive.</p>
+        <details>
+          <summary>Beyond the browser limit</summary>
+          <p>
+            The separate on-disk archive grew to {nf(archive.documentsAfter)} short synthetic documents,
+            with up to {archive.readers} readers and {archive.writers} writers. At {nf(archive.documents)}{' '}
+            documents, exact-key lookup took {archive.lookupMs.p95.toFixed(2)} ms at p95. This is not
+            end-to-end investigation latency.
+          </p>
+        </details>
       </aside>
     </section>
   )
@@ -426,7 +460,7 @@ function Repeat() {
                   className="text-link"
                   onClick={() =>
                     download(
-                      'Atlas-probes-' + used + '.json',
+                      'Tracefold-probes-' + used + '.json',
                       JSON.stringify({ seed: used, items, elapsedMs: time }, null, 2),
                       'application/json',
                     )
@@ -458,7 +492,9 @@ function Repeat() {
           The live probes check arithmetic, paired phrasings, scope changes, disagreements and missing
           evidence. They do not rerun the larger model or performance benchmarks.
         </p>
-        <p>For the complete study use the pinned datasets, models and scripts in the repository.</p>
+        <p>
+          For the complete study use the pinned datasets, models and scripts in the local source archive.
+        </p>
         <code>npm run evaluate</code>
       </aside>
     </section>
@@ -481,9 +517,6 @@ export function Evaluation() {
           <h1>
             Evaluation <em>lab.</em>
           </h1>
-          <a href={repo + '/blob/main/docs/evaluation.md'} target="_blank" rel="noreferrer">
-            Methods and data <ArrowUpRight />
-          </a>
         </div>
         <nav className="tabs" aria-label="Evaluation views">
           {sections.map((name) => (

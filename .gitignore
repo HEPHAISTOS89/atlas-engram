@@ -18,3 +18,9 @@ __pycache__/
 # Retained locally from the earlier prototype; not release evidence.
 /docs/bench-node24.json
 /docs/measurements/film.json
+
+.prismora/
+
+*.atlas-key
+*.db
+*.db-*

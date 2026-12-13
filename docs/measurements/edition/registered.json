@@ -1,0 +1,412 @@
+{
+  "source": "local stdio, six issuer publications plus the Canadian regulator letter, not RBC",
+  "pages": 3,
+  "revision": "797f5efa64530593b4f3dbb06a61134953edb2a0ef4ae5559f515d4ee4c490b5",
+  "docs": [
+    [
+      "TD Bank Group · Results · 2025-05-22",
+      1185
+    ],
+    [
+      "Teck Resources · Results · 2025-10-21",
+      405
+    ],
+    [
+      "Shopify · Results · 2026-02-11",
+      59
+    ],
+    [
+      "TD Bank Group · Results · 2025-12-31",
+      1753
+    ],
+    [
+      "Shopify · Results · 2026-02-28",
+      364
+    ],
+    [
+      "Agnico Eagle · Results · 2026-06-30",
+      994
+    ],
+    [
+      "Domestic stability buffer · June 2024",
+      23
+    ]
+  ],
+  "results": [
+    {
+      "id": "F1",
+      "hash": "b1d049f580ef54ae60c6b7b8989502ae332ac2facd419c773ab10232ee5e4403",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "F2",
+      "hash": "dc61f02c1231635990dfaaf3700ba43d5de8b9f3622bdf76630f5b84db2ed482",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "F3",
+      "hash": "835c28beb6c628013f34ca14892698f781ebaa17b4f62d220f152afa6ddc087a",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "F4",
+      "hash": "6452722bd97486c1b9ce31ce6b33e7501e2f71fdca3ecc541df7f88484728548",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "F5",
+      "hash": "369653937a2a10fbabee29b5f1ba0c0c5b304038dc8fd2067ab09d7c2dca05c5",
+      "status": "Derived",
+      "candidate": null,
+      "citations": 12,
+      "answer": "TD Bank Group · second quarter 2025. Adjusted net income fell year over year. Magnitude is descriptive; see the figures.",
+      "claims": [
+        {
+          "kind": "inference",
+          "title": "Disposal",
+          "body": "Charles Schwab Corporation · sold",
+          "references": [
+            1,
+            2
+          ]
+        },
+        {
+          "kind": "inference",
+          "title": "After-tax gain",
+          "body": "CA$8,568 million",
+          "references": [
+            3,
+            4
+          ]
+        },
+        {
+          "kind": "inference",
+          "title": "Transaction impact · CET1",
+          "body": "+238 bp · approximate, not the change over the quarter",
+          "references": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "kind": "inference",
+          "title": "Adjusted net income · second quarter vs. last year",
+          "body": "CA$3,626 million vs. CA$3,789 million · lower",
+          "references": [
+            6,
+            7,
+            4,
+            8
+          ]
+        },
+        {
+          "kind": "inference",
+          "title": "Peer group · six Canadian D-SIBs",
+          "body": "Toronto-Dominion Bank · listed in the supplied register",
+          "references": [
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 5 · Line 3",
+          "hash": "1245ac9be96a9d39bfd2b39c7620957197dfa67cb5d5cfb44be5f8266987b6c6"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 5 · Line 4",
+          "hash": "e240b45a22746c672dd8c91602ad23b9ba8f1eab1d28a5cff3d62f593665f3fe"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 1 · Line 35",
+          "hash": "4ce1fe3e4f9d7267ef278eb6782fc1e34dec2ef8cb2de8507da30d6bb8e33df0"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 1 · Line 7",
+          "hash": "b87d294ac73ab6030f10e9538f90b66e6d76d44d69c4c3ffa408e3990936328b"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 5 · Line 10",
+          "hash": "c4861670ddfe19fa007af2d30440394c0846e1071b148aec150d2b5ee11c0c02"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 1 · Line 14",
+          "hash": "6b61689d2a3b9628922dccd17ff9128d46285db1e4e610c2cce53b96f188817a"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 1 · Line 18",
+          "hash": "3c155add9b0cccf1cc64fec8968ae75e3cfcffef1404bd9e118b287abc7305c3"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 1 · Line 2",
+          "hash": "6bf46f4b852ee8e2a4cdd8cd6c7c645eb294c0a084c326ea7cd639d2173b071c"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 19 · Line 65",
+          "hash": "098491b5217ac5a5512a7814572cad695867d5927fcaf88e921a807797b1a43d"
+        },
+        {
+          "title": "Domestic stability buffer · June 2024",
+          "location": "Page 1 · Line 10",
+          "hash": "dddf5923f78ae9756fe3c9b566b22c443f521798e3d29962ed66ded4a8706dea"
+        },
+        {
+          "title": "Domestic stability buffer · June 2024",
+          "location": "Page 1 · Line 11",
+          "hash": "a4c9f260360ef003fa47addfe4d64724df4544b31ed7898594ff3d6cc6eb8468"
+        },
+        {
+          "title": "Domestic stability buffer · June 2024",
+          "location": "Page 1 · Line 14",
+          "hash": "1744d5d623556039b58b4922f6e1aa8bc619a6362aa15665f0c15c0c2e72a2e6"
+        }
+      ]
+    },
+    {
+      "id": "F6",
+      "hash": "776af987435fd76cfad4a51816d4663af00e9a43d19d2cef208d81b99b9247a4",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "F7",
+      "hash": "aec710f6c3b4f2781d097584526c5f6606af40a05fbd25569a0126eefabefbde",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "F8",
+      "hash": "bb7c6e2023788b4de54cb8072546ef6f7ce0c5169baba4fcae77e852a5c2afa6",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "F9",
+      "hash": "764e6236a7e65029fe0a55feb3580521f88b952d12fcb44f1042ead51ee5f6c4",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "F10",
+      "hash": "017901c9666294afd857276a04399d3b5f292da87ffa1931af61810f0a6a60a9",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "M1",
+      "hash": "0868a8bfa885a9477627d2ae0a5701df1db6457325eab2909dfa8638de2d35c1",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "M2",
+      "hash": "954c8261f0c02357b0a67f311c2bae03ec729debe5b9981effe4e22526c8819c",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "M3",
+      "hash": "034108e1a003008b1dcd333b9f24c9cb7865f9e53b8bccc5c96d54b4203366ec",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "M4",
+      "hash": "29155d320a54a0486724c700bd205c3af0a6a7ac5f6902a1537029110589e284",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "M5",
+      "hash": "441c652e551d870fb4f748f0e08100836f783d941fd3d35ab802429300837a75",
+      "status": "Matches",
+      "candidate": null,
+      "citations": 4,
+      "receipts": []
+    },
+    {
+      "id": "M6",
+      "hash": "9f72296faa69889b19daeea5fbaada0c6151f6627869bd2741396a13464f81f4",
+      "status": "Matches",
+      "candidate": "Teck Resources",
+      "citations": 3,
+      "receipts": [
+        {
+          "title": "Teck Resources · Results · 2025-10-21",
+          "location": "Line 113",
+          "hash": "90ec76cbda9a13f2e02f0dd20901c16918c7be56f50eb9cf57317dbcaa679847"
+        },
+        {
+          "title": "Teck Resources · Results · 2025-10-21",
+          "location": "Line 143",
+          "hash": "145f0679a01463860acc2b66342231bad18823bfe29451c11e6d08fdeed4352e"
+        },
+        {
+          "title": "Teck Resources · Results · 2025-10-21",
+          "location": "Line 153",
+          "hash": "53e9568998ca84a62d372f80026b39a04a94099f23da7c033b74b5714f82985d"
+        }
+      ],
+      "coverage": [
+        "Clue 1 · 3/5 terms",
+        "Clue 2 · 5/5 terms",
+        "Clue 3 · 3/5 terms"
+      ]
+    },
+    {
+      "id": "M7",
+      "hash": "41387f68dadb40920076a8d3498757c27e5176debadc03ec22ded7ef0cfb71c3",
+      "status": "Matches",
+      "candidate": null,
+      "citations": 4,
+      "receipts": []
+    },
+    {
+      "id": "M8",
+      "hash": "fba212218d386cc7c20d1d8dfc4760f9dfa77b57d59be2f5f94283fe93eb1d9b",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "M9",
+      "hash": "777604661dbcae11685c8012261e5f95bcf2e1df2014a407625408fce19c80c8",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "M10",
+      "hash": "e7d97c3371163b21ad58e93d8de287eb2391bfc2608c415ee2de3196475ba21b",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 4,
+      "receipts": []
+    },
+    {
+      "id": "T1",
+      "hash": "7920a3ba596d9d74564a814b052f42402ae5ba2d1c7ed89bdd299b2e7e25187b",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "T2",
+      "hash": "4064c4393f213bb3688b80554279d024be820b3bcfede82889574f7dd391fe39",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 4,
+      "receipts": []
+    },
+    {
+      "id": "T3",
+      "hash": "d4315d6eb26563bb1a6f748e5e7648371736fc3f03ba894ae0038e956e4c7937",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "T4",
+      "hash": "18215ddf1851065cf3e24c856165ba0eac42bb3cc5bbc689bd09fffef273e45e",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "T5",
+      "hash": "c6c2f8bdec002a04494d173de2676e2c03f9dd6b0e5ea1788a6f6dcd7e961ec4",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "T6",
+      "hash": "c8955fd716131f2abdc6e8cfdc5a17bef68b3858b5464a439e7619e30a55fc83",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 4,
+      "receipts": []
+    },
+    {
+      "id": "T7",
+      "hash": "636ea140a50092d5d80e8d719be381d524fc150eddbcaf671569087f8288a057",
+      "status": "Matches",
+      "candidate": null,
+      "citations": 4,
+      "receipts": []
+    },
+    {
+      "id": "T8",
+      "hash": "6914515dac10373dd616f33e791e0a77d9f4a3b236ba811b29e5879999bfee1f",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "T9",
+      "hash": "dcd39fe880e62d5947cc454bda0361bdf017baa13cfc9d061fd1c84273233294",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    },
+    {
+      "id": "T10",
+      "hash": "6e437b9de5d110777ec209f8fd56efd2ba425189976396bf90b48ba0b81496f0",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": []
+    }
+  ]
+}

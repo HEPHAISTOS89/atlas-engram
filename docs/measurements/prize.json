@@ -1,0 +1,465 @@
+{
+  "source": "local stdio, six independent issuer publications, not RBC",
+  "pages": 2,
+  "revision": "487f7d64a2ae55073a8e61c9bb460fbcd8c56c7c0da267d0679366e00df2ad2e",
+  "docs": [
+    [
+      "TD Bank Group · Results · 2025-05-22",
+      1185
+    ],
+    [
+      "Teck Resources · Results · 2025-10-21",
+      405
+    ],
+    [
+      "Shopify · Results · 2026-02-11",
+      59
+    ],
+    [
+      "TD Bank Group · Results · 2025-12-31",
+      1753
+    ],
+    [
+      "Shopify · Results · 2026-02-28",
+      364
+    ],
+    [
+      "Agnico Eagle · Results · 2026-06-30",
+      994
+    ]
+  ],
+  "results": [
+    {
+      "id": "F1",
+      "hash": "b1d049f580ef54ae60c6b7b8989502ae332ac2facd419c773ab10232ee5e4403",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "F2",
+      "hash": "dc61f02c1231635990dfaaf3700ba43d5de8b9f3622bdf76630f5b84db2ed482",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "F3",
+      "hash": "835c28beb6c628013f34ca14892698f781ebaa17b4f62d220f152afa6ddc087a",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "F4",
+      "hash": "6452722bd97486c1b9ce31ce6b33e7501e2f71fdca3ecc541df7f88484728548",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "F5",
+      "hash": "369653937a2a10fbabee29b5f1ba0c0c5b304038dc8fd2067ab09d7c2dca05c5",
+      "status": "Matches",
+      "candidate": "TD Bank Group",
+      "citations": 3,
+      "receipts": [
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 1 · Line 35",
+          "hash": "4ce1fe3e4f9d7267ef278eb6782fc1e34dec2ef8cb2de8507da30d6bb8e33df0"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 5 · Line 10",
+          "hash": "c4861670ddfe19fa007af2d30440394c0846e1071b148aec150d2b5ee11c0c02"
+        },
+        {
+          "title": "TD Bank Group · Results · 2025-05-22",
+          "location": "Page 1 · Line 38",
+          "hash": "9d9e5a852ff7749bb9955440b2255299da100f79a45f2cf2b7945cb3f17ab5ca"
+        }
+      ],
+      "coverage": [
+        "Clue 1 · 4/4 terms",
+        "Clue 2 · 2/2 terms",
+        "Clue 3 · 3/5 terms"
+      ],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "F6",
+      "hash": "776af987435fd76cfad4a51816d4663af00e9a43d19d2cef208d81b99b9247a4",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "F7",
+      "hash": "aec710f6c3b4f2781d097584526c5f6606af40a05fbd25569a0126eefabefbde",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "F8",
+      "hash": "bb7c6e2023788b4de54cb8072546ef6f7ce0c5169baba4fcae77e852a5c2afa6",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "F9",
+      "hash": "764e6236a7e65029fe0a55feb3580521f88b952d12fcb44f1042ead51ee5f6c4",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "F10",
+      "hash": "017901c9666294afd857276a04399d3b5f292da87ffa1931af61810f0a6a60a9",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M1",
+      "hash": "0868a8bfa885a9477627d2ae0a5701df1db6457325eab2909dfa8638de2d35c1",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M2",
+      "hash": "954c8261f0c02357b0a67f311c2bae03ec729debe5b9981effe4e22526c8819c",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M3",
+      "hash": "034108e1a003008b1dcd333b9f24c9cb7865f9e53b8bccc5c96d54b4203366ec",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M4",
+      "hash": "29155d320a54a0486724c700bd205c3af0a6a7ac5f6902a1537029110589e284",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M5",
+      "hash": "441c652e551d870fb4f748f0e08100836f783d941fd3d35ab802429300837a75",
+      "status": "Matches",
+      "candidate": null,
+      "citations": 4,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M6",
+      "hash": "9f72296faa69889b19daeea5fbaada0c6151f6627869bd2741396a13464f81f4",
+      "status": "Matches",
+      "candidate": "Teck Resources",
+      "citations": 3,
+      "receipts": [
+        {
+          "title": "Teck Resources · Results · 2025-10-21",
+          "location": "Line 113",
+          "hash": "90ec76cbda9a13f2e02f0dd20901c16918c7be56f50eb9cf57317dbcaa679847"
+        },
+        {
+          "title": "Teck Resources · Results · 2025-10-21",
+          "location": "Line 143",
+          "hash": "145f0679a01463860acc2b66342231bad18823bfe29451c11e6d08fdeed4352e"
+        },
+        {
+          "title": "Teck Resources · Results · 2025-10-21",
+          "location": "Line 153",
+          "hash": "53e9568998ca84a62d372f80026b39a04a94099f23da7c033b74b5714f82985d"
+        }
+      ],
+      "coverage": [
+        "Clue 1 · 3/5 terms",
+        "Clue 2 · 5/5 terms",
+        "Clue 3 · 3/5 terms"
+      ],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M7",
+      "hash": "41387f68dadb40920076a8d3498757c27e5176debadc03ec22ded7ef0cfb71c3",
+      "status": "Matches",
+      "candidate": null,
+      "citations": 4,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M8",
+      "hash": "fba212218d386cc7c20d1d8dfc4760f9dfa77b57d59be2f5f94283fe93eb1d9b",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M9",
+      "hash": "777604661dbcae11685c8012261e5f95bcf2e1df2014a407625408fce19c80c8",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "M10",
+      "hash": "e7d97c3371163b21ad58e93d8de287eb2391bfc2608c415ee2de3196475ba21b",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 4,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T1",
+      "hash": "7920a3ba596d9d74564a814b052f42402ae5ba2d1c7ed89bdd299b2e7e25187b",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T2",
+      "hash": "4064c4393f213bb3688b80554279d024be820b3bcfede82889574f7dd391fe39",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 4,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T3",
+      "hash": "d4315d6eb26563bb1a6f748e5e7648371736fc3f03ba894ae0038e956e4c7937",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T4",
+      "hash": "18215ddf1851065cf3e24c856165ba0eac42bb3cc5bbc689bd09fffef273e45e",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T5",
+      "hash": "c6c2f8bdec002a04494d173de2676e2c03f9dd6b0e5ea1788a6f6dcd7e961ec4",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T6",
+      "hash": "c8955fd716131f2abdc6e8cfdc5a17bef68b3858b5464a439e7619e30a55fc83",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 4,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T7",
+      "hash": "636ea140a50092d5d80e8d719be381d524fc150eddbcaf671569087f8288a057",
+      "status": "Matches",
+      "candidate": null,
+      "citations": 4,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T8",
+      "hash": "6914515dac10373dd616f33e791e0a77d9f4a3b236ba811b29e5879999bfee1f",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T9",
+      "hash": "dcd39fe880e62d5947cc454bda0361bdf017baa13cfc9d061fd1c84273233294",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Unknown",
+        "citations": 4,
+        "candidate": null
+      }
+    },
+    {
+      "id": "T10",
+      "hash": "6e437b9de5d110777ec209f8fd56efd2ba425189976396bf90b48ba0b81496f0",
+      "status": "Unknown",
+      "candidate": null,
+      "citations": 0,
+      "receipts": [],
+      "before": {
+        "status": "Matches",
+        "citations": 4,
+        "candidate": null
+      }
+    }
+  ]
+}

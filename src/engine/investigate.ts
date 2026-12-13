@@ -1,3 +1,8 @@
+import { ownerRequest, ownership } from './analysis/ownership.ts'
+import { auditOwnership } from './analysis/owner-audit.ts'
+import { rerank } from './analysis/rerank.ts'
+import { eventDate } from './analysis/eventDate.ts'
+import { identityInquiry } from './analysis/identification.ts'
 import { independent } from './analysis/audit.ts'
 import { unavailable } from './analysis/results.ts'
 import { dependencyInquiry, temporalQuestion } from './analysis/paths.ts'
@@ -80,10 +85,18 @@ export function investigate(
         (s.recorded || 'all') +
         '. Existing restrictions preserved.',
     )
+  const target = ownerRequest(q)
   const intent = stage(
     'Planner',
     () => plan(q),
-    (v) => v.description,
+    (v) =>
+      target
+        ? 'Resolve ' +
+          target.entity +
+          ' from dated disclosures. ' +
+          (target.direct ? 'Stop at the first parent.' : 'Require an explicit group boundary.') +
+          (target.metric ? ' Then read ' + target.metric + ' for FY' + target.year + '.' : '')
+        : v.description,
   )
   const e = stage(
     'Archivist',
@@ -97,10 +110,10 @@ export function investigate(
   )
   const hits = stage(
     'Retriever',
-    () => fuse(e, retrieve(e, q, idx), neural),
+    () => rerank(e, q, fuse(e, retrieve(e, q, idx), neural)),
     (v) =>
       v.length +
-      ' matches using BM25, sparse concepts and dependency links.' +
+      ' matches using BM25, passage reranking and dependency links.' +
       (neural.length
         ? ' Local embeddings contributed to ' +
           v.filter((h) => h.neural !== undefined).length +
@@ -109,14 +122,21 @@ export function investigate(
   )
   // Execution branches on observations: no label or formula match triggers
   // entity resolution and a new plan, not a guess from the highest hit.
-  const resolved = stage(
-    'Calculator',
-    () => direct(e, idx, hits, intent, q),
-    (d) =>
-      d?.formula ||
-      (d ? 'Resolved a field in scope.' : 'No unique direct result. Try a dimensioned comparison.'),
-  )
-  const draft = resolved || dependencyInquiry(p, e, q, stage) || adapt(e, hits, intent, q, stage, idx)
+  const resolved = target
+    ? ownership(e, target, stage)
+    : stage(
+        'Calculator',
+        () => direct(e, idx, hits, intent, q),
+        (d) =>
+          d?.formula ||
+          (d ? 'Resolved a field in scope.' : 'No unique direct result. Try a dimensioned comparison.'),
+      )
+  const draft =
+    resolved ||
+    dependencyInquiry(p, e, q, stage) ||
+    eventDate(e, q, stage) ||
+    identityInquiry(e, q, stage) ||
+    adapt(e, hits, intent, q, stage, idx)
   const proposal = stage(
     'Verifier',
     () => verify(e, draft),
@@ -134,15 +154,37 @@ export function investigate(
         ? v.visited +
           ' graph nodes checked · ' +
           v.arithmetic +
-          ' calculations cross-checked against the cited ledger. No claim of source accuracy.'
+          ' calculations cross-checked. ' +
+          v.originals.lines +
+          '/' +
+          proposal.cited.length +
+          ' references located in stored text · ' +
+          v.originals.cells +
+          ' numeric cells reread' +
+          (v.disclosures ? ' · ' + v.disclosures + ' figures checked in context' : '') +
+          '. Not a source authenticity check.'
         : 'The calculated value, dependency path or citation did not reproduce. No certified answer.',
   )
-  const verified = crossCheck.ok
-    ? proposal
-    : {
-        ...unavailable('An independent calculation or citation check failed. Inspect the source records.'),
-        cited: [],
-      }
+  const chainOK =
+    !target ||
+    proposal.status !== 'Derived' ||
+    stage(
+      'Independent ownership audit',
+      () => auditOwnership(e, target, proposal),
+      (yes) =>
+        yes
+          ? 'Verified the path and answer against original statements.'
+          : 'The submitted path or amount did not match its sources.',
+    )
+  const verified =
+    chainOK && crossCheck.ok
+      ? proposal
+      : {
+          ...unavailable(
+            'An independent calculation or citation check failed. Inspect the source records.',
+          ),
+          cited: [],
+        }
   return {
     id: uid(),
     at: new Date().toISOString(),

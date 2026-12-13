@@ -1,10 +1,11 @@
-import type { Alignment } from './statements.ts'
+import { denomination, type Alignment } from './statements.ts'
 import Papa from 'papaparse'
 import type { Entry } from '../model.ts'
 import { normalize, unique } from '../model.ts'
 import type { Context } from './measure.ts'
 import {
   columnDate,
+  currencyOf,
   combineScale,
   dimensionless,
   entityOf,
@@ -50,6 +51,28 @@ function records(text: string) {
   })
   return records
 }
+// Some exported annual tables put the scale in the top-left stub.
+// Restrict this to annual columns. Don't treat a measure like "Revenue
+// (millions)" as a global unit declaration, or scale ratios and EPS.
+function tableUnit(headings: string[]) {
+  if (!headings.slice(1).every((h) => /^FY\d{4}$/.test(periodOf(h) || ''))) return
+  const stub = headings[0]
+    .trim()
+    .replace(
+      /^(?:(?:as of or for the )?years? ended )?(?:january|february|march|april|may|june|july|august|september|october|november|december) \d{1,2},?\s*/i,
+      '',
+    )
+    .replace(/^\(\s*(.+?)\s*\)$/, '$1')
+    .replace(/\s+at year end$/i, '')
+    .trim()
+  const m = stub.match(
+    /^(?:(amounts?|USD|CAD|GBP|EUR|(?:US|CA|C)?\$|£|€|dollars?)\s+)?in\s+(thousands?|millions?|billions?|trillions?)(?:\s+of\s+(dollars?))?$/i,
+  )
+  if (!m) return
+  const scale = scaleOf([m[1]?.replace(/^amounts?$/i, ''), m[3], m[2]].filter(Boolean).join(' '), true)
+  if (!scale) throw Error('Ambiguous amount scale in table heading.')
+  return scale
+}
 export function csv(text: string, context: Context, push: (e: Entry) => void) {
   const [header, ...rows] = records(text)
   if (!header || !rows.length || header.row.length < 2)
@@ -62,6 +85,8 @@ export function csv(text: string, context: Context, push: (e: Entry) => void) {
   }
   if (headings.some((h) => !h || h.length > 96) || unique(names).length !== headings.length)
     throw Error('Use unique column names between 1 and 96 characters.')
+  const declared = tableUnit(headings)
+  if (declared) names[0] = 'metric'
   const columns = headings.map(splitHeading)
   const col = (...aliases: string[]) => names.findIndex((s) => aliases.includes(s))
   const key = col(
@@ -108,7 +133,15 @@ export function csv(text: string, context: Context, push: (e: Entry) => void) {
     }
     const units = unit === -1 ? undefined : scaleOf(row[unit])
     if (unit !== -1 && !units) throw Error(name + ' has unrecognized units.')
-    const scale = combineScale(context.scale || dimensionless, units || dimensionless)
+    const exceptional =
+      !!declared &&
+      /\b(?:ratios?|per (?:common |diluted |basic )?shares?|percent(?:age)?|margins?|rates?|eps|yield|basis points?|employees?|headcount)\b|%/i.test(
+        id,
+      )
+    const sourceScale = combineScale(context.scale || dimensionless, declared || dimensionless)
+    const scale = exceptional
+      ? dimensionless
+      : sourceScale && combineScale(sourceScale, units || dimensionless)
     if (!scale) throw Error(name + ' conflicts with the specified source units.')
     row.forEach((raw, k) => {
       const rowLabel = k === 0 && company === -1 && !metricOf(columns[0].label)
@@ -139,7 +172,7 @@ export function csv(text: string, context: Context, push: (e: Entry) => void) {
       const rowScale = combineScale(scale, field.scale)
       const matched = rowScale && combineScale(rowScale, col.scale)
       if (!matched) throw Error(name + ' has incompatible row and column units.')
-      const amount = quantity(raw, matched, !!metric)
+      const amount = quantity(raw, declared && raw.trim().endsWith('%') ? dimensionless : matched, !!metric)
       const implicit =
         year === -1 && quarter === -1 && company === -1 && !tidy && !vertical && dated.period
           ? entityOf(id)
@@ -232,6 +265,65 @@ function rowFields(line: string) {
   return { metric, label, scale, cells: fields.slice(1) }
 }
 
+// Some consolidated statements print the subtotal without its row label.
+// It is evidence only when *all* columns reconcile exactly with two or
+// more distinct component rows in a bounded, immediately adjacent section.
+function subtotal(lines: string[], header: number, columns: number) {
+  const sums = Array<number>(columns).fill(0)
+  const labels = new Set<string>()
+  for (let i = header + 1; i < Math.min(header + 10, lines.length); i++) {
+    const text = lines[i].trim()
+    if (!text || alternative.test(text)) return
+    const total = /^[\d$]/.test(text)
+    const row = rowFields(total ? 'Revenue ' + text : text)
+    if (!row || row.cells.length !== columns || row.scale.power || row.scale.unit) return
+    const values = row.cells.map((c) => quantity(c, dimensionless, true))
+    if (!values.every((v) => typeof v.value === 'number' && Number.isSafeInteger(v.value) && !v.unit))
+      return
+    if (total) {
+      if (labels.size >= 2 && values.every((v, j) => v.value === sums[j])) return { line: i, row }
+      return
+    }
+    const label = normalize(row.label)
+    if (row.metric || labels.has(label) || !/^[-a-z& ]+$/i.test(label)) return
+    labels.add(label)
+    values.forEach((v, j) => (sums[j] += Number(v.value)))
+    if (!sums.every(Number.isSafeInteger)) return
+  }
+}
+
+function statementRow(line: string) {
+  return rowFields(line.trim().replace(/\s+\(note \d+[a-z]?\)(?=\s+[$\d(])/i, ''))
+}
+
+// “Earnings” alone is ambiguous. A printed row qualifies as consolidated
+// net income only directly below pretax income and the tax expense, when
+// the accounting identity holds on every column. Never use the attribution
+// to common shareholders as the consolidated amount.
+function tiesAfterTax(lines: string[], i: number, cells: string[]) {
+  const pretax = statementRow(lines[i - 2]),
+    tax = statementRow(lines[i - 1])
+  if (
+    !pretax ||
+    !tax ||
+    !/^(?:earnings|income) before income taxes$/i.test(pretax.label) ||
+    tax.metric !== 'Income tax expense' ||
+    pretax.cells.length !== cells.length ||
+    tax.cells.length !== cells.length ||
+    pretax.scale.power ||
+    tax.scale.power ||
+    pretax.scale.unit ||
+    tax.scale.unit
+  )
+    return false
+  return cells.every((raw, j) => {
+    const values = [pretax.cells[j], tax.cells[j], raw].map((c) => quantity(c, dimensionless, true))
+    if (!values.every((v) => !v.unit && Number.isSafeInteger(v.value))) return false
+    const [gross, expense, net] = values.map((v) => Number(v.value))
+    return gross - Math.abs(expense) === net
+  })
+}
+
 // This cue often appears in a caption *before* the unit note. Pro forma
 // results, forecasts and as-if combinations are not issuer-level actuals.
 const alternative =
@@ -256,6 +348,16 @@ export function statement(
 ) {
   const periods = layout?.periods ?? periodHeaders(lines[header].trim())
   if (!periods) return
+  // PDF notes often wrap a scenario description across several lines
+  // immediately before “as follows:”. Never certify those as issuer totals.
+  if (!layout && /as follows:\s*$/i.test(lines[header - 1] || '')) {
+    const preamble = lines
+      .slice(Math.max(0, header - 5), header)
+      .join(' ')
+      .replace(/\s+/g, ' ')
+    if (alternative.test(preamble) || /\b(?:unconsolidated|investees?|joint ventures?)\b/i.test(preamble))
+      return
+  }
   let scale = context.scale || dimensionless,
     scaleLine: number | undefined
   let segmentCaption = false
@@ -314,7 +416,9 @@ export function statement(
       )
     )
       continue
-    const inherited = scaleOf(note)
+    const named = denomination(note)
+    if (!named && /^(?:in )?(?:millions|thousands|billions) of /i.test(note)) return
+    const inherited = scaleOf(named || note)
     if (inherited && (inherited.power || /^[A-Z]{3}$/.test(inherited.unit))) {
       const compatible = combineScale(scale, inherited)
       if (!compatible) return
@@ -334,6 +438,10 @@ export function statement(
     /^\(?((?:amounts? )?in (?:[A-Z]{3} |[€$£] )?(?:thousands|millions|billions))(?:,\s*except [^()]*)?\)?$/i,
   )
   if (inline) unitNotes.set(header + 1, inline[1])
+  // Some PDF emitters place the page caption *after* the statement.
+  // Bind a trailing unit only to the sole annual table, never to a
+  // summary or to the previous page. The locator keeps the unit line.
+  let footerTable = false
   if (page)
     for (let i = Math.max(0, lines.length - 5); i < lines.length; i++) {
       const note = lines[i]
@@ -342,7 +450,35 @@ export function statement(
           /^(?:U\.?S\.?\s+)?dollar amounts in (thousands|millions|billions)(?:,?\s+except (?:for )?per share[^.]{0,72})?\.?(?:\s+\d+)?$/i,
         )
       if (note) unitNotes.set(i, 'USD ' + note[1])
+      const caption = (lines[i - 1] || '').trim()
+      if (
+        !layout &&
+        i > header + 2 &&
+        /^consolidated statements? of (?:comprehensive income|cash flows|income|earnings|operations|profit or loss)$/i.test(
+          caption,
+        )
+      ) {
+        const unit = denomination(lines[i].trim())
+        if (!unit && /\b(?:thousands|millions|billions)\b/i.test(lines[i])) return
+        if (!unit || header > 4 || !periods.every((p) => p?.startsWith('FY'))) continue
+        if (
+          footerTable ||
+          lines
+            .slice(0, i - 1)
+            .some((s, j) => j !== header && (periodHeaders(s.trim()) || tableMarker.test(s.trim())))
+        )
+          return
+        if (lines.slice(0, header).some((s) => alternative.test(s))) return
+        const symbols = lines[header + 1]?.trim().split(/\s+/) ?? []
+        if (symbols[0] === '$' && (symbols.length !== periods.length || !symbols.every((x) => x === '$')))
+          return
+        footerTable = true
+        unitNotes.set(i, unit)
+      }
     }
+  const namedNote = next && denomination(next.replace(/^\(unaudited;\s*/i, ''))
+  if (namedNote) unitNotes.set(header + 1, namedNote)
+  else if (next && /^\(?(?:unaudited;\s*)?(?:in )?(?:millions|thousands|billions) of /i.test(next)) return
   for (const [line, raw] of unitNotes) {
     const local = scaleOf(raw)
     const joined = local && combineScale(scale, local)
@@ -359,18 +495,39 @@ export function statement(
   let group: Heading | undefined,
     currencyLine: number | undefined,
     repeated = false
+  const totals = new Map<number, { row: NonNullable<ReturnType<typeof rowFields>>; heading: number }>()
   const location = (page ? 'Page ' + page + ' · ' : '') + 'Line '
   for (let i = header + 1; i < Math.min(lines.length, header + 101); i++) {
     const line = lines[i].trim()
     if (!line && i > header + 1 && !lines[i - 1].trim()) break
     if (
       tableMarker.test(line) ||
+      /^(?:notes?:\s*$|the following table\b)/i.test(line) ||
       periodHeaders(line) ||
       (line.length > 110 && /[.!?:]$/.test(line)) ||
       /^(?:[a-z]+(?:\s+[a-z]+){0,3}:\s+\S|(?:fiscal\s+)?(?:years?|months?)\s+ended\b)/i.test(line)
     )
       break
-    const row = rowFields(line)
+    if (layout && /^revenues?:?$/i.test(line) && !layout.percentChanges) {
+      const result = subtotal(lines, i, periods.length)
+      if (result) totals.set(result.line, { row: result.row, heading: i })
+    }
+    // Explicit foreign codes also matter on unrecognized component rows:
+    // "Service fees EUR 15 9" cannot be part of a USD subtotal.
+    if ((layout || footerTable) && scale.unit) {
+      for (const token of line.matchAll(/\b([A-Z]{3}|(?:US|CA|C|A)\$)\s*(?=\d)/g)) {
+        const explicit = currencyOf(token[1])
+        if (explicit && explicit !== scale.unit) return
+      }
+    }
+    // A labelled note column can carry several indices, e.g. 3,11.
+    // Delete it only before a currency glyph and require the remaining
+    // columns to align. Keep the printed line intact in the evidence.
+    const hasNotes = layout && /^\s*notes?\s+\d{4}\b/i.test(lines[header])
+    const body = hasNotes
+      ? line.replace(/^([^0-9$€£]+?)\s+\d{1,2}(?:,\d{1,2}){0,3}\s+(?=[$€£])/, '$1 ')
+      : line
+    const row = totals.get(i)?.row ?? (layout || footerTable ? statementRow(body) : rowFields(line))
     if (!row || row.cells.length !== periods.length || row.cells.every((c) => !c)) {
       if (line && !/^[\s|:-]+$/.test(line)) {
         const label = heading(row?.cells.every((c) => !c) ? delimited(line)[0] : line, i)
@@ -383,6 +540,48 @@ export function statement(
       row.cells.some((cell, k) => !periods[k] && !/^(?:\(?-?[\d,.]+\)?|[–—-])%$/.test(cell))
     )
       continue
+    if (layout) {
+      if (
+        !layout.percentChanges &&
+        /^earnings$/i.test(row.label) &&
+        /\bstatements? of earnings\b/i.test(lines[layout.start]) &&
+        i > header + 2 &&
+        tiesAfterTax(lines, i, row.cells)
+      )
+        row.metric = 'Net income'
+      // A single operations line bounded by a revenue heading and the next
+      // expense section is an issuer total. Never pick one line of a segment list.
+      if (
+        /^revenues? from (?:[\p{L}-]+ ){0,2}operations$/iu.test(row.label) &&
+        !alternative.test(row.label) &&
+        !/\b(?:continuing|discontinued|domestic|foreign|partial|other|segment|joint|affiliate)\b/i.test(
+          row.label,
+        ) &&
+        /^revenues?:?$/i.test(lines[i - 1]?.trim()) &&
+        /^(?:costs?|expenses?)\b/i.test(lines[i + 1]?.trim()) &&
+        !/[\d$]/.test(lines[i + 1])
+      )
+        row.metric = 'Revenue'
+      if (
+        /^net (?:income|earnings|profit) for the year$/i.test(row.label) &&
+        periods.every((p) => p?.startsWith('FY'))
+      )
+        row.metric = 'Net income'
+    }
+    // On an explicitly CAD-denominated statement an unqualified '$' is
+    // local, not USD. Explicit US$ remains incompatible; preserve the quote.
+    if (scale.unit === 'CAD')
+      row.cells = row.cells.map((c) => c.replace(/^([-+(]?)\$/, (_, prefix) => prefix + 'C$'))
+    if (
+      page &&
+      context.mixedScale &&
+      !layout &&
+      !scale.power &&
+      !row.scale.power &&
+      row.cells.some((c) => /^[-+(]?[$€£]/.test(c))
+    )
+      return
+    if (context.localDollar && !scale.unit && row.cells.some((c) => /^[-+(]?\$/.test(c))) return
     // A statement may show currency only on its first or final line (e.g.
     // "Balance, beginning of period"). Require full row/column alignment.
     const cells = row.cells.map((cell) => quantity(cell, dimensionless, true))
@@ -454,6 +653,7 @@ export function statement(
         (layout ? layout.start + 1 + '–' + (header + 1) : header + 1) +
         (scaleLine ? ', units ' + scaleLine : '') +
         (layout?.basis ? ', fiscal basis ' + layout.basis : '') +
+        (totals.has(line) ? ', subtotal rows ' + (totals.get(line)!.heading + 1) + '–' + line : '') +
         (scoped && row.group ? ', scope ' + row.group.line + ': ' + row.group.name : '') +
         ')' +
         (currencyLine && !row.scale.unit && !quantity(cell, dimensionless, true).unit

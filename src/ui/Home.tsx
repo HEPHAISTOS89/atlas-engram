@@ -1,20 +1,39 @@
-import { useState } from 'react'
-import { ArrowRight, ArrowUpRight, FileUp, HardDrive, Plus } from 'lucide-react'
-import { Armillary } from './Armillary.tsx'
+import { useState, useRef } from 'react'
+import { ArrowRight, ArrowUpRight, FileUp, CirclePlay, HardDrive, Plus, Network } from 'lucide-react'
+import { Opening } from './Casebook.tsx'
+import { SourceRelief } from './Armillary.tsx'
 import { Dialog, ErrorNote, GuideButton, Mark } from './common.tsx'
 import { makeProject, uid, dateText } from '../engine/model.ts'
 import type { Project } from '../engine/model.ts'
 import { navigate } from './storage.ts'
 import '../space/instrument.css'
 
-type Props = { projects: Project[]; commit: (p: Project) => Promise<void>; guide: () => void }
-export function Home({ projects, commit, guide }: Props) {
-  const worlds = projects.filter((w) => w.origin !== 'Imported')
+type Props = {
+  start: () => void
+  projects: Project[]
+  commit: (p: Project) => Promise<void>
+  guide: () => void
+}
+export function Home({ projects, commit, guide, start }: Props) {
+  const library = useRef<HTMLElement>(null)
+  const demo = projects.find((w) => w.id === 'tideglass')
+  function browse() {
+    const area = library.current
+    if (!area) return
+    area.focus({ preventScroll: true })
+    area.scrollIntoView({
+      block: 'start',
+      behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth',
+    })
+  }
+  const worlds = projects.filter((w) => w.origin !== 'Imported' && w.id !== 'tideglass')
   const personal = projects
     .filter((p) => p.origin === 'Imported')
     .sort((a, b) => b.modified.localeCompare(a.modified))
   const [id, set] = useState((worlds.find((w) => w.id === 'portfolio') ?? worlds[0]).id),
     [mine, setMine] = useState(personal.length > 0)
+  const showCover = !!demo && !personal.length
+  const Heading = showCover ? 'h2' : 'h1'
   const [create, newCase] = useState(false),
     [pending, setPending] = useState(false),
     [error, setError] = useState('')
@@ -22,7 +41,12 @@ export function Home({ projects, commit, guide }: Props) {
     [question, ask] = useState('')
   const items = mine ? personal : worlds
   const selected = items.find((p) => p.id === id) || items[0]
-  const [blank] = useState(() => makeProject('', 'New project', ''))
+
+  // On touch a row gets focus on pointerdown. Resizing the headline at that
+  // point moves the link out from under the finger before its click fires.
+  const keyboardPreview = (id: string) => {
+    if (document.documentElement.dataset.input === 'keys') set(id)
+  }
   function openCreate() {
     name('')
     ask('')
@@ -44,11 +68,24 @@ export function Home({ projects, commit, guide }: Props) {
     }
   }
   return (
-    <main className="homepage folio">
+    <main className={'homepage folio' + (showCover ? ' case-edition' : '')}>
       <header>
         <div className="wrap bar">
           <Mark />
           <div className="actions">
+            {!showCover && (
+              <a
+                href="#/tideglass/investigate"
+                className="demo-link"
+                aria-label="Try demo: Tideglass"
+                onClick={(ev) => {
+                  if (!ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey && ev.button === 0) start()
+                }}
+              >
+                <CirclePlay />
+                <span>Try demo</span>
+              </a>
+            )}
             <a href="#/evaluation" className="review-link">
               Evaluation
             </a>
@@ -60,34 +97,44 @@ export function Home({ projects, commit, guide }: Props) {
           </div>
         </div>
       </header>
-      <section className="wrap home-grid">
-        <div className="feature">
-          <div className="home-intro">
-            <h1>
-              Follow the <em>evidence.</em>
-            </h1>
-            <p>Trace a claim to its sources. Remove a document or rewind time to see what holds.</p>
-          </div>
-          <div className="home-art">
-            <Armillary project={selected ?? blank} />
-            {selected && (
+      {showCover && <Opening project={demo} start={start} browse={browse} />}
+      <section className="wrap home-grid" aria-label="Library" ref={library} tabIndex={-1}>
+        <section className="feature">
+          {selected ? (
+            <>
+              <div className="home-intro" key={selected.id}>
+                <div className="case-index">
+                  {!mine && <span>{String(items.indexOf(selected) + 1).padStart(2, '0')}</span>}
+                  {selected.title}
+                </div>
+                <Heading className={mine ? 'project-heading' : undefined}>
+                  {selected.question || 'Start with a question about your sources.'}
+                </Heading>
+              </div>
               <div className="case-focus">
                 <a
-                  className="inquire"
+                  className="inquire btn primary"
                   href={'#/' + selected.id + (selected.docs.length ? '/investigate' : '/import')}
                 >
-                  <span>{selected.docs.length ? 'Investigate' : 'Add sources to'}</span>
-                  <strong>
-                    {selected.origin === 'Imported'
-                      ? selected.title
-                      : selected.title.replace(/^The /, 'the ')}
-                  </strong>
+                  {selected.docs.length ? 'Investigate' : 'Add sources'}
                   <ArrowRight />
                 </a>
+                {!!selected.docs.length && (
+                  <a className="map-link bare" href={'#/' + selected.id}>
+                    <Network />
+                    Evidence map
+                  </a>
+                )}
               </div>
-            )}
-          </div>
-        </div>
+              <SourceRelief project={selected} />
+            </>
+          ) : (
+            <div className="home-intro">
+              <Heading>My projects</Heading>
+              <p>Start with one source.</p>
+            </div>
+          )}
+        </section>
         <div className="library">
           <div className="tabs" role="group" aria-label="Workspace library">
             <button className={!mine ? 'selected' : ''} aria-pressed={!mine} onClick={() => setMine(false)}>
@@ -104,8 +151,10 @@ export function Home({ projects, commit, guide }: Props) {
                   href={'#/' + p.id}
                   key={p.id}
                   className={'home-row project-row' + (p === selected ? ' highlight' : '')}
-                  onFocus={() => set(p.id)}
-                  onMouseEnter={() => set(p.id)}
+                  onFocus={() => keyboardPreview(p.id)}
+                  onPointerEnter={(ev) => {
+                    if (ev.pointerType === 'mouse' && matchMedia('(min-width: 801px)').matches) set(p.id)
+                  }}
                 >
                   <div>
                     <small>
@@ -117,37 +166,32 @@ export function Home({ projects, commit, guide }: Props) {
                   <ArrowUpRight />
                 </a>
               ))}
-              {!personal.length && (
-                <>
-                  <h2>Start with one source.</h2>
-                  <p>
-                    Add a document, paste notes, or import a spreadsheet. Projects are stored in this
-                    browser profile.
-                  </p>
-                </>
-              )}
               <button className="btn" onClick={openCreate}>
                 <Plus />
                 Create a project
               </button>
             </div>
           ) : (
-            worlds.map((w, i) => (
+            worlds.map((w, index) => (
               <a
                 href={'#/' + w.id + (w.id === 'portfolio' ? '/investigate' : '')}
                 key={w.id}
                 className={'home-row ' + (w === selected ? 'highlight' : '')}
-                onMouseEnter={() => set(w.id)}
-                onFocus={() => set(w.id)}
+                onPointerEnter={(ev) => {
+                  if (ev.pointerType === 'mouse' && matchMedia('(min-width: 801px)').matches) set(w.id)
+                }}
+                onFocus={() => keyboardPreview(w.id)}
               >
-                <span className="ordinal">{String(i + 1).padStart(2, '0')}</span>
                 <div>
+                  <span className="row-idx" aria-hidden="true">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <h2>{w.title}</h2>
                   <small>
                     {w.domain}
-                    <span className="dot" /> {w.origin === 'Public' ? 'Public records' : 'Synthetic'}
+                    <span className="dot" />
+                    {w.origin === 'Public' ? 'Public records' : 'Synthetic'}
                   </small>
-                  <h2>{w.title}</h2>
-                  <p>{w.question}</p>
                 </div>
                 <ArrowUpRight />
               </a>
@@ -156,18 +200,14 @@ export function Home({ projects, commit, guide }: Props) {
           {!mine && (
             <button className="start-row" onClick={openCreate}>
               <FileUp />
-              Bring your own files <ArrowRight />
+              Import files
             </button>
           )}
         </div>
       </section>
       <footer className="wrap">
-        <span>
-          <HardDrive />
-          Stored in this browser
-        </span>
         <a className="review-footer" href="#/evaluation">
-          How Atlas is evaluated <ArrowUpRight />
+          Evaluation lab <ArrowUpRight />
         </a>
       </footer>
       {create && (

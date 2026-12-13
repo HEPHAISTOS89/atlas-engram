@@ -1,0 +1,150 @@
+{
+  "engine": "50291a1eb4fad908e962922bad8f51164cda64b8bca43e518ffb0ef4f7732a1e",
+  "name": "enbridge.pdf",
+  "sha": "ac9f0cdb36af7f9282bb42c2db48af1c93923140761fe9a0900b5a2931087bd1",
+  "pages": 124,
+  "revision": "d174c23d457adbacdb8fffee86bab0d59ddf7b05be23ce8a491ce8be2de648d2",
+  "entries": 5631,
+  "rows": [
+    {
+      "label": "Enbridge · Revenue FY2024",
+      "target": 53473000000,
+      "currency": "CAD",
+      "page": 6,
+      "status": "Reported",
+      "actual": 53473000000,
+      "unit": "CAD",
+      "refs": [
+        {
+          "originalPage": 6,
+          "locator": "Page 6 · Line 10 · FY2024 (header 3–5, units 5)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    },
+    {
+      "label": "Enbridge · Revenue FY2025",
+      "target": 65194000000,
+      "currency": "CAD",
+      "page": 6,
+      "status": "Reported",
+      "actual": 65194000000,
+      "unit": "CAD",
+      "refs": [
+        {
+          "originalPage": 6,
+          "locator": "Page 6 · Line 10 · FY2025 (header 3–5, units 5)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    },
+    {
+      "label": "Enbridge · Net income FY2024",
+      "target": 5631000000,
+      "currency": "CAD",
+      "page": 6,
+      "status": "Reported",
+      "actual": 5631000000,
+      "unit": "CAD",
+      "refs": [
+        {
+          "originalPage": 6,
+          "locator": "Page 6 · Line 25 · FY2024 (header 3–5, units 5)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    },
+    {
+      "label": "Enbridge · Net income FY2025",
+      "target": 7789000000,
+      "currency": "CAD",
+      "page": 6,
+      "status": "Reported",
+      "actual": 7789000000,
+      "unit": "CAD",
+      "refs": [
+        {
+          "originalPage": 6,
+          "locator": "Page 6 · Line 25 · FY2025 (header 3–5, units 5)",
+          "literal": true,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": true
+    }
+  ],
+  "queries": [
+    {
+      "question": "Did Enbridge net income grow faster than revenue from 2024 to 2025?",
+      "status": "Derived",
+      "answer": "Enbridge · FY2024 → FY2025 — Net income 38.3236% vs. Revenue 21.9195%. Net income had the higher rate by 16.4041 pp.",
+      "series": [
+        {
+          "label": "Net income",
+          "start": 5631000000,
+          "end": 7789000000,
+          "percent": 38.323565974072096
+        },
+        {
+          "label": "Revenue",
+          "start": 53473000000,
+          "end": 65194000000,
+          "percent": 21.91947337908851
+        }
+      ],
+      "citations": [
+        {
+          "label": "Enbridge · Net income FY2024",
+          "value": 5631000000,
+          "unit": "CAD",
+          "locator": "Page 6 · Line 25 · FY2024 (header 3–5, units 5)"
+        },
+        {
+          "label": "Enbridge · Net income FY2025",
+          "value": 7789000000,
+          "unit": "CAD",
+          "locator": "Page 6 · Line 25 · FY2025 (header 3–5, units 5)"
+        },
+        {
+          "label": "Enbridge · Revenue FY2024",
+          "value": 53473000000,
+          "unit": "CAD",
+          "locator": "Page 6 · Line 10 · FY2024 (header 3–5, units 5)"
+        },
+        {
+          "label": "Enbridge · Revenue FY2025",
+          "value": 65194000000,
+          "unit": "CAD",
+          "locator": "Page 6 · Line 10 · FY2025 (header 3–5, units 5)"
+        }
+      ]
+    },
+    {
+      "question": "What was Enbridge operating income in 2025?",
+      "status": "Reported",
+      "answer": "Enbridge · Operating income FY2025: 10,958,000,000 CAD",
+      "series": [],
+      "citations": [
+        {
+          "label": "Enbridge · Operating income FY2025",
+          "value": 10958000000,
+          "unit": "CAD",
+          "locator": "Page 6 · Line 18 · FY2025 (header 3–5, units 5)"
+        }
+      ]
+    }
+  ],
+  "expectedOperating": 10958000000,
+  "supported": 4,
+  "wrongReported": 0
+}

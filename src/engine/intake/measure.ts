@@ -14,6 +14,8 @@ const currencies: Record<string, string> = {
   A$: 'AUD',
 }
 const code = /^(?:USD|EUR|GBP|CAD|AUD|JPY|CNY|INR|CHF|HKD|NZD|SEK|NOK|KRW|BRL|MXN|SGD)$/i
+export const currencyOf = (token: string) =>
+  currencies[token.toUpperCase()] || (code.test(token) ? token.toUpperCase() : '')
 const magnitude = /^(?:k|thousands?|m|mn|mm|millions?|b|bn|billions?|t|tn|trillions?)$/i
 export function scaleOf(raw: string, financial = false): Scale | undefined {
   const text = raw
@@ -30,7 +32,7 @@ export function scaleOf(raw: string, financial = false): Scale | undefined {
     power = 0
   const tokens = text.split(/\s+/)
   for (const token of tokens) {
-    const coin = currencies[token.toUpperCase()] || (code.test(token) ? token.toUpperCase() : '')
+    const coin = currencyOf(token)
     if (coin) {
       if (unit && unit !== coin) return
       unit = coin
@@ -89,7 +91,13 @@ export function isLevel(metric: string, amount: Quantity) {
   return code.test(amount.unit)
 }
 
-export type Context = { entity?: string; period?: string; scale?: Scale }
+export type Context = {
+  entity?: string
+  period?: string
+  scale?: Scale
+  localDollar?: boolean
+  mixedScale?: boolean
+}
 const metrics: [RegExp, string][] = [
   [/^(?:(?:total|consolidated|net)\s+)*(?:(?:operating )?revenue(?:s)?|sales|turnover)$/, 'Revenue'],
   [

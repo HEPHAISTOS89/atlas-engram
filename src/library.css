@@ -1,0 +1,438 @@
+.wrap {
+  width: min(1100px, calc(100% - 60px));
+  margin-inline: auto;
+}
+.folio {
+  --page: min(1300px, calc(100% - clamp(72px, 11vw, 180px)));
+  background: var(--sheet);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+.folio .wrap {
+  width: var(--page);
+}
+.folio .bar {
+  min-height: 80px;
+}
+.folio .actions {
+  gap: 24px;
+}
+.folio .actions .btn {
+  min-height: 39px;
+}
+.folio .review-link {
+  font-weight: 540;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+}
+.folio .mark img {
+  width: 36px;
+  height: 36px;
+}
+.folio .mark b {
+  letter-spacing: -0.05em;
+}
+.folio .mark-more {
+  color: var(--muted);
+  font-size: 16px;
+}
+.home-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.51fr) minmax(350px, 1fr);
+  column-gap: clamp(44px, 6.5vw, 105px);
+  align-items: center;
+  padding-block: clamp(24px, 5svh, 88px);
+  margin-block: auto;
+}
+.folio .feature {
+  min-width: 0;
+}
+.folio .home-intro {
+  min-width: 0;
+  max-width: 100%;
+}
+.home-intro h1 {
+  font: 435 clamp(42px, 4.5vw, 71px)/1.04 var(--serif);
+  letter-spacing: -0.048em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.home-intro p {
+  max-width: 29em;
+  line-height: 1.51;
+  font-size: clamp(16px, 1.3vw, 19px);
+  letter-spacing: -0.013em;
+  color: var(--muted);
+  margin-top: 10px;
+  text-wrap: balance;
+}
+.case-focus {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+.case-focus .inquire {
+  min-height: 44px;
+  padding-inline: 19px;
+  gap: 16px;
+}
+.case-focus .map-link {
+  min-height: 44px;
+  padding-inline: 12px;
+}
+.folio .inquire svg,
+.home-row svg {
+  transition: transform 0.18s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.armillary {
+  position: relative;
+  margin-top: clamp(10px, 1.8svh, 30px);
+}
+.stage-mount {
+  position: relative;
+  aspect-ratio: 1.82;
+  max-height: clamp(260px, 47svh, 465px);
+  isolation: isolate;
+}
+.stage-mount:before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 9%;
+  right: 8%;
+  top: 57%;
+  background: radial-gradient(
+    closest-side,
+    rgba(10, 41, 32, 0.17),
+    rgba(20, 50, 39, 0.058) 61%,
+    transparent
+  );
+  z-index: -1;
+}
+.armillary:not(.kinetic) canvas {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+.no-index {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  background: var(--sheet);
+}
+.space-stage {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+}
+.space-stage:not([data-ready]) {
+  visibility: hidden;
+}
+.space-stage > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+  user-select: none;
+  -webkit-touch-callout: none;
+  outline-offset: -4px;
+}
+.space-stage > canvas.targeted {
+  cursor: pointer;
+}
+.space-stage > canvas.moving {
+  cursor: grabbing;
+}
+.plate-note {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  min-height: 44px;
+}
+.plate-note > div {
+  display: grid;
+  align-items: center;
+  text-align: center;
+  min-width: 0;
+  width: 56%;
+  max-width: 370px;
+}
+.plate-note > div > span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+}
+.plate-note svg.lucide {
+  width: 16px;
+  height: 16px;
+}
+.plate-note .icon {
+  border-radius: 50%;
+  color: var(--ink);
+}
+.plate-note i {
+  display: inline-block;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.pin-title {
+  font-weight: 575;
+  min-height: 44px;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--ink);
+}
+.pin-title span {
+  display: block;
+  font-size: 12px;
+  font-weight: 420;
+  color: var(--muted);
+}
+.folio .library {
+  min-width: 0;
+}
+.folio .library .tabs {
+  border: 0;
+  gap: 25px;
+  margin-bottom: 9px;
+}
+.folio .library .tabs button {
+  font-weight: 575;
+  font-size: 15px;
+}
+.folio .tabs button::after {
+  bottom: 2px;
+}
+.folio .home-row {
+  padding: clamp(14px, 2.15svh, 24px) 2px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 22px;
+  gap: 10px;
+  align-items: center;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+  transition: color 0.15s ease;
+}
+.folio .home-row h2 {
+  font: 540 clamp(18px, 1.45vw, 22px)/1.25 var(--sans);
+  letter-spacing: -0.031em;
+}
+.folio .home-row small {
+  display: block;
+  font-size: 13px;
+  letter-spacing: -0.006em;
+  color: var(--muted);
+  margin-top: 5px;
+}
+.folio .home-row .dot {
+  margin-inline: 8px;
+  vertical-align: 0.18em;
+}
+.folio .home-row .lucide {
+  justify-self: end;
+  stroke-width: 1.55;
+  color: var(--muted);
+  width: 19px;
+  height: 19px;
+}
+.folio .home-row.highlight,
+.folio .home-row.highlight .lucide {
+  color: var(--blue);
+}
+.folio .start-row {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 12px;
+  font-weight: 530;
+}
+.folio footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-block: 18px;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.folio footer a {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 32px;
+}
+.folio footer svg.lucide {
+  width: 15px;
+  height: 15px;
+}
+.personal {
+  display: grid;
+  min-width: 0;
+  gap: 18px;
+}
+.personal h2 {
+  font: 500 22px var(--serif);
+}
+.personal .project-row {
+  padding: 12px 0;
+}
+.personal .project-row p {
+  margin-top: 4px;
+  color: var(--muted);
+}
+@media (hover: hover) and (pointer: fine) {
+  .folio :is(.start-row, .review-link, .review-footer, .pin-title):hover {
+    color: var(--blue);
+  }
+  .folio .home-row:hover svg {
+    transform: translate(2px, -2px);
+  }
+  .folio .inquire:hover svg {
+    transform: translateX(3px);
+  }
+}
+@media (max-width: 1050px) {
+  .home-grid {
+    grid-template-columns: minmax(0, 1.35fr) minmax(300px, 1fr);
+    column-gap: 4vw;
+  }
+  .folio {
+    --page: calc(100% - 72px);
+  }
+  .folio .home-row small {
+    font-size: 12px;
+  }
+  .plate-note > div {
+    width: 68%;
+  }
+  .case-focus {
+    gap: 6px;
+  }
+}
+@media (max-width: 800px) {
+  .wrap {
+    width: calc(100% - 40px);
+  }
+  .folio {
+    --page: min(600px, calc(100% - 44px));
+  }
+  .folio .bar {
+    min-height: 68px;
+  }
+  .folio .actions {
+    gap: 10px;
+  }
+  .home-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: clamp(20px, 5svh, 42px);
+    padding-block: 26px;
+  }
+  .home-intro h1 {
+    font-size: clamp(33px, 9vw, 52px);
+  }
+  .home-intro p {
+    margin-top: 9px;
+    font-size: 16px;
+  }
+  .case-focus {
+    margin-top: 18px;
+    gap: 7px;
+  }
+  .case-focus .inquire {
+    padding-inline: 15px;
+    gap: 12px;
+  }
+  .case-focus .map-link {
+    padding-inline: 8px;
+  }
+  .armillary {
+    margin-top: 22px;
+  }
+  .stage-mount {
+    aspect-ratio: 1.73;
+  }
+  .plate-note {
+    font-size: 12px;
+  }
+  .plate-note .icon {
+    width: 42px;
+  }
+  .folio .home-row {
+    padding-block: 17px;
+  }
+  .folio footer {
+    padding-top: 0;
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+  .folio .home-row h2 {
+    font-size: 19px;
+  }
+}
+@media (min-width: 541px) {
+  .folio footer {
+    display: none;
+  }
+}
+@media (max-width: 540px) {
+  .folio .review-link {
+    display: none;
+  }
+  .folio .mark-more {
+    font-size: 14px;
+  }
+  .folio .mark img {
+    width: 29px;
+    height: 29px;
+  }
+  .folio .actions {
+    gap: 5px;
+  }
+  .folio footer {
+    gap: 5px;
+  }
+  .folio .home-row small {
+    font-size: 12.5px;
+  }
+}
+@media (max-width: 384px) {
+  .folio {
+    --page: calc(100% - 32px);
+  }
+  .folio .actions {
+    gap: 3px;
+  }
+  .folio .mark-more {
+    display: none;
+  }
+  .case-focus .btn,
+  .case-focus .bare {
+    font-size: 13px;
+    padding-inline: 10px;
+    gap: 7px;
+  }
+  .plate-note > div > span {
+    gap: 5px;
+  }
+  .plate-note > div > span svg {
+    display: none;
+  }
+}

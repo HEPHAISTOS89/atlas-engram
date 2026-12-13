@@ -105,6 +105,7 @@ export type Field = {
   quarter?: number
   finding: Finding
   polarity: boolean
+  legal?: string
 }
 
 export function catalog(e: Evaluation): Field[] {
@@ -134,7 +135,14 @@ export function catalog(e: Evaluation): Field[] {
     const metric = x.metric || parts.at(-1) || x.label
     const entity =
       x.entity || (parts.length > 1 ? parts.slice(0, -1).join(' · ') : y ? issuer(doc.title) : '')
+    // Preserve an attested legal suffix. Do not drop an arbitrary word
+    // after a company or infer names from unrelated organizations.
+    const candidate = phrase(doc.title.split(/[·|]/)[0]).match(
+      /^(.+?) (incorporated|inc|corporation|corp|ltd|llc|plc|limited)$/,
+    )
+    const legal = candidate && candidate[1] === phrase(entity) ? candidate[0] : undefined
     rows.push({
+      legal,
       entity: canonicalName(entity, entities),
       metric: canonicalName(canonical(metric, x.assertion === 'polarity'), metrics),
       year: y ? Number(y[1]) : undefined,
@@ -160,7 +168,13 @@ export function identify(fields: Field[], text: string) {
       }
     }
   }
-  for (const s of unique(fields.map((f) => f.entity))) probe('entity', s, entityAliases(s))
+  const aliases = new Map<string, Set<string>>()
+  for (const f of fields) {
+    const names = aliases.get(f.entity) ?? new Set(entityAliases(f.entity))
+    if (f.legal) names.add(f.legal)
+    aliases.set(f.entity, names)
+  }
+  for (const [name, names] of aliases) probe('entity', name, [...names])
   const predicates = new Set(fields.filter((f) => f.polarity).map((f) => f.metric))
   for (const s of unique(fields.map((f) => f.metric))) {
     const label = byPhrase.get(phrase(s))?.[0]

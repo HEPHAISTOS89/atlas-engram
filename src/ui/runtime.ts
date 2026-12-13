@@ -12,6 +12,7 @@ export function startInquiry(
   question: string,
   progress: (step: Trace) => void,
   batch?: (done: number, total: number) => void,
+  dispatch?: () => void,
 ) {
   let stopped = false
   let w: Worker | undefined, reader: Worker | undefined
@@ -59,9 +60,14 @@ export function startInquiry(
       }
       progress(embedding)
       w = new Worker(new URL('./investigation.worker.ts', import.meta.url), { type: 'module' })
-      w.onmessage = ({ data }: { data: { run?: Run; step?: Trace; error?: string } }) => {
+      w.onmessage = ({
+        data,
+      }: {
+        data: { run?: Run; step?: Trace; error?: string; dispatch?: boolean }
+      }) => {
         if (stopped) return
-        if (data.step) progress(data.step)
+        if (data.dispatch) dispatch?.()
+        else if (data.step) progress(data.step)
         else if (data.run) {
           const r: Run = { ...data.run, steps: [...preliminary, embedding, ...data.run.steps] }
           w?.terminate()

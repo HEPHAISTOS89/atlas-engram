@@ -129,11 +129,36 @@ try {
     ms: window.drawTimes.at(-1) - window.drawTimes[0],
   }))
   console.log('cascade', summary.cascade)
-  assert.ok(summary.cascade.ms > 625, 'pulse should play for ~700ms including during scope resize')
+  // The old 700ms pulse has been replaced by a single 270ms transition.
+  // Bound both ends, check that it actually draws AND stops, and that
+  // reduced motion does not play an abbreviated copy of the animation.
+  assert.ok(
+    summary.cascade.ms >= 235 && summary.cascade.ms < 410 && summary.cascade.renders >= 10,
+    '270ms dependency change must finish, including during scope resize',
+  )
+  assert.match(await p.locator('.map-node.core').innerText(), /Unknown/)
+  await p.emulateMedia({ reducedMotion: 'reduce' })
+  await p.waitForTimeout(140)
+  await p.evaluate(() => (window.drawTimes = []))
+  await p.getByRole('button', { name: 'Restore all' }).click()
+  await p.waitForTimeout(540)
+  summary.reduced = await p.evaluate(() => ({
+    renders: window.drawTimes.length,
+    ms: window.drawTimes.at(-1) - window.drawTimes[0],
+  }))
+  assert.ok(
+    summary.reduced.renders > 0 && summary.reduced.renders <= 6 && summary.reduced.ms < 190,
+    'No sustained rendering when reduced motion is requested',
+  )
+  assert.match(await p.locator('.map-node.core').innerText(), /Yes/)
+  await p.emulateMedia({ reducedMotion: 'no-preference' })
   await p.goto(summary.url + '#/portfolio')
   await p.getByRole('button', { name: 'Whole graph' }).click()
   await p.locator('.space-stage.universe[data-ready]').waitFor()
   await measure('128-point universe')
+  await p.getByRole('button', { name: 'Layers', exact: true }).click()
+  await p.locator('.space-stage.layers[data-ready]').waitFor()
+  await measure('128-point layers')
   await p.goto(summary.url + '#/load')
   await p.reload()
   await p.waitForSelector('.space-stage.trace[data-ready]', { timeout: 20000 })
@@ -143,6 +168,11 @@ try {
   summary.transitionMs = Date.now() - start
   await p.locator('.graph').screenshot({ path: 'work/space/density.png' })
   await measure('12,120-point universe')
+  await p.getByRole('button', { name: 'Layers', exact: true }).click()
+  await p.locator('.space-stage.layers[data-ready]').waitFor()
+  await measure('12,120-point layers')
+  await p.getByRole('button', { name: 'Layers', exact: true }).click()
+  await p.locator('.space-stage.universe[data-ready]').waitFor()
   await measure('12,120-point keyboard picking', true)
   await p.locator('.space-picker').press('End')
   console.log(await p.locator('.space-picker').getAttribute('aria-label'))

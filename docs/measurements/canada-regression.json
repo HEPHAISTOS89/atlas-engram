@@ -1,0 +1,108 @@
+{
+  "engine": "50291a1eb4fad908e962922bad8f51164cda64b8bca43e518ffb0ef4f7732a1e",
+  "before": "264c5aa014ceef18f5df5ce9f3f03ab23052ca4ceeef4100f049b3c996550658",
+  "after": "264c5aa014ceef18f5df5ce9f3f03ab23052ca4ceeef4100f049b3c996550658",
+  "total": 595,
+  "reports": [
+    {
+      "file": "ms20.html",
+      "sha256": "b939782ac1746c2400ef35fe2cb8660de3a75231bc8e263f735fe04196741eaa",
+      "numeric": 24
+    },
+    {
+      "file": "ms21.html",
+      "sha256": "1b6db1bd35aa5c5f6fb5867fb525a951d04844fa49f726af354b70e02b026e2a",
+      "numeric": 24
+    },
+    {
+      "file": "ms22.html",
+      "sha256": "929b24a9bf4faaa417610223e13b1e72ac28976faec016f7f307425e829491f2",
+      "numeric": 24
+    },
+    {
+      "file": "ms23.html",
+      "sha256": "5a136f3681efc2136e99ce39add47bc0ae21623b36924ef9e86c9436e8647b2f",
+      "numeric": 24
+    },
+    {
+      "file": "ms24.html",
+      "sha256": "2b49e38b25f3bea8634b603ad5db64ba0803f27e27f93cc406884e6990974065",
+      "numeric": 24
+    },
+    {
+      "file": "ms25.html",
+      "sha256": "564154a15ac28c0f7f72f304ae26b74c29cfca9f3eafe8d59595776769d621ca",
+      "numeric": 73
+    },
+    {
+      "file": "transcript-ms25.html",
+      "sha256": "7cc604837ff924916ab8b1ced6c4eef8d7fac24e90c036917ed114d581eb6d46",
+      "numeric": 1
+    },
+    {
+      "file": "intu.html",
+      "sha256": "dab44aa878301020182c0cc0a47af9a3fd84810dcf8e2a91ed555543e4471708",
+      "numeric": 15
+    },
+    {
+      "file": "sbux.pdf",
+      "sha256": "21ce02a4112879d7f81689bcbada42240892b6fb71b88fdd7466b325cdc43157",
+      "numeric": 29
+    },
+    {
+      "file": "adbe.pdf",
+      "sha256": "5b35a9b93845d766c4a656bdbf88747c485509c3a034e00b384aff5d15b36d99",
+      "numeric": 14
+    },
+    {
+      "file": "syk.pdf",
+      "sha256": "455e5293d530ff8356c8ffdf891e42f7c47f0b1dd4e2cbb1bb7fb3b935980a7f",
+      "numeric": 44
+    },
+    {
+      "file": "visa.pdf",
+      "sha256": "96b9abdfe1e9b0045de87d8d0b859ad1da5ff9d6ed92a96ea8d7aab53d7527c0",
+      "numeric": 25
+    },
+    {
+      "file": "ups.html",
+      "sha256": "1bc12e96bd1832cceba0c98975fcacbcec60a157b3125ee8f73a5dfff72344ed",
+      "numeric": 49
+    },
+    {
+      "file": "hd.html",
+      "sha256": "beb19fbf054010393d95c374eb56d0ea465e50a004e41aaf46203739a0ae1537",
+      "numeric": 27
+    },
+    {
+      "file": "ko.html",
+      "sha256": "ed6b05ffe54922bc67f4712b761c8986e3d7d199e40a5e692f57c7ddbf85c61d",
+      "numeric": 36
+    },
+    {
+      "file": "amazon.pdf",
+      "sha256": "63196177ef83756ddfaff5aacda547f0eabac4669c0f6144bcee8401cd8cfbfc",
+      "numeric": 67
+    },
+    {
+      "file": "nike.html",
+      "sha256": "89c8c9ddcf7600fcbb17486b43e28108bec7daf7d7ea564a474e14f2cde068e2",
+      "numeric": 23
+    },
+    {
+      "file": "netflix.pdf",
+      "sha256": "d0cf5893dde03d467a3481932dd0ed712eb75073cd7d39a989b2772747fab327",
+      "numeric": 20
+    },
+    {
+      "file": "att.pdf",
+      "sha256": "d82b6bf734ec55ec109ce98efa6d62bb51e37fbf7ca0c39352a004a5fe4de5b8",
+      "numeric": 28
+    },
+    {
+      "file": "expe.pdf",
+      "sha256": "27c34bbb4334f0988d20e38506b40e21ae06fa1895862e560acbd2105954b92f",
+      "numeric": 24
+    }
+  ]
+}

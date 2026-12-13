@@ -1,0 +1,129 @@
+{
+  "runtime": {
+    "node": "v24.14.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M2 Pro"
+  },
+  "sha256": "a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51",
+  "split": "FinQA dev · rows within a known filing page; no answer generation",
+  "k": 3,
+  "n": 883,
+  "methods": {
+    "lexical": {
+      "precision": 0.36051,
+      "recall": 0.70861,
+      "hit": 0.85844,
+      "one": 0.61268,
+      "mrr": 0.72122,
+      "ndcg": 0.66313,
+      "allThree": 0.56512,
+      "allFive": 0.71008
+    },
+    "vector": {
+      "precision": 0.37071,
+      "recall": 0.72075,
+      "hit": 0.87656,
+      "one": 0.65119,
+      "mrr": 0.75236,
+      "ndcg": 0.68727,
+      "allThree": 0.56852,
+      "allFive": 0.67837
+    },
+    "sparse": {
+      "precision": 0.36618,
+      "recall": 0.71717,
+      "hit": 0.86297,
+      "one": 0.63647,
+      "mrr": 0.73669,
+      "ndcg": 0.67836,
+      "allThree": 0.57418,
+      "allFive": 0.71234
+    },
+    "hybrid": {
+      "precision": 0.38165,
+      "recall": 0.74185,
+      "hit": 0.88109,
+      "one": 0.66704,
+      "mrr": 0.76274,
+      "ndcg": 0.70669,
+      "allThree": 0.60476,
+      "allFive": 0.73499
+    },
+    "atlas": {
+      "precision": 0.38165,
+      "recall": 0.74185,
+      "hit": 0.88109,
+      "one": 0.66704,
+      "mrr": 0.76274,
+      "ndcg": 0.70669,
+      "allThree": 0.60476,
+      "allFive": 0.73499
+    }
+  },
+  "needsMultipleRows": {
+    "n": 467,
+    "methods": {
+      "lexical": {
+        "precision": 0.42541,
+        "recall": 0.5711,
+        "hit": 0.85439,
+        "one": 0.57816,
+        "mrr": 0.69914,
+        "ndcg": 0.56251,
+        "allThree": 0.29979,
+        "allFive": 0.51178
+      },
+      "vector": {
+        "precision": 0.44397,
+        "recall": 0.59191,
+        "hit": 0.88651,
+        "one": 0.62527,
+        "mrr": 0.74233,
+        "ndcg": 0.59592,
+        "allThree": 0.30407,
+        "allFive": 0.47966
+      },
+      "sparse": {
+        "precision": 0.43398,
+        "recall": 0.58086,
+        "hit": 0.85653,
+        "one": 0.59529,
+        "mrr": 0.71021,
+        "ndcg": 0.57613,
+        "allThree": 0.31049,
+        "allFive": 0.52248
+      },
+      "hybrid": {
+        "precision": 0.45896,
+        "recall": 0.61468,
+        "hit": 0.87794,
+        "one": 0.62741,
+        "mrr": 0.73733,
+        "ndcg": 0.60986,
+        "allThree": 0.35546,
+        "allFive": 0.55246
+      },
+      "atlas": {
+        "precision": 0.45896,
+        "recall": 0.61468,
+        "hit": 0.87794,
+        "one": 0.62741,
+        "mrr": 0.73733,
+        "ndcg": 0.60986,
+        "allThree": 0.35546,
+        "allFive": 0.55246
+      }
+    }
+  },
+  "totalRows": 26834,
+  "relevantRows": 1513,
+  "boundedCases": 5,
+  "differencesInRecallVsLexical": {
+    "gain": 86,
+    "loss": 37,
+    "tie": 760
+  },
+  "seconds": 280.93648,
+  "peakRSSBytes": 697974784
+}

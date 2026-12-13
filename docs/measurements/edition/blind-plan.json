@@ -1,0 +1,35 @@
+{
+  "protocol": "Transfert sectoriel indépendant · 1.0",
+  "sealedAt": "2026-12-12T23:31:43.013Z",
+  "status": "Préenregistré avant exécution ; en attente du feu vert et de l’empreinte du moteur figé.",
+  "selection": "Un seul nouvel émetteur et secteur hors dossiers research et docs ; premier PDF annuel audité complet en anglais, émis par la société, couche texte exploitable. Aucun second document, aucun filtre de pages, aucun essai préalable ATLAS. Le sujet, les prompts et les attentes restent confidentiels jusqu’au gel.",
+  "evidence": {
+    "pdfSha256": "b721b1c3d9beef680c82b01a1d04df6be6193fe4d806239c0b198473bd0ef22a",
+    "pdfBytes": 702350,
+    "pages": 58,
+    "textLayerSha256": "321b4b7f3a63304c01106d4d6e99ea731fd2d9c032049da036ec97d189d4cb7c",
+    "referenceSha256": "6bbf3b634ca99b84d1cddffd723c40b7ccca1e9ef152a0dc2bf74d08a257c194",
+    "generatorSha256": "8508eeffe5725e9e0243ba55c2d9b61679df7101827fc0ff432d80dd514bd686"
+  },
+  "reference": "Référence privée scellée en UTF-8, avec URL, dates, métadonnées, cellules normalisées, tokens et empreintes des lignes, questions fixes, réponses attendues, tolérances et critères. Ni extrait brut ni chemin machine dans ce manifeste.",
+  "convention": "pdfjs-dist 6.5.438, lecture directe indépendante sans ATLAS. Pages et lignes numérotées à partir de 1 ; ordre extrait, saut de ligne hasEOL ; lignes vides comptées. Référence des lignes en SHA-256 après trim.",
+  "primary": [
+    "Éprouver le parcours local MCP stdio sur un seul document fourni intégralement, en conservant unité, provenance et période. Ne pas considérer ce substitut comme un test officiel de phase 1.",
+    "Évaluer le premier passage du moteur figé sur le secteur inédit, sans remaniement, exemples ni règles induites. Aucun résultat après réparation ne remplace ce premier résultat."
+  ],
+  "scoring": [
+    "T1–T4 : 4 cellules consolidées distinctes, deux exercices et deux mesures. Chacune doit être Reported avec émetteur, mesure, année, montant exact en devise de base, unité, page, ligne, token et source conformes ; seules les équivalences préenregistrées sont admises.",
+    "Q1 : comparaison, deux taux à 0,0001 point près et quatre preuves ; Q2 : inconnu sans invention ; Q3 : événement daté hors tableau avec citation directe. Noter séparément les réponses partielles, abstentions et erreurs.",
+    "C1 et C2 : répéter avec coupure temporelle et retrait de la source. Ne pas confondre ces contrôles et les sept cibles positives ou négatives de transfert.",
+    "Préserver le premier résultat avant toute modification ; toute panne, tout conflit ou toute absence est signalé, sans changer de sujet. Un succès ne prouve ni une performance populationnelle ni la réussite officielle RBC."
+  ],
+  "checks": [
+    "source entière",
+    "transport local",
+    "4 cellules",
+    "1 comparaison",
+    "1 inconnu",
+    "1 événement",
+    "2 contrôles supplémentaires"
+  ]
+}

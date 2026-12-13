@@ -1,0 +1,50 @@
+{
+  "runtime": {
+    "node": "v24.14.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M2 Pro"
+  },
+  "seed": 401,
+  "local": "Symbolic investigation and two reviews, no neural models",
+  "questions": 44,
+  "complete": 44,
+  "leaks": 0,
+  "latencyMs": {
+    "n": 44,
+    "p50": 0.611,
+    "p95": 2.90529,
+    "p99": 9.98262,
+    "max": 9.98262
+  },
+  "errors": [],
+  "noise": {
+    "protocol": "Same six questions and underlying observations per seed, 12 seeds, similar company names, competing fields and passages. Correlated regressions, not independent samples.",
+    "tests": [
+      {
+        "distractorDocuments": 0,
+        "attempts": 72,
+        "complete": 72,
+        "cases": []
+      },
+      {
+        "distractorDocuments": 12,
+        "attempts": 72,
+        "complete": 72,
+        "cases": []
+      },
+      {
+        "distractorDocuments": 48,
+        "attempts": 72,
+        "complete": 72,
+        "cases": []
+      },
+      {
+        "distractorDocuments": 150,
+        "attempts": 72,
+        "complete": 72,
+        "cases": []
+      }
+    ]
+  }
+}

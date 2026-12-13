@@ -10,7 +10,7 @@ export const limits = {
   bytes: 12 * 1024 * 1024,
   characters: 1_200_000,
   entries: 6000,
-  pages: 125,
+  pages: 200,
   projectEntries: 24000,
 }
 type Format = 'Text' | 'PDF' | 'CSV' | 'Markdown'
@@ -142,12 +142,25 @@ function lines(text: string, context: Context, push: (e: Entry) => void, page?: 
       }
     }
     if (quote.length > 4096) return passage(quote)
+    // A hard wrap does not remove a qualifier, e.g. “Excluding the
+    // acquired business from March 1,\n2028, revenue was ...”. Do not
+    // promote that continuation to a consolidated measurement.
+    if (page && i > 0 && /^(?:\d{4}\b|[a-z])/.test(quote)) {
+      const prefix = rows
+        .slice(Math.max(0, i - 2), i)
+        .join(' ')
+        .slice(-512)
+      if (/\b(?:excluding|adjusted for|on a pro forma basis)\b[^.!?]*$/i.test(prefix)) return passage(quote)
+    }
+    // Do not default unqualified '$' in mixed-currency prose to USD.
+    // Only a separately aligned, explicitly denominated table can settle it.
+    if (ctx.localDollar && /(^|[^a-z])\$/i.test(quote)) return passage(quote)
     if (discussingSegments || /^(?:(?:now|next)[, ]+(?:to|the) |.{0,60}\bsegment[.:])/i.test(quote))
       return passage(quote)
     // Prefer a complete typed field before splitting text at punctuation.
     const labeled = field(quote, locator, ctx)
     if (labeled && typeof labeled.value === 'number' && /[:=\t]/.test(quote)) return push(labeled)
-    const sentences = quote.split(/(?<=[.!?])\s+(?=[A-Z])/)
+    const sentences = quote.split(/(?<=[.!?])(?<!\b[A-Z]\.[A-Z]\.)\s+(?=[A-Z])/)
     const parsed = sentences.map((s) => claim(s, locator, ctx))
     if (parsed.some((group) => group.length)) {
       parsed.forEach((items, index) => {
@@ -181,9 +194,56 @@ export function parseText(
   }
   if (format === 'CSV') csv(text, context, push)
   else if (format === 'PDF') {
+    // Explicit currency-and-magnitude headings in reports make a bare
+    // summary ambiguous. Decline it; never borrow an exponent. Page-local
+    // trailing footers ("Dollar amounts in millions ...") stay page-local.
+    context.mixedScale =
+      /(?:^|[\n\f])[ \t]*\(?\s*(?:(?:in )?(?:billions|millions|thousands) of (?:U\.?S\.?|Canadian|United States) dollars\b|in (?:[A-Z]{3}|[$€£]) (?:billions|millions|thousands)\b)/i.test(
+        text,
+      )
+    context.localDollar =
+      /\b(?:amounts? (?:are )?(?:expressed )?in|(?:thousands|millions|billions) of)\s+(?:Canadian|Australian|New Zealand) dollars\b/i.test(
+        text,
+      )
     const pages = text.split('\f')
-    if (pages.length > limits.pages) throw Error('PDF exceeds 125 pages. Import an excerpt.')
-    pages.forEach((page, i) => lines(page, context, push, i + 1))
+    if (pages.length > limits.pages)
+      throw Error('PDF exceeds ' + limits.pages + ' pages. Import an excerpt.')
+    pages.forEach((page, i) => {
+      if (pages.length <= 125) return lines(page, context, push, i + 1)
+      // Longer reports often line-wrap every sentence. Pack only adjacent
+      // *verbatim* prose from the same page. No table, assertion, field,
+      // chunk fragment or page boundary may be joined to another entry.
+      const rows = page.split('\n')
+      let prev: Entry | undefined,
+        first = 0,
+        last = 0
+      lines(
+        page,
+        context,
+        (entry) => {
+          const at = entry.prose ? Number(entry.locator.match(/Line (\d+)$/)?.[1]) : 0
+          const exact = !!at && rows[at - 1] === entry.quote
+          if (
+            exact &&
+            prev &&
+            last + 1 === at &&
+            entry.entity === prev.entity &&
+            entry.period === prev.period &&
+            prev.quote.length + 1 + entry.quote.length <= 560
+          ) {
+            prev.quote += '\n' + entry.quote
+            prev.value = prev.quote
+            prev.locator = 'Page ' + (i + 1) + ' · Line ' + first + '–' + at
+            last = at
+            return
+          }
+          push(entry)
+          prev = exact ? entry : undefined
+          first = last = at
+        },
+        i + 1,
+      )
+    })
   } else lines(text, context, push)
   if (!entries.length) throw Error('No extractable text or non-empty values were found.')
   const inputHints = Object.entries(hints)

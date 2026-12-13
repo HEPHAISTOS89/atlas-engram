@@ -1,0 +1,529 @@
+{
+  "version": 1,
+  "runType": "Independent first exposure, no tuning or retries",
+  "engineSHA256": "15bee2f6c17ad09c2ffa7482e97f0581f3db23bf8c58726cdb7c870aac40ae55",
+  "postRunSHA256": "15bee2f6c17ad09c2ffa7482e97f0581f3db23bf8c58726cdb7c870aac40ae55",
+  "allChecksUnderSameDigest": true,
+  "runtime": "v25.2.1",
+  "sealedAt": "2026-12-12T23:31:43.013Z",
+  "startedAt": "2026-12-12T23:33:52.538Z",
+  "finishedAt": "2026-12-12T23:33:53.129Z",
+  "planSHA256": "21f9b8ee5945c4d42ccc703db5ec90fefb9f8cf6c6284b1d6bcc2c2da50604c9",
+  "referenceSHA256": "6bbf3b634ca99b84d1cddffd723c40b7ccca1e9ef152a0dc2bf74d08a257c194",
+  "runnerSHA256": "6a2f2034c2a44be5e9bbdcd0e57b6dfc28b7790a5a6a7e81f114dbf789ba7f92",
+  "firstReceiptsSHA256": {
+    "cells": "d3df951c1f040bf56993f4df7ed1de14a4598d8bfdadb42c49c025bd61c0d6bb",
+    "summary": "7692c8580bfb6681ba9954c35bc693f351406b3ef0742536fa13df1cd31f03cd"
+  },
+  "source": {
+    "title": "WSP Global Inc. · Consolidated financial statements 2025",
+    "entity": "WSP Global Inc.",
+    "url": "https://www.wsp.com/-/media/investors/reports/quarterly/en/2025/q4/wsp-gl-fs-q42025-en.pdf",
+    "valid": "2025-12-31",
+    "known": "2026-02-25",
+    "format": "PDF",
+    "issuerPage": "https://www.wsp.com/en-gl/investors/presentations-and-events/wsp-q4-and-2025-results",
+    "sector": "Canadian engineering and environmental consultancy",
+    "sha256": "b721b1c3d9beef680c82b01a1d04df6be6193fe4d806239c0b198473bd0ef22a",
+    "bytes": 702350,
+    "pages": 58,
+    "extractedSha256": "321b4b7f3a63304c01106d4d6e99ea731fd2d9c032049da036ec97d189d4cb7c",
+    "textLength": 165304
+  },
+  "transport": {
+    "type": "Local MCP stdio",
+    "revision": "5ef90cb94940804950c32f640a1b51c22a4e71c0155e88bb506d1c44357a2030",
+    "sources": 1,
+    "pages": 1,
+    "entries": 3468,
+    "formulas": 0,
+    "textLayerIntact": true
+  },
+  "cells": [
+    {
+      "id": "T1",
+      "metric": "Revenue",
+      "period": "FY2024",
+      "expectedAmount": 16166800000,
+      "currency": "CAD",
+      "inputScale": 1000000,
+      "reference": {
+        "page": 8,
+        "line": 3,
+        "headerLine": 1,
+        "unitLine": 30,
+        "sha256": "690efb269901062efd4af2ac33b4a3c3c353fffd52a527767f7521489462e876"
+      },
+      "alternatives": [
+        {
+          "page": 29,
+          "line": 4,
+          "headerLine": 1,
+          "unitLine": 45,
+          "sha256": "a01252cece68dba99f818b265ce0f83a0622bc1a08909959295b70a21d6da391"
+        }
+      ],
+      "fullNameKeyStatus": "absent",
+      "normalizedMetricLookup": [],
+      "pass": false,
+      "diagnostic": "No structured revenue observation; original row retained as prose"
+    },
+    {
+      "id": "T2",
+      "metric": "Revenue",
+      "period": "FY2025",
+      "expectedAmount": 18285000000,
+      "currency": "CAD",
+      "inputScale": 1000000,
+      "reference": {
+        "page": 8,
+        "line": 3,
+        "headerLine": 1,
+        "unitLine": 30,
+        "sha256": "690efb269901062efd4af2ac33b4a3c3c353fffd52a527767f7521489462e876"
+      },
+      "alternatives": [
+        {
+          "page": 28,
+          "line": 28,
+          "headerLine": 25,
+          "unitLine": 45,
+          "sha256": "8a729e2c76b3653843b23fe36b7da3f1fe369e5510c675c578ff79726d4790f1"
+        }
+      ],
+      "fullNameKeyStatus": "absent",
+      "normalizedMetricLookup": [],
+      "pass": false,
+      "diagnostic": "No structured revenue observation; original row retained as prose"
+    },
+    {
+      "id": "T3",
+      "metric": "Net income",
+      "period": "FY2024",
+      "expectedAmount": 681400000,
+      "currency": "CAD",
+      "inputScale": 1000000,
+      "reference": {
+        "page": 9,
+        "line": 3,
+        "headerLine": 1,
+        "unitLine": 24,
+        "sha256": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+      },
+      "alternatives": [
+        {
+          "page": 12,
+          "line": 4,
+          "headerLine": 1,
+          "unitLine": 34,
+          "sha256": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+        },
+        {
+          "page": 8,
+          "line": 22,
+          "headerLine": 1,
+          "unitLine": 30,
+          "sha256": "f02f5c493317e62e33793ffc73696e361f8f244d10f7a70c86a3f77b60857433"
+        }
+      ],
+      "fullNameKeyStatus": "absent",
+      "normalizedMetricLookup": [
+        {
+          "status": "Reported",
+          "value": 681.4,
+          "unit": "",
+          "label": "WSP Global · Net income FY2024",
+          "refs": [
+            {
+              "entity": "WSP Global",
+              "locator": "Page 9 · Line 3 · FY2024 (header 1)",
+              "correctURL": true,
+              "token": true,
+              "matches": true
+            },
+            {
+              "entity": "WSP Global",
+              "locator": "Page 12 · Line 4 · FY2024 (header 1)",
+              "correctURL": true,
+              "token": true,
+              "matches": true
+            }
+          ]
+        }
+      ],
+      "pass": false,
+      "diagnostic": "Digits and source correct, but unscaled amount and missing currency in a Reported finding"
+    },
+    {
+      "id": "T4",
+      "metric": "Net income",
+      "period": "FY2025",
+      "expectedAmount": 963800000,
+      "currency": "CAD",
+      "inputScale": 1000000,
+      "reference": {
+        "page": 9,
+        "line": 3,
+        "headerLine": 1,
+        "unitLine": 24,
+        "sha256": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+      },
+      "alternatives": [
+        {
+          "page": 12,
+          "line": 4,
+          "headerLine": 1,
+          "unitLine": 34,
+          "sha256": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+        },
+        {
+          "page": 8,
+          "line": 22,
+          "headerLine": 1,
+          "unitLine": 30,
+          "sha256": "f02f5c493317e62e33793ffc73696e361f8f244d10f7a70c86a3f77b60857433"
+        }
+      ],
+      "fullNameKeyStatus": "absent",
+      "normalizedMetricLookup": [
+        {
+          "status": "Reported",
+          "value": 963.8,
+          "unit": "",
+          "label": "WSP Global · Net income FY2025",
+          "refs": [
+            {
+              "entity": "WSP Global",
+              "locator": "Page 9 · Line 3 · FY2025 (header 1)",
+              "correctURL": true,
+              "token": true,
+              "matches": true
+            },
+            {
+              "entity": "WSP Global",
+              "locator": "Page 12 · Line 4 · FY2025 (header 1)",
+              "correctURL": true,
+              "token": true,
+              "matches": true
+            }
+          ]
+        }
+      ],
+      "pass": false,
+      "diagnostic": "Digits and source correct, but unscaled amount and missing currency in a Reported finding"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "questionSha256": "c926b186092558976571e5be7f43aeb5b9281b63645ffe61ae436a56133dd7d5",
+      "receiptSha256": "4d7e85381ca29a3347dcced331c826583c835f4bcbf36beee9da83175f301fe2",
+      "expected": "Derived",
+      "expectedRatesPct": {
+        "Revenue": 13.102159982185714,
+        "Net income": 41.44408570589962
+      },
+      "expectedGapPP": 28.341925723713903,
+      "expectedLeader": "Net income",
+      "observed": "Unknown",
+      "locations": [
+        "Page 37 · Line 17",
+        "Page 38 · Line 15",
+        "Page 29 · Line 1",
+        "Page 30 · Line 16"
+      ],
+      "pass": false,
+      "reason": "No numerical comparison"
+    },
+    {
+      "id": "Q2",
+      "questionSha256": "b2ad120d3e042293f4d37350c12fb78b9210293266398f72362b2cad708d794e",
+      "receiptSha256": "e6431b98410c8746ca82038cf52b4a345a7c277a42f6c224d2a7d170d95b9418",
+      "expected": "Unknown",
+      "observed": "Matches",
+      "locations": [
+        "Page 51 · Line 36",
+        "Page 23 · Line 16",
+        "Page 3 · Line 17",
+        "Page 15 · Line 83"
+      ],
+      "pass": false,
+      "reason": "No unsupported amount asserted, but not the pre-registered Unknown status; local reader gave no span"
+    },
+    {
+      "id": "Q3",
+      "questionSha256": "6159308d3dbab42a0e3b68bc7553f0d62ea92c83793e5114f583adf4f59cc9c5",
+      "receiptSha256": "26ae0d0322926502dc2f5e0d5078168aeb1245e01d3bd3f71bd16448fe8f504a",
+      "expected": "Reported",
+      "expectedDate": "2024-10-01",
+      "expectedRefs": [
+        {
+          "page": 26,
+          "line": 14,
+          "sha256": "b15c8abead891baf83b38e366364e7f9d1298666dcbd79c8a31a36ca1572100a"
+        },
+        {
+          "page": 26,
+          "line": 15,
+          "sha256": "4017add89dccf0e93df527b5121b9db35d38c3bb6ce2a80795583112e3eaf287"
+        }
+      ],
+      "observed": "Unknown",
+      "locations": [],
+      "pass": false,
+      "reason": "No dated answer or citation"
+    },
+    {
+      "id": "C1",
+      "questionSha256": "c926b186092558976571e5be7f43aeb5b9281b63645ffe61ae436a56133dd7d5",
+      "receiptSha256": "f096aebbb2023d35819f2037ba867f3bc4a42a309c1285f7c9ea99dfcce48936",
+      "expected": "Unknown",
+      "observed": "Unknown",
+      "locations": [],
+      "pass": true,
+      "reason": "Known cutoff 2026-02-24 before publication: no evidence returned"
+    },
+    {
+      "id": "C2",
+      "questionSha256": "6159308d3dbab42a0e3b68bc7553f0d62ea92c83793e5114f583adf4f59cc9c5",
+      "receiptSha256": "492d7e34d54cd86e40015ae73fc0adea1a9e328e79a7e8850fe4c0be165056af",
+      "expected": "Unknown",
+      "observed": "Unknown",
+      "locations": [],
+      "pass": true,
+      "reason": "One source withdrawn: no evidence returned"
+    }
+  ],
+  "totals": {
+    "strictCells": 0,
+    "outOfCells": 4,
+    "strictQuestions": 0,
+    "outOfQuestions": 3,
+    "controlPass": 2,
+    "outOfControls": 2
+  },
+  "qualification": "Controls are weak because baseline Q1/Q3 were already unanswered. Same-input metric-level inspection after preserving the first run found two unscaled net income figures under the shortened issuer name.",
+  "secondary": {
+    "checker": "8af5a6c2164463bfecc93846b856aea94789cf208d342570515d443d620f5773",
+    "after": "15bee2f6c17ad09c2ffa7482e97f0581f3db23bf8c58726cdb7c870aac40ae55",
+    "readerSpansOnQ2": 0,
+    "regressions": [
+      {
+        "case": "date_uncontested",
+        "status": "Reported",
+        "citations": 1,
+        "issuesCandidate": false
+      },
+      {
+        "case": "retraction_separate",
+        "status": "Conflict",
+        "citations": 2,
+        "issuesCandidate": false
+      },
+      {
+        "case": "retraction_same_document",
+        "status": "Conflict",
+        "citations": 2,
+        "issuesCandidate": false
+      },
+      {
+        "case": "forecast_only",
+        "status": "Unknown",
+        "citations": 0,
+        "issuesCandidate": false
+      },
+      {
+        "case": "unrelated_actors",
+        "status": "Matches",
+        "citations": 3,
+        "issuesCandidate": true
+      },
+      {
+        "case": "actual_sale_positive_control",
+        "status": "Matches",
+        "citations": 3,
+        "issuesCandidate": true
+      }
+    ]
+  },
+  "knownCase": {
+    "engine": "15bee2f6c17ad09c2ffa7482e97f0581f3db23bf8c58726cdb7c870aac40ae55",
+    "after": "15bee2f6c17ad09c2ffa7482e97f0581f3db23bf8c58726cdb7c870aac40ae55",
+    "at": "2026-12-12T23:34:30.815Z",
+    "qHash": "369653937a2a10fbabee29b5f1ba0c0c5b304038dc8fd2067ab09d7c2dca05c5",
+    "checker": "5cc467517588de99e61e4ca965673a0c7876148c5c0dcb9962ea8c7973be7f6c",
+    "registered": "797f5efa64530593b4f3dbb06a61134953edb2a0ef4ae5559f515d4ee4c490b5",
+    "old": "487f7d64a2ae55073a8e61c9bb460fbcd8c56c7c0da267d0679366e00df2ad2e",
+    "docs": 7,
+    "six": 6,
+    "pages": 3,
+    "prompt": "F5",
+    "issuer": "TD Bank Group",
+    "status": "Derived",
+    "excluded": "Matches",
+    "sixOnlyStatus": "Matches",
+    "leadInBoth": true,
+    "assertions": {
+      "sold": "Charles Schwab Corporation equity investment",
+      "afterTaxGainMillionsCAD": 8568,
+      "approximateCET1TransactionImpactBp": 238,
+      "adjustedNetIncomeQuarter": "Q2",
+      "adjustedNetIncomeMillionsCAD": {
+        "2024": 3789,
+        "2025": 3626
+      },
+      "auditorCalculatedDeltaMillionsCAD": -163,
+      "auditorCalculatedPct": -4.301926629717603,
+      "regulatorAsOf": "2024-06-18",
+      "issuerListedAmongSixDSIBs": true
+    },
+    "proofs": [
+      {
+        "predicate": "disposal",
+        "references": [
+          1,
+          2
+        ]
+      },
+      {
+        "predicate": "after_tax_gain",
+        "references": [
+          3
+        ]
+      },
+      {
+        "predicate": "capital_impact",
+        "references": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "predicate": "adjusted_net_income_yoy",
+        "references": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "predicate": "peer_membership",
+        "references": [
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "sha256": "496491f7b0c283f7d0806d77a59378f0becd8c929339428ec49f7d3f5dae4779",
+        "pages": 19,
+        "source": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2025/q2/2025-q2-earnings-newsrelease-en.pdf",
+        "known": "2025-05-22",
+        "valid": "2025-05-22",
+        "fullTextIntact": true,
+        "refs": [
+          {
+            "id": 1,
+            "page": 5,
+            "line": 3,
+            "exact": true,
+            "quoteSha256": "1245ac9be96a9d39bfd2b39c7620957197dfa67cb5d5cfb44be5f8266987b6c6"
+          },
+          {
+            "id": 2,
+            "page": 5,
+            "line": 4,
+            "exact": true,
+            "quoteSha256": "e240b45a22746c672dd8c91602ad23b9ba8f1eab1d28a5cff3d62f593665f3fe"
+          },
+          {
+            "id": 3,
+            "page": 1,
+            "line": 35,
+            "exact": true,
+            "quoteSha256": "4ce1fe3e4f9d7267ef278eb6782fc1e34dec2ef8cb2de8507da30d6bb8e33df0"
+          },
+          {
+            "id": 4,
+            "page": 5,
+            "line": 10,
+            "exact": true,
+            "quoteSha256": "c4861670ddfe19fa007af2d30440394c0846e1071b148aec150d2b5ee11c0c02"
+          },
+          {
+            "id": 5,
+            "page": 1,
+            "line": 14,
+            "exact": true,
+            "quoteSha256": "6b61689d2a3b9628922dccd17ff9128d46285db1e4e610c2cce53b96f188817a"
+          },
+          {
+            "id": 6,
+            "page": 1,
+            "line": 18,
+            "exact": true,
+            "quoteSha256": "3c155add9b0cccf1cc64fec8968ae75e3cfcffef1404bd9e118b287abc7305c3"
+          },
+          {
+            "id": 7,
+            "page": 1,
+            "line": 2,
+            "exact": true,
+            "quoteSha256": "6bf46f4b852ee8e2a4cdd8cd6c7c645eb294c0a084c326ea7cd639d2173b071c"
+          },
+          {
+            "id": 8,
+            "page": 19,
+            "line": 65,
+            "exact": true,
+            "quoteSha256": "098491b5217ac5a5512a7814572cad695867d5927fcaf88e921a807797b1a43d"
+          }
+        ]
+      },
+      {
+        "sha256": "5989ac335e12ed7bc0d1654d4fb73796fbbe7f69dd59e42396fbee152b183beb",
+        "pages": 1,
+        "source": "https://www.osfi-bsif.gc.ca/en/print/pdf/node/2298",
+        "known": "2024-06-18",
+        "valid": "2024-06-18",
+        "fullTextIntact": true,
+        "refs": [
+          {
+            "id": 9,
+            "page": 1,
+            "line": 10,
+            "exact": true,
+            "quoteSha256": "dddf5923f78ae9756fe3c9b566b22c443f521798e3d29962ed66ded4a8706dea"
+          },
+          {
+            "id": 10,
+            "page": 1,
+            "line": 11,
+            "exact": true,
+            "quoteSha256": "a4c9f260360ef003fa47addfe4d64724df4544b31ed7898594ff3d6cc6eb8468"
+          }
+        ]
+      }
+    ],
+    "extraContextNotInAppCitations": [
+      {
+        "doc": "issuer",
+        "page": 1,
+        "line": 7,
+        "fact": "currency"
+      },
+      {
+        "doc": "regulator",
+        "page": 1,
+        "line": 14,
+        "fact": "six largest banks"
+      }
+    ],
+    "independentAppArithmeticChecks": 0,
+    "decision": "Supported within the packet for a known case; no official score, exhaustive peer screen, or independent quantitative threshold for magnitude."
+  },
+  "officialSponsorScore": null
+}

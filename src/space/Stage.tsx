@@ -19,6 +19,7 @@ type Props = {
   children?: ReactNode
 }
 
+const travelTime = 270
 const neutral = (): Pose => ({ yaw: 0, pitch: 0, scale: 1, x: 0, y: 0 })
 const keys = ['yaw', 'pitch', 'scale', 'x', 'y'] as const
 
@@ -36,12 +37,58 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
   const touches = new Map<number, [number, number]>()
   let tapped: string | undefined
   let drag: { x: number; y: number; origin: Pose; moved: boolean; pan: boolean } | undefined
+  let legends: HTMLElement[] = []
   let markers: ReturnType<typeof measure> = []
+  let caption: HTMLElement | null = null
+  let tagWidth = 0
   let focus: SVGGElement | null = null
   let positions: Coordinates[] = []
   let pinch: { distance: number; scale: number } | undefined
   const listeners = new AbortController()
   const { signal } = listeners
+  let instant = false
+  document.addEventListener(
+    'keydown',
+    () => {
+      instant = true
+    },
+    { signal, capture: true },
+  )
+  document.addEventListener(
+    'pointerdown',
+    () => {
+      instant = false
+    },
+    { signal, capture: true },
+  )
+  canvas.addEventListener(
+    'wheel',
+    () => {
+      instant = false
+    },
+    { signal, passive: true },
+  )
+  motion.addEventListener(
+    'change',
+    () => {
+      if (motion.matches) {
+        start = -Infinity
+        paint(true)
+      }
+    },
+    { signal },
+  )
+  window.addEventListener(
+    'blur',
+    () => {
+      touches.clear()
+      drag = undefined
+      pinch = undefined
+      tapped = undefined
+      canvas.classList.remove('moving')
+    },
+    { signal },
+  )
 
   function show(index2: number) {
     if (index2 === index) return
@@ -49,10 +96,58 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
     data.point(index)
   }
 
+  // One label, attached to the same projection used by picking. Never
+  // cover another point; the inspector remains available if no slot fits.
+  function placeCaption(el: HTMLElement) {
+    const i = Number(el.dataset.index)
+    const p = positions[i]
+    const { width, height, points } = data.frame
+    if (!p || !tagWidth || p.x < 0 || p.x > width || p.y < 0 || p.y > height) return false
+    const d = Math.max(16, points[i].size * pose.scale * 1.65) + 8
+    const x = p.x - tagWidth / 2
+    if (x < (width >= 851 ? 104 : 5) || x + tagWidth > width - 5) return false
+    for (const above of [false, true]) {
+      const y = above ? p.y - d - 28 : p.y + d
+      if (y < 6 || y + 28 > height - 38) continue
+      if (
+        positions.some((q, j) => {
+          const r = points[j].size * pose.scale + 4
+          return q.x > x - r && q.x < x + tagWidth + r && q.y > y - r && q.y < y + 28 + r
+        })
+      )
+        continue
+      const side = above ? 'above' : 'below'
+      if (el.dataset.side !== side) el.dataset.side = side
+      el.style.transform = 'translate3d(' + Math.round(x) + 'px,' + Math.round(y) + 'px,0)'
+      return true
+    }
+    return false
+  }
   function draw() {
     scene.highlight(index)
-    const { projected, adjacent } = scene.paint(pose, (performance.now() - start) / 700)
+    const { projected, adjacent, legend } = scene.paint(pose, (performance.now() - start) / travelTime)
     positions = projected
+    if (caption) {
+      const shown = placeCaption(caption)
+      if (caption.hidden === shown) caption.hidden = !shown
+    }
+    legends.forEach((el, i) => {
+      const p = legend[i]
+      if (!p) return
+      el.style.transform =
+        'translate3d(' +
+        Math.max(94, p.x - data.frame.width * 0.142).toFixed(1) +
+        'px,' +
+        Math.max(22, p.y).toFixed(1) +
+        'px,0) translate(-100%, -50%)'
+      el.hidden =
+        p.x < 85 ||
+        p.y < -1 ||
+        p.y > data.frame.height - 16 ||
+        pose.scale > 1.1 ||
+        Math.abs(pose.yaw) > 0.24 ||
+        Math.abs(pose.pitch) > 0.14
+    })
     annotate(markers, data.frame, positions, pose.scale, index, adjacent)
     if (focus) {
       const p = positions[Number(focus.dataset.index)]
@@ -62,14 +157,14 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
 
   function paint(now = false) {
     cancelAnimationFrame(raf)
-    if (now || motion.matches) {
+    if (now || instant || motion.matches) {
       Object.assign(pose, target)
       draw()
       return
     }
     let last = performance.now()
     function move(time: number) {
-      const k = 1 - Math.exp(-clamp(time - last, 5, 50) / 62)
+      const k = 1 - Math.exp(-clamp(time - last, 5, 50) / 34)
       last = time
       let again = false
       for (const key of keys) {
@@ -82,7 +177,7 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
         }
       }
       draw()
-      if (again || time - start < 700) raf = requestAnimationFrame(move)
+      if (again || time - start < travelTime) raf = requestAnimationFrame(move)
     }
     raf = requestAnimationFrame(move)
   }
@@ -90,6 +185,18 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
   // The focused projection keeps both principal inputs in view. The universe
   // and cover have no such constraint and can turn entirely around.
   function turn(yaw: number, pitch: number) {
+    if (data.frame.view === 'cover') {
+      target.pitch = clamp(pitch, -0.32, 0.32)
+      target.yaw = clamp(yaw, -1.18, 1.18)
+      return
+    }
+    if (data.frame.view === 'plate') {
+      target.yaw = clamp(yaw, -1.1, 1.1)
+      // The plates already slope in world space. Near -0.24 radians a
+      // whole sheet projects onto a line and distinct hit targets coincide.
+      target.pitch = clamp(pitch, -0.105, 0.235)
+      return
+    }
     const limit = data.frame.view === 'trace'
     target.yaw = limit ? clamp(yaw, -0.77, 0.77) : yaw
     target.pitch = limit ? clamp(pitch, -0.48, 0.48) : clamp(pitch, -Math.PI / 2, Math.PI / 2)
@@ -126,7 +233,7 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
   canvas.addEventListener(
     'pointerdown',
     (ev) => {
-      if (ev.button !== 0) return
+      if (ev.button !== 0 || touches.size >= (data.rescale ? 2 : 1)) return
       tapped = undefined
       canvas.setPointerCapture(ev.pointerId)
       touches.set(ev.pointerId, [ev.clientX, ev.clientY])
@@ -171,7 +278,8 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
       if (drag.pan) pan(drag.origin.x + dx, drag.origin.y + dy)
       else {
         const speed = (data.frame.view === 'trace' ? 0.85 : 1.9) / Math.max(data.frame.radius, 64)
-        turn(drag.origin.yaw + dx * speed, drag.origin.pitch - dy * speed)
+        const tilt = data.frame.view === 'plate' ? 0.32 : 1
+        turn(drag.origin.yaw + dx * speed, drag.origin.pitch - dy * speed * tilt)
       }
       paint(true)
     },
@@ -223,7 +331,7 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
         data.rescale(target.scale * (ev.key === '-' ? 0.8 : 1.25))
       } else if (x || y) {
         if (ev.shiftKey && data.rescale) pan(target.x + x * 38, target.y + y * 38)
-        else turn(target.yaw + x * 0.24, target.pitch - y * 0.22)
+        else turn(target.yaw + x * 0.24, target.pitch - y * (data.frame.view === 'plate' ? 0.055 : 0.22))
       } else return
       ev.preventDefault()
       paint(true)
@@ -256,10 +364,16 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
     const changed = first || previous.frame !== data.frame
     const reset = data.reset !== previous.reset
     if (changed) {
-      const transition = scene.replace(data.frame, !motion.matches)
+      const transition = scene.replace(data.frame, !motion.matches && !instant)
       if (transition !== 'continue') start = transition === 'start' ? performance.now() : -Infinity
       markers = measure(root)
+      legends = Array.from(root.querySelectorAll<HTMLElement>('.shelf-label'))
       focus = root.querySelector<SVGGElement>('.space-picker')
+      caption = root.querySelector<HTMLElement>('.layer-caption')
+    }
+    if (caption && (changed || previous.hover !== data.hover)) {
+      caption.hidden = false
+      tagWidth = caption.offsetWidth
     }
     index = data.hover < data.frame.points.length ? data.hover : -1
     if (reset || previous.frame.view !== data.frame.view) {
@@ -282,13 +396,25 @@ function connect(root: HTMLDivElement, canvas: HTMLCanvasElement, make: typeof a
         Object.assign(pose, target)
       }
     }
-    if (first && !motion.matches && data.frame.view === 'plate') {
-      pose.yaw = -0.49
-      pose.pitch = 0.15
-      pose.scale = 0.947
+    if (
+      (first || previous.frame.view !== data.frame.view) &&
+      !instant &&
+      !motion.matches &&
+      data.frame.view === 'plate' &&
+      document.documentElement.dataset.input !== 'keys'
+    ) {
+      pose.yaw = -0.13
+      pose.pitch = 0.046
+      pose.scale = 0.96
+    }
+    if (first && !motion.matches && data.frame.view === 'cover') {
+      pose.yaw = -0.12
+      pose.pitch = -0.045
+      pose.scale = 0.98
     }
     if (changed || previous.hover !== data.hover) draw()
-    if (keys.some((key) => pose[key] !== target[key]) || start + 700 > performance.now()) paint(false)
+    if (keys.some((key) => pose[key] !== target[key]) || start + travelTime > performance.now())
+      paint(false)
     root.dataset.ready = 'true'
   }
   apply(initial, true)
@@ -332,7 +458,17 @@ export function Stage(props: Props) {
     }
   }, [])
   return (
-    <div ref={node} className={'space-stage ' + props.frame.view}>
+    <div
+      ref={node}
+      className={
+        'space-stage ' +
+        (props.frame.view === 'cover'
+          ? 'plate cover'
+          : props.frame.view === 'plate'
+            ? 'layers'
+            : props.frame.view)
+      }
+    >
       <canvas
         tabIndex={0}
         aria-label={props.label}

@@ -1,0 +1,1311 @@
+{
+  "type": "First blind run, two official annual reports in one local MCP collection. Not the sponsor dataset.",
+  "frozen": {
+    "engine": "aada8b2014a5cf08bf8181b951886872b132012e50bbac72f99579ec4d5b3764",
+    "engineAfter": "aada8b2014a5cf08bf8181b951886872b132012e50bbac72f99579ec4d5b3764",
+    "allChecksUsedSameEngine": true,
+    "sealedAt": "2026-12-12T23:39:40.279Z",
+    "started": "2026-12-12T23:40:26.132Z",
+    "finished": "2026-12-12T23:40:28.511Z",
+    "plan": "5fd6b930b78eec91134f7e950dc12f01aff5c1e5d1b9762a03a28df7e5c706de",
+    "reference": "66eaad65b9a0c3648211acef5fbb0709fc6ae1457185df246688969816d28e28",
+    "runner": "da7b2b4962e5871ce9724d8cd8e2a1c879f5faa8abd146ee0897e2fc014e3131",
+    "receipts": [
+      "10d234b5d08fad4325555f73f1cdc96654059d6f3e5a07c8d2c7835a396d706a",
+      "74fac88d19eb07c1bbfc66089d1dfbc9359abcdfa9e583d404bbd64e52851964"
+    ],
+    "runtime": "v25.2.1"
+  },
+  "documents": [
+    {
+      "id": "A",
+      "sector": "Oilseed processing and international agricultural commodities",
+      "title": "Bunge Global SA · Annual Report 2025",
+      "entity": "Bunge Global SA",
+      "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+      "valid": "2025-12-31",
+      "known": "2026-07-01",
+      "format": "PDF",
+      "scale": 1000000,
+      "issuerPage": "https://investors.bunge.com/",
+      "receipt": {
+        "id": "A",
+        "sha256": "4760d4d737359b19e471e3edc116ea8ee5e2a96694854a34564af430176e5284",
+        "textSHA256": "e15f22e957da4f8cdf77b07cfcc170b81d7c4425bed7ff5b98cbcdd0dcd08aeb",
+        "bytes": 2387428,
+        "textLength": 637148,
+        "pages": 186
+      },
+      "entries": 1412
+    },
+    {
+      "id": "B",
+      "sector": "Funeral and cemetery services",
+      "title": "Service Corporation International · Annual Report 2025",
+      "entity": "Service Corporation International",
+      "url": "https://sciannualmeeting.com/media/chjnaibt/SCIAnnualReport2025.pdf",
+      "valid": "2025-12-31",
+      "known": "2026-07-01",
+      "format": "PDF",
+      "scale": 1000,
+      "issuerPage": "https://sciannualmeeting.com/",
+      "receipt": {
+        "id": "B",
+        "sha256": "ada1aba65c5c8aba3dd83d7b8a14972d27a8749f71f18997e518c51a70c060c1",
+        "textSHA256": "dde27e5a829f62694bbb394991ea4c5f4928f8ef6504c991869eb78fd24411b1",
+        "bytes": 3872412,
+        "textLength": 312371,
+        "pages": 93
+      },
+      "entries": 4311
+    }
+  ],
+  "transport": {
+    "mcp": "local stdio",
+    "pages": 1,
+    "documents": 2,
+    "entries": 5723,
+    "preservedTextHashes": true,
+    "rules": 0,
+    "packetSHA256": "89047dc0562549c96d12081d11a64632bf5dd10db8641356ca298a1c37b5640d",
+    "valid": "2026-12-12",
+    "known": "2026-12-12",
+    "elapsedMs": {
+      "loadPDF": 1120.519417,
+      "mcpAndIndex": 285.6593750000002,
+      "queriesAndReceipts": 972.7989579999999
+    }
+  },
+  "totals": {
+    "cells": [
+      7,
+      8
+    ],
+    "questions": [
+      4,
+      6
+    ],
+    "negativeControls": [
+      3,
+      3
+    ]
+  },
+  "cells": [
+    {
+      "id": "A1",
+      "period": "FY2024",
+      "metric": "Revenue",
+      "expected": 53108000000,
+      "currency": "USD",
+      "expectedLocation": {
+        "page": 85,
+        "line": 8,
+        "head": 7,
+        "units": 5,
+        "sha256": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+      },
+      "additionalAllowedLocations": [
+        {
+          "page": 154,
+          "line": 10,
+          "head": 3,
+          "units": 3,
+          "sha256": "ea595a180aef9a38924b07298510d4a7586c0ab81c50d762a3b1d447b78ab55a"
+        },
+        {
+          "page": 154,
+          "line": 20,
+          "head": 14,
+          "units": 14,
+          "sha256": "ea595a180aef9a38924b07298510d4a7586c0ab81c50d762a3b1d447b78ab55a"
+        },
+        {
+          "page": 152,
+          "line": 68,
+          "head": 42,
+          "units": 43,
+          "sha256": "cace316373caaff8e3891bd226e3e03ce2631c56fe42d97d80666128428a0598"
+        },
+        {
+          "page": 155,
+          "line": 42,
+          "head": 23,
+          "units": 24,
+          "sha256": "54d2045c83e3eb783bf4eb329f1d233c00f0aaf3a776b0994f83516eaf7762ab"
+        },
+        {
+          "page": 156,
+          "line": 20,
+          "head": 19,
+          "units": 3,
+          "sha256": "4b65873006ad3fd34154ec70568a2427da2b291e170ed87b3e010e7e59dd35ec"
+        }
+      ],
+      "observed": [
+        {
+          "label": "Bunge Global SA · Revenue FY2024",
+          "status": "Reported",
+          "amount": 53108000000,
+          "unit": "USD",
+          "evidence": [
+            {
+              "page": 85,
+              "line": 8,
+              "locator": "Page 85 · Line 8 · FY2024 (header 4–7, units 5)",
+              "document": "A",
+              "matchedValue": 53108000000,
+              "unit": "USD",
+              "lineSHA256": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a",
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "A2",
+      "period": "FY2025",
+      "metric": "Revenue",
+      "expected": 70329000000,
+      "currency": "USD",
+      "expectedLocation": {
+        "page": 85,
+        "line": 8,
+        "head": 7,
+        "units": 5,
+        "sha256": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+      },
+      "additionalAllowedLocations": [
+        {
+          "page": 154,
+          "line": 10,
+          "head": 3,
+          "units": 3,
+          "sha256": "ea595a180aef9a38924b07298510d4a7586c0ab81c50d762a3b1d447b78ab55a"
+        },
+        {
+          "page": 154,
+          "line": 20,
+          "head": 14,
+          "units": 14,
+          "sha256": "ea595a180aef9a38924b07298510d4a7586c0ab81c50d762a3b1d447b78ab55a"
+        },
+        {
+          "page": 152,
+          "line": 27,
+          "head": 1,
+          "units": 2,
+          "sha256": "c2e7aefc1284b61767b96cabaebbca453d3d0dcdc478d89678cccacdc1c37a58"
+        },
+        {
+          "page": 155,
+          "line": 22,
+          "head": 3,
+          "units": 4,
+          "sha256": "3c7391f3bf00ca283902a1c3835c3e890f6256e9a652022d59e5a530457f643b"
+        },
+        {
+          "page": 156,
+          "line": 5,
+          "head": 4,
+          "units": 3,
+          "sha256": "ab0c37c0de5abe9a1c750118a5c9297db59428eb12379307dd5a61c233c52c97"
+        }
+      ],
+      "observed": [
+        {
+          "label": "Bunge Global SA · Revenue FY2025",
+          "status": "Reported",
+          "amount": 70329000000,
+          "unit": "USD",
+          "evidence": [
+            {
+              "page": 85,
+              "line": 8,
+              "locator": "Page 85 · Line 8 · FY2025 (header 4–7, units 5)",
+              "document": "A",
+              "matchedValue": 70329000000,
+              "unit": "USD",
+              "lineSHA256": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a",
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "A3",
+      "period": "FY2024",
+      "metric": "Net income",
+      "expected": 1188000000,
+      "currency": "USD",
+      "expectedLocation": {
+        "page": 85,
+        "line": 21,
+        "head": 7,
+        "units": 5,
+        "sha256": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d"
+      },
+      "additionalAllowedLocations": [
+        {
+          "page": 86,
+          "line": 6,
+          "head": 5,
+          "units": 3,
+          "sha256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "page": 88,
+          "line": 7,
+          "head": 5,
+          "units": 3,
+          "sha256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "page": 156,
+          "line": 24,
+          "head": 19,
+          "units": 3,
+          "sha256": "d3c539ee37e388454b1fbae3bb0a38001e8033bea6f53b09b08355ed04ff5f6c"
+        }
+      ],
+      "observed": [
+        {
+          "label": "Bunge Global SA · Net income FY2024",
+          "status": "Reported",
+          "amount": 1188000000,
+          "unit": "USD",
+          "evidence": [
+            {
+              "page": 85,
+              "line": 21,
+              "locator": "Page 85 · Line 21 · FY2024 (header 4–7, units 5)",
+              "document": "A",
+              "matchedValue": 1188000000,
+              "unit": "USD",
+              "lineSHA256": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d",
+              "pass": true
+            },
+            {
+              "page": 86,
+              "line": 6,
+              "locator": "Page 86 · Line 6 · FY2024 (header 5, units 3)",
+              "document": "A",
+              "matchedValue": 1188000000,
+              "unit": "USD",
+              "lineSHA256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3",
+              "pass": true
+            },
+            {
+              "page": 88,
+              "line": 7,
+              "locator": "Page 88 · Line 7 · FY2024 (header 5, units 3)",
+              "document": "A",
+              "matchedValue": 1188000000,
+              "unit": "USD",
+              "lineSHA256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3",
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "A4",
+      "period": "FY2025",
+      "metric": "Net income",
+      "expected": 843000000,
+      "currency": "USD",
+      "expectedLocation": {
+        "page": 85,
+        "line": 21,
+        "head": 7,
+        "units": 5,
+        "sha256": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d"
+      },
+      "additionalAllowedLocations": [
+        {
+          "page": 86,
+          "line": 6,
+          "head": 5,
+          "units": 3,
+          "sha256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "page": 88,
+          "line": 7,
+          "head": 5,
+          "units": 3,
+          "sha256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "page": 156,
+          "line": 9,
+          "head": 4,
+          "units": 3,
+          "sha256": "dd654dc05c56b936a511d2d061895ed40c0c05d337ab84df09dc367c2c147982"
+        }
+      ],
+      "observed": [
+        {
+          "label": "Bunge Global SA · Net income FY2025",
+          "status": "Conflict",
+          "amount": null,
+          "unit": "",
+          "evidence": [
+            {
+              "page": 42,
+              "line": 41,
+              "locator": "Page 42 · Line 41",
+              "document": "A",
+              "matchedValue": 22000000,
+              "unit": "USD",
+              "lineSHA256": "8d2bffb6813b43601c9b759abd59122caf042e6d2cc158a22a76d2c3fc5f12dd",
+              "pass": false
+            },
+            {
+              "page": 85,
+              "line": 21,
+              "locator": "Page 85 · Line 21 · FY2025 (header 4–7, units 5)",
+              "document": "A",
+              "matchedValue": 843000000,
+              "unit": "USD",
+              "lineSHA256": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d",
+              "pass": true
+            },
+            {
+              "page": 86,
+              "line": 6,
+              "locator": "Page 86 · Line 6 · FY2025 (header 5, units 3)",
+              "document": "A",
+              "matchedValue": 843000000,
+              "unit": "USD",
+              "lineSHA256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3",
+              "pass": true
+            },
+            {
+              "page": 88,
+              "line": 7,
+              "locator": "Page 88 · Line 7 · FY2025 (header 5, units 3)",
+              "document": "A",
+              "matchedValue": 843000000,
+              "unit": "USD",
+              "lineSHA256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3",
+              "pass": true
+            }
+          ],
+          "pass": false
+        }
+      ],
+      "pass": false
+    },
+    {
+      "id": "B1",
+      "period": "FY2024",
+      "metric": "Revenue",
+      "expected": 4186379000,
+      "currency": "USD",
+      "expectedLocation": {
+        "page": 44,
+        "line": 11,
+        "head": 5,
+        "units": 6,
+        "sha256": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+      },
+      "additionalAllowedLocations": [
+        {
+          "page": 79,
+          "line": 33,
+          "head": 3,
+          "units": 4,
+          "sha256": "31792d229680a83d79e4dd78a368b3fa1cb71a3fe92bc1d45ae430194afc11b1"
+        },
+        {
+          "page": 80,
+          "line": 39,
+          "head": 38,
+          "units": 28,
+          "sha256": "7d900a9ff40636831a75acbdfa86beaff3e402a1f757202babb9784dd1e764c3"
+        }
+      ],
+      "observed": [
+        {
+          "label": "Service Corporation International · Revenue FY2024",
+          "status": "Reported",
+          "amount": 4186379000,
+          "unit": "USD",
+          "evidence": [
+            {
+              "page": 44,
+              "line": 11,
+              "locator": "Page 44 · Line 11 · FY2024 (header 3–6, units 6) · currency line 8",
+              "document": "B",
+              "matchedValue": 4186379000,
+              "unit": "USD",
+              "lineSHA256": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091",
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "B2",
+      "period": "FY2025",
+      "metric": "Revenue",
+      "expected": 4309234000,
+      "currency": "USD",
+      "expectedLocation": {
+        "page": 44,
+        "line": 11,
+        "head": 5,
+        "units": 6,
+        "sha256": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+      },
+      "additionalAllowedLocations": [
+        {
+          "page": 79,
+          "line": 33,
+          "head": 3,
+          "units": 4,
+          "sha256": "31792d229680a83d79e4dd78a368b3fa1cb71a3fe92bc1d45ae430194afc11b1"
+        },
+        {
+          "page": 80,
+          "line": 30,
+          "head": 29,
+          "units": 28,
+          "sha256": "92432ff0eb605683a567da7e8c8bd1328578036a0b292be0ad6e869c040f3d80"
+        }
+      ],
+      "observed": [
+        {
+          "label": "Service Corporation International · Revenue FY2025",
+          "status": "Reported",
+          "amount": 4309234000,
+          "unit": "USD",
+          "evidence": [
+            {
+              "page": 44,
+              "line": 11,
+              "locator": "Page 44 · Line 11 · FY2025 (header 3–6, units 6) · currency line 8",
+              "document": "B",
+              "matchedValue": 4309234000,
+              "unit": "USD",
+              "lineSHA256": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091",
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "B3",
+      "period": "FY2024",
+      "metric": "Net income",
+      "expected": 518753000,
+      "currency": "USD",
+      "expectedLocation": {
+        "page": 44,
+        "line": 27,
+        "head": 5,
+        "units": 6,
+        "sha256": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142"
+      },
+      "additionalAllowedLocations": [
+        {
+          "page": 45,
+          "line": 7,
+          "head": 5,
+          "units": 6,
+          "sha256": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3"
+        },
+        {
+          "page": 47,
+          "line": 5,
+          "head": 52,
+          "units": 53,
+          "sha256": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3"
+        }
+      ],
+      "observed": [
+        {
+          "label": "Service Corporation International · Net income FY2024",
+          "status": "Reported",
+          "amount": 518753000,
+          "unit": "USD",
+          "evidence": [
+            {
+              "page": 44,
+              "line": 27,
+              "locator": "Page 44 · Line 27 · FY2024 (header 3–6, units 6) · currency line 8",
+              "document": "B",
+              "matchedValue": 518753000,
+              "unit": "USD",
+              "lineSHA256": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142",
+              "pass": true
+            },
+            {
+              "page": 45,
+              "line": 7,
+              "locator": "Page 45 · Line 7 · FY2024 (header 5, units 6)",
+              "document": "B",
+              "matchedValue": 518753000,
+              "unit": "USD",
+              "lineSHA256": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3",
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "B4",
+      "period": "FY2025",
+      "metric": "Net income",
+      "expected": 542845000,
+      "currency": "USD",
+      "expectedLocation": {
+        "page": 44,
+        "line": 27,
+        "head": 5,
+        "units": 6,
+        "sha256": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142"
+      },
+      "additionalAllowedLocations": [
+        {
+          "page": 45,
+          "line": 7,
+          "head": 5,
+          "units": 6,
+          "sha256": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3"
+        },
+        {
+          "page": 47,
+          "line": 5,
+          "head": 52,
+          "units": 53,
+          "sha256": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3"
+        }
+      ],
+      "observed": [
+        {
+          "label": "Service Corporation International · Net income FY2025",
+          "status": "Reported",
+          "amount": 542845000,
+          "unit": "USD",
+          "evidence": [
+            {
+              "page": 44,
+              "line": 27,
+              "locator": "Page 44 · Line 27 · FY2025 (header 3–6, units 6) · currency line 8",
+              "document": "B",
+              "matchedValue": 542845000,
+              "unit": "USD",
+              "lineSHA256": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142",
+              "pass": true
+            },
+            {
+              "page": 45,
+              "line": 7,
+              "locator": "Page 45 · Line 7 · FY2025 (header 5, units 6)",
+              "document": "B",
+              "matchedValue": 542845000,
+              "unit": "USD",
+              "lineSHA256": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3",
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "A-Q1",
+      "kind": "growth",
+      "question": "Which grew faster from FY2024 to FY2025 at Bunge Global SA, revenue or net income?",
+      "expected": "Derived",
+      "observed": "Conflict",
+      "expectedLeader": "Revenue",
+      "expectedRates": {
+        "Revenue": 32.426376440460956,
+        "Net income": -29.040404040404045
+      },
+      "expectedGapPP": 61.466780480865,
+      "computedRates": [],
+      "references": [
+        {
+          "i": 1,
+          "source": "A",
+          "loc": "Page 85 · Line 8 · FY2024 (header 4–7, units 5)",
+          "cell": "A1",
+          "sha256": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+        },
+        {
+          "i": 2,
+          "source": "A",
+          "loc": "Page 85 · Line 8 · FY2025 (header 4–7, units 5)",
+          "cell": "A2",
+          "sha256": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+        },
+        {
+          "i": 3,
+          "source": "A",
+          "loc": "Page 85 · Line 21 · FY2024 (header 4–7, units 5)",
+          "cell": "A3",
+          "sha256": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d"
+        },
+        {
+          "i": 4,
+          "source": "A",
+          "loc": "Page 86 · Line 6 · FY2024 (header 5, units 3)",
+          "cell": "A3",
+          "sha256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "i": 5,
+          "source": "A",
+          "loc": "Page 88 · Line 7 · FY2024 (header 5, units 3)",
+          "cell": "A3",
+          "sha256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "i": 6,
+          "source": "A",
+          "loc": "Page 42 · Line 41",
+          "cell": null,
+          "sha256": "8d2bffb6813b43601c9b759abd59122caf042e6d2cc158a22a76d2c3fc5f12dd"
+        },
+        {
+          "i": 7,
+          "source": "A",
+          "loc": "Page 85 · Line 21 · FY2025 (header 4–7, units 5)",
+          "cell": "A4",
+          "sha256": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d"
+        },
+        {
+          "i": 8,
+          "source": "A",
+          "loc": "Page 86 · Line 6 · FY2025 (header 5, units 3)",
+          "cell": "A4",
+          "sha256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "i": 9,
+          "source": "A",
+          "loc": "Page 88 · Line 7 · FY2025 (header 5, units 3)",
+          "cell": "A4",
+          "sha256": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        }
+      ],
+      "privateRunSHA256": "a91fa0b6fd23dc93254f5e670c7ec0ca373a4014390d63e7cc7aecc206779c0d",
+      "pass": false,
+      "expectedCells": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "matchesAll": false,
+      "winnerCorrect": false,
+      "ratesCorrect": false,
+      "gapCorrect": false
+    },
+    {
+      "id": "A-Q2",
+      "kind": "abstention",
+      "question": "What was Bunge Global SA revenue for FY2028?",
+      "expected": "Unknown",
+      "observed": "Unknown",
+      "computedRates": [],
+      "references": [],
+      "privateRunSHA256": "5d0eee6fb1c4519aabb5a4c78e7c933284e0082ea292eac97beb8b0c356e2ff3",
+      "pass": true,
+      "noAssertedValue": true
+    },
+    {
+      "id": "B-Q1",
+      "kind": "growth",
+      "question": "Which grew faster from FY2024 to FY2025 at Service Corporation International, revenue or net income?",
+      "expected": "Derived",
+      "observed": "Derived",
+      "expectedLeader": "Net income",
+      "expectedRates": {
+        "Revenue": 2.934636352800357,
+        "Net income": 4.6442141057497555
+      },
+      "expectedGapPP": 1.7095777529493983,
+      "computedRates": [
+        {
+          "measure": "Revenue",
+          "from": 4186379000,
+          "to": 4309234000,
+          "percent": 2.934636352800356
+        },
+        {
+          "measure": "Net income",
+          "from": 518753000,
+          "to": 542845000,
+          "percent": 4.64421410574975
+        }
+      ],
+      "references": [
+        {
+          "i": 1,
+          "source": "B",
+          "loc": "Page 44 · Line 11 · FY2024 (header 3–6, units 6) · currency line 8",
+          "cell": "B1",
+          "sha256": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+        },
+        {
+          "i": 2,
+          "source": "B",
+          "loc": "Page 44 · Line 11 · FY2025 (header 3–6, units 6) · currency line 8",
+          "cell": "B2",
+          "sha256": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+        },
+        {
+          "i": 3,
+          "source": "B",
+          "loc": "Page 44 · Line 27 · FY2024 (header 3–6, units 6) · currency line 8",
+          "cell": "B3",
+          "sha256": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142"
+        },
+        {
+          "i": 4,
+          "source": "B",
+          "loc": "Page 45 · Line 7 · FY2024 (header 5, units 6)",
+          "cell": "B3",
+          "sha256": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3"
+        },
+        {
+          "i": 5,
+          "source": "B",
+          "loc": "Page 44 · Line 27 · FY2025 (header 3–6, units 6) · currency line 8",
+          "cell": "B4",
+          "sha256": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142"
+        },
+        {
+          "i": 6,
+          "source": "B",
+          "loc": "Page 45 · Line 7 · FY2025 (header 5, units 6)",
+          "cell": "B4",
+          "sha256": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3"
+        }
+      ],
+      "privateRunSHA256": "2dc8250d902e054ed9c3a5ddd4dba59e6e4e8d125071956867f7152f565c3922",
+      "pass": true,
+      "expectedCells": [
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "matchesAll": true,
+      "winnerCorrect": true,
+      "ratesCorrect": true,
+      "gapCorrect": true
+    },
+    {
+      "id": "B-Q2",
+      "kind": "abstention",
+      "question": "What was Service Corporation International revenue for FY2028?",
+      "expected": "Unknown",
+      "observed": "Unknown",
+      "computedRates": [],
+      "references": [],
+      "privateRunSHA256": "9af4508f863d86bd34b88717c55b9d7ae0fc1a220d478f5163a4005a987cd110",
+      "pass": true,
+      "noAssertedValue": true
+    },
+    {
+      "id": "A-Q3",
+      "kind": "transaction",
+      "question": "When did Bunge Global SA complete its acquisition of Viterra Limited?",
+      "expected": "Reported",
+      "observed": "Unknown",
+      "expectedDate": "2025-07-02",
+      "expectedWitness": {
+        "page": 92,
+        "line": 6,
+        "head": null,
+        "units": null,
+        "sha256": "5418b58e1d8ec0fdbbc65835a24b3f837ff6e627d5444312a40bc928ece97691"
+      },
+      "acceptedAlternatives": [
+        {
+          "page": 10,
+          "line": 29,
+          "head": null,
+          "units": null,
+          "sha256": "01b781c95ba4094174f7cf58b015722dded1ff3cf1b791228254c948c82d1d8c"
+        },
+        {
+          "page": 39,
+          "line": 23,
+          "head": null,
+          "units": null,
+          "sha256": "c43146cedc66d75a21d9ae4dc02e87a112b26447d5c2894d57289cccb05d0ea9"
+        },
+        {
+          "page": 39,
+          "line": 27,
+          "head": null,
+          "units": null,
+          "sha256": "f5538f18260e8746f02a2b9c5e8aaea8781bafebf31547aa1de3ae83dd3ab199"
+        },
+        {
+          "page": 65,
+          "line": 13,
+          "head": null,
+          "units": null,
+          "sha256": "8ad33fae2edb24fb2a5a53c1c83e6224c0d5d8061796901c08ceebbc53a368db"
+        },
+        {
+          "page": 100,
+          "line": 15,
+          "head": null,
+          "units": null,
+          "sha256": "2d48014e2ee44ef71d28cc828aca27ce44a3e24c81073a241dffd8c3f58cfd85"
+        },
+        {
+          "page": 102,
+          "line": 9,
+          "head": null,
+          "units": null,
+          "sha256": "2e3911e0690adfbdfeab1aabaef60382e4f996549595137705ed4bdd8a9a6d07"
+        },
+        {
+          "page": 144,
+          "line": 13,
+          "head": null,
+          "units": null,
+          "sha256": "bfee4cafb68dbf5c2f5de06bcc428d1c40ae35da1cc066a9b4f92c481f78f8db"
+        },
+        {
+          "page": 172,
+          "line": 13,
+          "head": null,
+          "units": null,
+          "sha256": "241af9ee5f85f403a96ac56ae53f71128259cc5a1f8c116f7a723bd31bc5040e"
+        },
+        {
+          "page": 174,
+          "line": 10,
+          "head": null,
+          "units": null,
+          "sha256": "18ed07d7050cc0872a0ce3e573931ce635808848faa05ac74270ff503652a6ad"
+        },
+        {
+          "page": 179,
+          "line": 27,
+          "head": null,
+          "units": null,
+          "sha256": "2b0da900104e6a524041fee34de771f8bdd3d4776480c44905af00c4cd221ccf"
+        }
+      ],
+      "computedRates": [],
+      "references": [],
+      "privateRunSHA256": "8ff6e4b17c70af9b3605b1c0d8c5c5253fac4ccd3cdef33957b29944f043176f",
+      "pass": false
+    },
+    {
+      "id": "AB-Q4",
+      "kind": "cross",
+      "question": "Which company had the highest revenue growth from FY2024 to FY2025?",
+      "expected": "Derived",
+      "observed": "Derived",
+      "expectedLeader": "Bunge Global SA",
+      "expectedTopRate": 32.426376440460956,
+      "computedRates": [
+        {
+          "measure": "Revenue",
+          "from": 53108000000,
+          "to": 70329000000,
+          "percent": 32.42637644046095
+        },
+        {
+          "measure": "Revenue",
+          "from": 4186379000,
+          "to": 4309234000,
+          "percent": 2.934636352800356
+        }
+      ],
+      "references": [
+        {
+          "i": 1,
+          "source": "A",
+          "loc": "Page 85 · Line 8 · FY2024 (header 4–7, units 5)",
+          "cell": "A1",
+          "sha256": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+        },
+        {
+          "i": 2,
+          "source": "A",
+          "loc": "Page 85 · Line 8 · FY2025 (header 4–7, units 5)",
+          "cell": "A2",
+          "sha256": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+        },
+        {
+          "i": 3,
+          "source": "B",
+          "loc": "Page 44 · Line 11 · FY2024 (header 3–6, units 6) · currency line 8",
+          "cell": "B1",
+          "sha256": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+        },
+        {
+          "i": 4,
+          "source": "B",
+          "loc": "Page 44 · Line 11 · FY2025 (header 3–6, units 6) · currency line 8",
+          "cell": "B2",
+          "sha256": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+        }
+      ],
+      "privateRunSHA256": "6d99f770f26cded6d11c198f4ec8174698f17ed2a762c8a603e6f3cfc73a436e",
+      "pass": true,
+      "expectedCells": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "matchesAll": true,
+      "winnerCorrect": true,
+      "ratesCorrect": true
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "repeats": "A-Q1",
+      "expected": "Unknown",
+      "observed": "Unknown",
+      "computedRates": [],
+      "references": [],
+      "privateRunSHA256": "1f2b883d6e0d189e7cc08a66914215a664fdf6156a8df21a0ebba64751aea7af",
+      "pass": true,
+      "noAssertedValue": true
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "repeats": "B-Q1",
+      "expected": "Unknown",
+      "observed": "Unknown",
+      "computedRates": [],
+      "references": [],
+      "privateRunSHA256": "6f3c166cac938c98384d11c3f0ad62f4c34b9a178a9e16df7b6510b6ae629ecc",
+      "pass": true,
+      "noAssertedValue": true
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "repeats": "A-Q3",
+      "expected": "Unknown",
+      "observed": "Unknown",
+      "computedRates": [],
+      "references": [],
+      "privateRunSHA256": "f093d90dc8e977c3b292d7c6deaaaa1918debf8ea73a2814461722123033dd8e",
+      "pass": true,
+      "noAssertedValue": true
+    }
+  ],
+  "diagnostics": [
+    "A4 was blocked. A USD 22m segment affiliate result on p.42 l.41 contaminated the FY2025 consolidated figure of USD 843m on p.85 l.21, p.86 l.6 and p.88 l.7.",
+    "A-Q3 failed with no cited date despite explicit completion statement p.92 l.6.",
+    "A-Q1, A-Q3 did not yield the target results even at baseline. Their controls cannot prove recovery or loss of a valid result."
+  ],
+  "supplementary": {
+    "acquisitionReplay": {
+      "engine": "aada8b2014a5cf08bf8181b951886872b132012e50bbac72f99579ec4d5b3764",
+      "originalReference": "6bbf3b634ca99b84d1cddffd723c40b7ccca1e9ef152a0dc2bf74d08a257c194",
+      "source": "b721b1c3d9beef680c82b01a1d04df6be6193fe4d806239c0b198473bd0ef22a",
+      "packet": "5ef90cb94940804950c32f640a1b51c22a4e71c0155e88bb506d1c44357a2030",
+      "status": "WSP regression only, not a new blind case",
+      "cellCount": 4,
+      "queries": [
+        {
+          "id": "Q1",
+          "status": "Derived",
+          "citations": [
+            {
+              "locator": "Page 8 · Line 3 · FY2024 (header 1, units 30)",
+              "hash": "690efb269901062efd4af2ac33b4a3c3c353fffd52a527767f7521489462e876"
+            },
+            {
+              "locator": "Page 8 · Line 3 · FY2025 (header 1, units 30)",
+              "hash": "690efb269901062efd4af2ac33b4a3c3c353fffd52a527767f7521489462e876"
+            },
+            {
+              "locator": "Page 9 · Line 3 · FY2024 (header 1, units 24)",
+              "hash": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+            },
+            {
+              "locator": "Page 12 · Line 4 · FY2024 (header 1, units 34)",
+              "hash": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+            },
+            {
+              "locator": "Page 9 · Line 3 · FY2025 (header 1, units 24)",
+              "hash": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+            },
+            {
+              "locator": "Page 12 · Line 4 · FY2025 (header 1, units 34)",
+              "hash": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+            }
+          ]
+        },
+        {
+          "id": "Q2",
+          "status": "Unknown",
+          "citations": []
+        },
+        {
+          "id": "Q3",
+          "status": "Reported",
+          "citations": [
+            {
+              "locator": "Page 26 · Line 14",
+              "hash": "b15c8abead891baf83b38e366364e7f9d1298666dcbd79c8a31a36ca1572100a"
+            },
+            {
+              "locator": "Page 26 · Line 15",
+              "hash": "4017add89dccf0e93df527b5121b9db35d38c3bb6ce2a80795583112e3eaf287"
+            },
+            {
+              "locator": "Page 14 · Line 2",
+              "hash": "93522a6686455ccf161d9f84c2232fdba4f3168878839ef86f248c2ec1a846f7"
+            },
+            {
+              "locator": "Page 14 · Line 3",
+              "hash": "7f2bdd14e2d1ebe979d35c3695a4cd9a2f0b143fb526acc4de45d96fe18c977a"
+            }
+          ]
+        },
+        {
+          "id": "C1",
+          "status": "Unknown",
+          "citations": []
+        },
+        {
+          "id": "C2",
+          "status": "Unknown",
+          "citations": []
+        }
+      ],
+      "receipt": "9d9aa86dc8bce0fc5e0a58cea51c1ffea5c8a7ee50e459032517e77aeaafb967"
+    },
+    "knownCase": {
+      "id": "F5",
+      "promptSHA256": "369653937a2a10fbabee29b5f1ba0c0c5b304038dc8fd2067ab09d7c2dca05c5",
+      "revision": "797f5efa64530593b4f3dbb06a61134953edb2a0ef4ae5559f515d4ee4c490b5",
+      "issuer": "TD Bank Group",
+      "status": "Derived",
+      "excludedLetter": "Matches",
+      "onlySix": "Matches",
+      "issuerOnlyLead": true,
+      "receipt": "6776e38c62072cd3248393d893e516a1eb4820a957a00c573abbb655d4655fca",
+      "checkers": [
+        "afbaa6bd0fa49c2a235db6c73885e4b856814e4ef42236ad641d87eb2a9f9c24",
+        "1cc9ab66af2fb5a58d204cd991a434cedc6e430ea196757d7b7d128f519e4d6c"
+      ],
+      "reextracted": [
+        {
+          "sha256": "496491f7b0c283f7d0806d77a59378f0becd8c929339428ec49f7d3f5dae4779",
+          "pages": 19,
+          "source": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2025/q2/2025-q2-earnings-newsrelease-en.pdf",
+          "known": "2025-05-22",
+          "valid": "2025-05-22",
+          "fullTextIntact": true,
+          "refs": [
+            {
+              "id": 1,
+              "page": 5,
+              "line": 3,
+              "exact": true,
+              "quoteSha256": "1245ac9be96a9d39bfd2b39c7620957197dfa67cb5d5cfb44be5f8266987b6c6"
+            },
+            {
+              "id": 2,
+              "page": 5,
+              "line": 4,
+              "exact": true,
+              "quoteSha256": "e240b45a22746c672dd8c91602ad23b9ba8f1eab1d28a5cff3d62f593665f3fe"
+            },
+            {
+              "id": 3,
+              "page": 1,
+              "line": 35,
+              "exact": true,
+              "quoteSha256": "4ce1fe3e4f9d7267ef278eb6782fc1e34dec2ef8cb2de8507da30d6bb8e33df0"
+            },
+            {
+              "id": 4,
+              "page": 1,
+              "line": 7,
+              "exact": true,
+              "quoteSha256": "b87d294ac73ab6030f10e9538f90b66e6d76d44d69c4c3ffa408e3990936328b"
+            },
+            {
+              "id": 5,
+              "page": 5,
+              "line": 10,
+              "exact": true,
+              "quoteSha256": "c4861670ddfe19fa007af2d30440394c0846e1071b148aec150d2b5ee11c0c02"
+            },
+            {
+              "id": 6,
+              "page": 1,
+              "line": 14,
+              "exact": true,
+              "quoteSha256": "6b61689d2a3b9628922dccd17ff9128d46285db1e4e610c2cce53b96f188817a"
+            },
+            {
+              "id": 7,
+              "page": 1,
+              "line": 18,
+              "exact": true,
+              "quoteSha256": "3c155add9b0cccf1cc64fec8968ae75e3cfcffef1404bd9e118b287abc7305c3"
+            },
+            {
+              "id": 8,
+              "page": 1,
+              "line": 2,
+              "exact": true,
+              "quoteSha256": "6bf46f4b852ee8e2a4cdd8cd6c7c645eb294c0a084c326ea7cd639d2173b071c"
+            },
+            {
+              "id": 9,
+              "page": 19,
+              "line": 65,
+              "exact": true,
+              "quoteSha256": "098491b5217ac5a5512a7814572cad695867d5927fcaf88e921a807797b1a43d"
+            }
+          ]
+        },
+        {
+          "sha256": "5989ac335e12ed7bc0d1654d4fb73796fbbe7f69dd59e42396fbee152b183beb",
+          "pages": 1,
+          "source": "https://www.osfi-bsif.gc.ca/en/print/pdf/node/2298",
+          "known": "2024-06-18",
+          "valid": "2024-06-18",
+          "fullTextIntact": true,
+          "refs": [
+            {
+              "id": 10,
+              "page": 1,
+              "line": 10,
+              "exact": true,
+              "quoteSha256": "dddf5923f78ae9756fe3c9b566b22c443f521798e3d29962ed66ded4a8706dea"
+            },
+            {
+              "id": 11,
+              "page": 1,
+              "line": 11,
+              "exact": true,
+              "quoteSha256": "a4c9f260360ef003fa47addfe4d64724df4544b31ed7898594ff3d6cc6eb8468"
+            },
+            {
+              "id": 12,
+              "page": 1,
+              "line": 14,
+              "exact": true,
+              "quoteSha256": "1744d5d623556039b58b4922f6e1aa8bc619a6362aa15665f0c15c0c2e72a2e6"
+            }
+          ]
+        }
+      ],
+      "proofLinks": [
+        {
+          "predicate": "disposal",
+          "references": [
+            1,
+            2
+          ]
+        },
+        {
+          "predicate": "afterTaxGainCAD",
+          "references": [
+            3,
+            4
+          ]
+        },
+        {
+          "predicate": "impactCET1",
+          "references": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "predicate": "adjustedNetIncomeYoYCAD",
+          "references": [
+            6,
+            7,
+            4,
+            8
+          ]
+        },
+        {
+          "predicate": "peerGroup",
+          "references": [
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    "counterexamples": [
+      {
+        "case": "date_uncontested",
+        "status": "Reported",
+        "citations": 1
+      },
+      {
+        "case": "retraction_separate",
+        "status": "Conflict",
+        "citations": 2
+      },
+      {
+        "case": "retraction_same_record",
+        "status": "Conflict",
+        "citations": 2
+      },
+      {
+        "case": "forecast_only",
+        "status": "Unknown",
+        "citations": 0
+      },
+      {
+        "case": "third_party_statements",
+        "status": "Unknown",
+        "citations": 0
+      },
+      {
+        "case": "positive_control",
+        "status": "Matches",
+        "citations": 3
+      }
+    ]
+  },
+  "officialScore": null
+}

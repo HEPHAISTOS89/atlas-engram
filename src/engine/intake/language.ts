@@ -150,7 +150,21 @@ const restricted =
 // Avoid promoting a segment, a cost line or a growth figure to a consolidated
 // level. A trailing parenthetical alias does not remove the qualifier.
 function partialMetric(prefix: string) {
+  // A recovery in the earnings of an investee or an affiliate can be
+  // worded as a movement "to net income". It is not a group total.
+  if (
+    /\b(?:from|of|in) (?:our |the |unconsolidated |equity method )*(?:affiliates?|subsidiar(?:y|ies)|equity investees?|joint ventures?|associates?|operating segments?)\b/i.test(
+      prefix,
+    )
+  )
+    return true
   if (/\bnon[\s‐‑‒–—-]*$/iu.test(prefix)) return true
+  if (
+    /\b(?:increase|decrease|reduction|change|adjustment) (?:in|to) (?:annual |quarterly |total )*$/i.test(
+      prefix,
+    )
+  )
+    return true
   return /(?:percentage of|growth in|share of|contribution to|portion of|change in|increase in|decrease in|product|direct(?:[ -]to[ -]consumer)?|online|e[- ]?commerce|wholesale|franchise|subscription|services?|segment|international|domestic|cloud|cost of|department|operating|quarterly|deferred|unrecognized|lost|other|comparative|incremental)\s+$/i.test(
     prefix.replace(/\s*\([^()]{1,64}\)\s*$/, ' '),
   )
@@ -286,6 +300,10 @@ export function field(quote: string, locator: string, ctx: Context): Entry | und
     pair || quote.match(/^([\p{L}\p{N}_ &\-./]{2,64}?)\s+(?:is|was|are|were)\s+(.{1,128}?)\.?$/iu)
   if (!copula || !copula[1].trim() || !copula[2].trim() || copula[2].startsWith('//')) return
   const raw = copula[1].trim()
+  // Wrapped prose often starts mid-sentence: “to: the ...”. A connector
+  // is not a metric and would consume the 'to' in a user’s date range.
+  if (/^(?:to|from|for|of|the|at|on|over|through|in|with|and|or)$/i.test(raw) && /^\p{L}/u.test(copula[2]))
+    return
   if (/^by$/i.test(raw) && /^[/]s[/]/i.test(copula[2].trim())) return
   // Announcement prose, web links, footnotes and unlabeled calendar
   // invitations are not comparable measurements across annual reports.

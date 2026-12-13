@@ -1,7 +1,8 @@
+import { exampleFiles, exampleQuestion } from './cases.ts'
 import { relations } from '../engine/relations.ts'
 import { HubRow } from './Connections.tsx'
 import { RestoreArchive } from './Restore.tsx'
-import { useMemo, useRef, useState } from 'react'
+import { useMemo, useRef, useState, useEffect } from 'react'
 import {
   ArrowRight,
   ArrowUpRight,
@@ -18,16 +19,37 @@ import {
 import { linkSeries } from '../engine/experiments.ts'
 import { parseCollection } from '../engine/collection.ts'
 import { asSource, emptyMetadata, limits, parseText } from '../engine/ingest.ts'
-import type { Material, Metadata } from '../engine/ingest.ts'
+import type { Metadata } from '../engine/ingest.ts'
 import { compute, evaluate, operations, present } from '../engine/evidence.ts'
 import { clip, dateText, entryKey, frame, normalize, uid } from '../engine/model.ts'
 import type { Op, Project, Rule, Source } from '../engine/model.ts'
 import { Dialog, ErrorNote, Item } from './common.tsx'
 import { errorText, useWork } from './workspace.ts'
-import { readFile } from './files.ts'
+import { readFile, type InputMaterial } from './files.ts'
 import { download, navigate } from './storage.ts'
 import { retrieve } from '../engine/search.ts'
 
+function PageImage({ image, page }: { image: Blob; page: number }) {
+  const [src, set] = useState(''),
+    [zoom, adjust] = useState(false)
+  useEffect(() => {
+    const link = URL.createObjectURL(image)
+    set(link)
+    return () => URL.revokeObjectURL(link)
+  }, [image])
+  return src ? (
+    <div className="optical-sheet">
+      <button
+        type="button"
+        aria-pressed={zoom}
+        aria-label={'Magnify original page ' + page}
+        onClick={() => adjust(!zoom)}
+      >
+        <img src={src} alt={'Original page ' + page} />
+      </button>
+    </div>
+  ) : null
+}
 export function ImportSource() {
   const { raw: p, close, commit, inspect, toast, restore } = useWork()
   const [meta, set] = useState(emptyMetadata),
@@ -36,18 +58,21 @@ export function ImportSource() {
   const [entity, setEntity] = useState(''),
     [period, setPeriod] = useState(''),
     [unit, setUnit] = useState('')
-  const [material, choose] = useState<Material>(),
+  const [notice, notify] = useState(''),
+    [reviewed, confirmScan] = useState(false)
+  const [material, choose] = useState<InputMaterial>(),
     [busy, wait] = useState(false),
     [error, report] = useState('')
   const [batch, bundle] = useState<Source[]>([]),
-    [sample, isSample] = useState(false)
+    [sample, isSample] = useState<false | 'air' | 'chain'>(false)
   const input = useRef<HTMLInputElement>(null)
+  const [comparison, compare] = useState<number>()
   function edit(patch: Partial<Metadata>) {
     set((m) => ({ ...m, ...patch }))
   }
   const parsed = useMemo(() => {
     if (!material && !text.trim()) return {}
-    if (material && !entity && !period && !unit) return { result: material }
+    if (material && !material.scans?.length && !entity && !period && !unit) return { result: material }
     try {
       return {
         result: parseText(material?.text || text, material?.format || format, material?.name, {
@@ -64,6 +89,7 @@ export function ImportSource() {
     if (!file || busy) return
     wait(true)
     report('')
+    notify('')
     try {
       if (file.name.toLowerCase().endsWith('.atlas.json')) {
         if (file.size > limits.bytes) throw Error('Choose a collection up to 12 MiB.')
@@ -71,7 +97,10 @@ export function ImportSource() {
         isSample(false)
         return
       }
-      const d = await readFile(file)
+      confirmScan(false)
+      compare(undefined)
+      notify('')
+      const d = await readFile(file, notify)
       choose(d)
       edit({ title: d.name.slice(0, 120) })
     } catch (err) {
@@ -81,14 +110,17 @@ export function ImportSource() {
       if (input.current) input.current.value = ''
     }
   }
-  async function loadSample() {
+  async function loadSample(which: 'air' | 'chain') {
     wait(true)
     report('')
     try {
-      const r = await fetch('./research/held-out.atlas.json')
-      if (!r.ok) throw Error('Sample is unavailable.')
-      bundle(parseCollection(await r.text()))
-      isSample(true)
+      if (which === 'chain') bundle(exampleFiles())
+      else {
+        const r = await fetch('./research/held-out.atlas.json')
+        if (!r.ok) throw Error('Sample is unavailable.')
+        bundle(parseCollection(await r.text()))
+      }
+      isSample(which)
     } catch (err) {
       report(errorText(err))
     } finally {
@@ -100,7 +132,13 @@ export function ImportSource() {
       wait(true)
       report('')
       try {
-        const docs = batch.map((d) => ({ ...d, ingested: new Date().toISOString(), id: 'd:' + uid() }))
+        const docs = batch.map((d) => ({
+          ...d,
+          origin:
+            sample === 'chain' ? ('Synthetic' as const) : sample === 'air' ? ('Public' as const) : d.origin,
+          ingested: new Date().toISOString(),
+          id: 'd:' + uid(),
+        }))
         const all = [...p.docs, ...docs]
         if (all.reduce((n, d) => n + d.entries.length, 0) > limits.projectEntries)
           throw Error('Project limit: 24,000 entries. Create another project.')
@@ -112,11 +150,12 @@ export function ImportSource() {
           )
         )
           throw Error('At least one identical record is already present. No sources added.')
-        const question = 'Net income growth from 2023 to 2024'
+        const question = sample === 'chain' ? exampleQuestion : 'Net income growth from 2023 to 2024'
         await commit(
           linkSeries({
             ...p,
             docs: all,
+            ...(sample === 'chain' && !p.docs.length ? { origin: 'Synthetic' as const, question } : {}),
             focus: p.focus || docs.at(-1)!.id,
             tips: sample && !p.tips.includes(question) ? [question, ...p.tips] : p.tips,
           }),
@@ -136,7 +175,12 @@ export function ImportSource() {
     wait(true)
     try {
       if (!parsed.result) throw Error(parsed.error || 'Choose a file or paste text.')
+      if (material?.scans?.length && !reviewed)
+        throw Error('Check the text against the scan before saving.')
       const source = { ...asSource(parsed.result, meta), ingested: new Date().toISOString() }
+      if (material?.scans?.length)
+        source.note =
+          'Reviewed OCR text · pages ' + material.scans.map((s) => s.page).join(', ') + '. ' + source.note
       if (source.entries.length + p.docs.reduce((n, d) => n + d.entries.length, 0) > limits.projectEntries)
         throw Error('Project limit: 24,000 entries. Create another project or use a smaller file.')
       const existing = p.docs.find(
@@ -201,7 +245,12 @@ export function ImportSource() {
                 Change
               </button>
             </div>
-            {sample && (
+            {sample === 'chain' && (
+              <p>
+                Synthetic case. Follow a trading name through two parent companies to a financial statement.
+              </p>
+            )}
+            {sample === 'air' && (
               <p>
                 Real Alaska Air Group 10-K extracts. After importing, open Investigate and try{' '}
                 <b>Net income growth from 2023 to 2024</b>.
@@ -238,8 +287,10 @@ export function ImportSource() {
                 >
                   <FileUp />
                   <span>
-                    <b>{busy ? 'Reading locally…' : 'Choose a file or drop it here'}</b>
-                    <small>Text PDF, HTML, TXT, MD, CSV, TSV or .atlas.json · Up to 12 MiB</small>
+                    <b aria-live="polite">
+                      {busy ? notice || 'Reading locally…' : 'Choose a file or drop it here'}
+                    </b>
+                    <small>PDF incl. English scans, HTML, TXT, MD, CSV, TSV or .atlas.json · 12 MiB</small>
                   </span>
                   <ArrowUpRight />
                 </button>
@@ -247,8 +298,21 @@ export function ImportSource() {
                   Files stay in this browser profile. Use only non-sensitive documents on the public demo.
                 </small>
                 <div className="line sample">
-                  <button className="text-link" disabled={busy} onClick={loadSample} type="button">
+                  <button
+                    className="text-link"
+                    disabled={busy}
+                    onClick={() => loadSample('air')}
+                    type="button"
+                  >
                     Try Alaska Air 10-K records
+                  </button>
+                  <button
+                    className="text-link"
+                    disabled={busy}
+                    onClick={() => loadSample('chain')}
+                    type="button"
+                  >
+                    Trace ownership
                   </button>
                   <a href="./research/held-out.atlas.json" download className="text-link">
                     <Download />
@@ -302,6 +366,51 @@ export function ImportSource() {
                   Change
                 </button>
               </div>
+            )}
+            {!!material?.scans?.length && (
+              <section className="scan-review">
+                <h3>Check the scan</h3>
+                <p>Compare names, columns and figures with the original before saving.</p>
+                {material.scans.map((s) => (
+                  <div className="scan-page" key={s.page}>
+                    <div className="line">
+                      <label htmlFor={'optical-' + s.page}>
+                        Page {s.page} · OCR confidence {s.confidence}%
+                      </label>
+                      <button
+                        type="button"
+                        className="text-link"
+                        aria-expanded={comparison === s.page}
+                        aria-label={'Compare page ' + s.page}
+                        onClick={() => compare(comparison === s.page ? undefined : s.page)}
+                      >
+                        {comparison === s.page ? 'Hide original' : 'Compare'}
+                      </button>
+                    </div>
+                    {comparison === s.page && <PageImage image={s.image} page={s.page} />}
+                    <textarea
+                      id={'optical-' + s.page}
+                      rows={6}
+                      spellCheck={false}
+                      value={material.text.split('\f')[s.page - 1]}
+                      onChange={(ev) => {
+                        const pages = material.text.split('\f')
+                        pages[s.page - 1] = ev.target.value.replaceAll('\f', '')
+                        confirmScan(false)
+                        choose({ ...material, text: pages.join('\f') })
+                      }}
+                    />
+                  </div>
+                ))}
+                <label className="scan-consent">
+                  <input
+                    type="checkbox"
+                    checked={reviewed}
+                    onChange={(ev) => confirmScan(ev.target.checked)}
+                  />
+                  I checked the scanned text
+                </label>
+              </section>
             )}
             <details className="reading">
               <summary>Set context for tables or reports</summary>
@@ -428,7 +537,12 @@ export function ImportSource() {
           <small>
             <HardDrive /> Local text only · Returns to live dates
           </small>
-          <button className="btn primary" disabled={busy || (!batch.length && !parsed.result)}>
+          <button
+            className="btn primary"
+            disabled={
+              busy || (!batch.length && (!parsed.result || (!!material?.scans?.length && !reviewed)))
+            }
+          >
             <Plus />
             {batch.length ? 'Add collection' : 'Add source'}
           </button>

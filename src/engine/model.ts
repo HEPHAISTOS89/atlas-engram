@@ -117,7 +117,13 @@ export type Evaluation = {
   nodes: Map<string, Finding>
   downstream: Map<string, string[]>
 }
-export type Trace = { files?: string[]; actor: string; ms: number; detail: string }
+export type Trace = {
+  channel?: 'worker' | 'local'
+  files?: string[]
+  actor: string
+  ms: number
+  detail: string
+}
 export type Hit = {
   id: string
   lexical: number

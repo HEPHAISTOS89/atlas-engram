@@ -2,6 +2,8 @@
 
 An independent portfolio adaptation of [the public RBC brief](https://hackthenorth2026.devpost.com/), **not a submission, endorsement, official score or run on the sponsor's private data**. It addresses ingestion via an MCP tool, precise, defensible answers with citations, contradictory sources and transfer to new material. It is not a substitute for full financial due diligence.
 
+**Local 2.2** also supports a host-selected, read-only [indexed archive](../docs/local-22.md#engram-shelf). The shelf uses one dated selection per session, then reuses the same page protocol. No key or path can be selected by a document.
+
 ## Run with Node 24+ after npm ci, from the repository root
 
 ```sh
@@ -29,3 +31,9 @@ The bundled adapter implements a small [MCP tools](https://modelcontextprotocol.
 ## Provenance
 
 See [Apple series](../research/SOURCES.md). The airline extract comes from [SEC Companyfacts for CIK 766421](https://data.sec.gov/api/xbrl/companyfacts/CIK0000766421.json), 2021–2025 annual USD observations reported in each year's own Form 10-K. Each entry links to the filing index by accession. Rebuild from a downloaded SEC JSON with `python3 research/air.py path/to/CIK0000766421.json`. Four US-GAAP concepts are mapped explicitly in that script; neither the engine nor the MCP protocol knows those names. The test does not adjust reported results for acquisitions or other comparability changes.
+
+## Explicit transport choice
+
+The trusted Node caller can use `readResearch(path, trustedProgram, { uri, sha256 })` instead of the default `read_research` tool. The caller supplies a trusted local server program and an exact URI and digest from outside the document. The optional route requires a unique listing, a single matching text resource, the expected JSON data format and the SHA-256 of the **exact UTF-8 text**. It does not follow links or silently fall through to another tool. Discovery cursors are distinct from data cursors. Both routes have bounded discovery and refuse partial collections.
+
+See the [tool and pinned-resource integration tests](../test/transport.test.ts). The fixture peer is a local protocol double. Neither the tool nor resource contract has been verified against the sponsor. Protocol references: [resources](https://modelcontextprotocol.io/specification/2025-06-18/server/resources), [tools](https://modelcontextprotocol.io/specification/2025-06-18/server/tools).

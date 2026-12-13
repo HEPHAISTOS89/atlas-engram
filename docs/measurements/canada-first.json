@@ -1,0 +1,766 @@
+{
+  "reports": [
+    {
+      "name": "td.pdf",
+      "sha256": "83a53de263f050485d215e725cb4a487f88114b7e9041887a17d228755b59b1d",
+      "pages": 28,
+      "parts": 1
+    },
+    {
+      "name": "shop.pdf",
+      "sha256": "f44d19f9b7b2e79ef28be713931bc4db76b6bcb905eb523f0664509c4675a734",
+      "pages": 9,
+      "parts": 1
+    },
+    {
+      "name": "aem.pdf",
+      "sha256": "e1141c7846b3bfe59e505de81ad8f7f0a73bd2387afab5ba21787b8fe482f85a",
+      "pages": 150,
+      "refusal": "PDF exceeds 125 pages. Import an excerpt.",
+      "parts": 2
+    }
+  ],
+  "first": {
+    "revision": "afd53e44c05a22a9162d8a347c99830bfde38920e6dcc94f8e2f6725a54185b8",
+    "pages": 1,
+    "sources": 1,
+    "entries": 1750,
+    "targets": 4,
+    "supported": 0,
+    "wrongReported": 0,
+    "rows": [
+      {
+        "label": "TD Bank Group · Revenue FY2024",
+        "target": 57223000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "TD Bank Group · Revenue FY2025",
+        "target": 67777000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "TD Bank Group · Net income FY2024",
+        "target": 8842000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "TD Bank Group · Net income FY2025",
+        "target": 20538000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      }
+    ],
+    "queries": [
+      {
+        "question": "How did TD Bank Group net income grow from 2024 to 2025?",
+        "status": "Unknown",
+        "answer": "Missing: TD Bank Group · Net income FY2024; TD Bank Group · Net income FY2025.",
+        "citations": [],
+        "series": []
+      }
+    ]
+  },
+  "mixed": {
+    "revision": "c626ca7c3a1937d6594315ec0aa173cb629f47401a72df4538ab15d499282252",
+    "pages": 2,
+    "sources": 4,
+    "entries": 8969,
+    "targets": 12,
+    "supported": 0,
+    "wrongReported": 0,
+    "rows": [
+      {
+        "label": "TD Bank Group · Revenue FY2024",
+        "target": 57223000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "TD Bank Group · Revenue FY2025",
+        "target": 67777000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "TD Bank Group · Net income FY2024",
+        "target": 8842000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "TD Bank Group · Net income FY2025",
+        "target": 20538000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "Shopify · Revenue FY2024",
+        "target": 8880000000,
+        "currency": "USD",
+        "page": 4,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "Shopify · Revenue FY2025",
+        "target": 11556000000,
+        "currency": "USD",
+        "page": 4,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "Shopify · Net income FY2024",
+        "target": 2019000000,
+        "currency": "USD",
+        "page": 4,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "Shopify · Net income FY2025",
+        "target": 1231000000,
+        "currency": "USD",
+        "page": 4,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "Agnico Eagle · Revenue FY2024",
+        "target": 8285753000,
+        "currency": "USD",
+        "page": 96,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "Agnico Eagle · Revenue FY2025",
+        "target": 11907851000,
+        "currency": "USD",
+        "page": 96,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "Agnico Eagle · Net income FY2024",
+        "target": 1895581000,
+        "currency": "USD",
+        "page": 96,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      },
+      {
+        "label": "Agnico Eagle · Net income FY2025",
+        "target": 4461461000,
+        "currency": "USD",
+        "page": 96,
+        "status": "Absent",
+        "refs": [],
+        "wrong": false,
+        "supported": false
+      }
+    ],
+    "queries": [
+      {
+        "question": "Which companies grew net income more than 100 percentage points faster than revenue from 2024 to 2025?",
+        "status": "Unknown",
+        "answer": "I cannot safely assign the qualifier “revenue” to a field or entity.",
+        "citations": [
+          {
+            "label": "Net income",
+            "locator": "Page 4 · Line 38"
+          },
+          {
+            "label": "Net income",
+            "locator": "Page 7 · Line 31"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 15"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 18"
+          }
+        ],
+        "series": []
+      },
+      {
+        "question": "Which companies grew net income faster than revenue from 2024 to 2025?",
+        "status": "Unknown",
+        "answer": "I cannot safely assign the qualifier “revenue” to a field or entity.",
+        "citations": [
+          {
+            "label": "Net income",
+            "locator": "Page 4 · Line 38"
+          },
+          {
+            "label": "Net income",
+            "locator": "Page 7 · Line 31"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 15"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 18"
+          }
+        ],
+        "series": []
+      },
+      {
+        "question": "Which company had the highest revenue in 2025?",
+        "status": "Matches",
+        "answer": "Related passages, not a verified answer. Check the excerpts before drawing a conclusion.",
+        "citations": [
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 15"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 18"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 33"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 36"
+          }
+        ],
+        "series": []
+      },
+      {
+        "question": "What was Shopify revenue in FY2028?",
+        "status": "Matches",
+        "answer": "Related passages, not a verified answer. Check the excerpts before drawing a conclusion.",
+        "citations": [
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 15"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 18"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 33"
+          },
+          {
+            "label": "revenue",
+            "locator": "Page 8 · Line 36"
+          }
+        ],
+        "series": []
+      }
+    ]
+  },
+  "manual": {
+    "revision": "1e4e6d07bc34c0d6d616f98f0adbd9f115e777abf1347399738ad3f31be45cda",
+    "pages": 1,
+    "sources": 3,
+    "entries": 12,
+    "targets": 12,
+    "supported": 12,
+    "wrongReported": 0,
+    "rows": [
+      {
+        "label": "TD Bank Group · Revenue FY2024",
+        "target": 57223000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Reported",
+        "actual": 57223000000,
+        "unit": "CAD",
+        "refs": [
+          {
+            "originalPage": 22,
+            "locator": "Record 2 · 2024 · Line 2",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "TD Bank Group · Revenue FY2025",
+        "target": 67777000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Reported",
+        "actual": 67777000000,
+        "unit": "CAD",
+        "refs": [
+          {
+            "originalPage": 22,
+            "locator": "Record 2 · 2025 · Line 2",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "TD Bank Group · Net income FY2024",
+        "target": 8842000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Reported",
+        "actual": 8842000000,
+        "unit": "CAD",
+        "refs": [
+          {
+            "originalPage": 22,
+            "locator": "Record 3 · 2024 · Line 3",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "TD Bank Group · Net income FY2025",
+        "target": 20538000000,
+        "currency": "CAD",
+        "page": 22,
+        "status": "Reported",
+        "actual": 20538000000,
+        "unit": "CAD",
+        "refs": [
+          {
+            "originalPage": 22,
+            "locator": "Record 3 · 2025 · Line 3",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "Shopify · Revenue FY2024",
+        "target": 8880000000,
+        "currency": "USD",
+        "page": 4,
+        "status": "Reported",
+        "actual": 8880000000,
+        "unit": "USD",
+        "refs": [
+          {
+            "originalPage": 4,
+            "locator": "Record 2 · 2024 · Line 2",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "Shopify · Revenue FY2025",
+        "target": 11556000000,
+        "currency": "USD",
+        "page": 4,
+        "status": "Reported",
+        "actual": 11556000000,
+        "unit": "USD",
+        "refs": [
+          {
+            "originalPage": 4,
+            "locator": "Record 2 · 2025 · Line 2",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "Shopify · Net income FY2024",
+        "target": 2019000000,
+        "currency": "USD",
+        "page": 4,
+        "status": "Reported",
+        "actual": 2019000000,
+        "unit": "USD",
+        "refs": [
+          {
+            "originalPage": 4,
+            "locator": "Record 3 · 2024 · Line 3",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "Shopify · Net income FY2025",
+        "target": 1231000000,
+        "currency": "USD",
+        "page": 4,
+        "status": "Reported",
+        "actual": 1231000000,
+        "unit": "USD",
+        "refs": [
+          {
+            "originalPage": 4,
+            "locator": "Record 3 · 2025 · Line 3",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "Agnico Eagle · Revenue FY2024",
+        "target": 8285753000,
+        "currency": "USD",
+        "page": 96,
+        "status": "Reported",
+        "actual": 8285753000,
+        "unit": "USD",
+        "refs": [
+          {
+            "originalPage": 96,
+            "locator": "Record 2 · 2024 · Line 2",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "Agnico Eagle · Revenue FY2025",
+        "target": 11907851000,
+        "currency": "USD",
+        "page": 96,
+        "status": "Reported",
+        "actual": 11907851000,
+        "unit": "USD",
+        "refs": [
+          {
+            "originalPage": 96,
+            "locator": "Record 2 · 2025 · Line 2",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "Agnico Eagle · Net income FY2024",
+        "target": 1895581000,
+        "currency": "USD",
+        "page": 96,
+        "status": "Reported",
+        "actual": 1895581000,
+        "unit": "USD",
+        "refs": [
+          {
+            "originalPage": 96,
+            "locator": "Record 3 · 2024 · Line 3",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      },
+      {
+        "label": "Agnico Eagle · Net income FY2025",
+        "target": 4461461000,
+        "currency": "USD",
+        "page": 96,
+        "status": "Reported",
+        "actual": 4461461000,
+        "unit": "USD",
+        "refs": [
+          {
+            "originalPage": 96,
+            "locator": "Record 3 · 2025 · Line 3",
+            "literal": true,
+            "fromURL": true
+          }
+        ],
+        "wrong": false,
+        "supported": true
+      }
+    ],
+    "queries": [
+      {
+        "question": "Which companies grew net income more than 100 percentage points faster than revenue from 2024 to 2025?",
+        "status": "Derived",
+        "answer": "Net income growth was positive and exceeded revenue growth by more than 100 pp in 1 of 3 comparable series: TD Bank Group.",
+        "citations": [
+          {
+            "label": "Agnico Eagle · Net income FY2024",
+            "locator": "Record 3 · 2024 · Line 3"
+          },
+          {
+            "label": "Agnico Eagle · Net income FY2025",
+            "locator": "Record 3 · 2025 · Line 3"
+          },
+          {
+            "label": "Agnico Eagle · Revenue FY2024",
+            "locator": "Record 2 · 2024 · Line 2"
+          },
+          {
+            "label": "Agnico Eagle · Revenue FY2025",
+            "locator": "Record 2 · 2025 · Line 2"
+          },
+          {
+            "label": "Shopify · Net income FY2024",
+            "locator": "Record 3 · 2024 · Line 3"
+          },
+          {
+            "label": "Shopify · Net income FY2025",
+            "locator": "Record 3 · 2025 · Line 3"
+          },
+          {
+            "label": "Shopify · Revenue FY2024",
+            "locator": "Record 2 · 2024 · Line 2"
+          },
+          {
+            "label": "Shopify · Revenue FY2025",
+            "locator": "Record 2 · 2025 · Line 2"
+          },
+          {
+            "label": "TD Bank Group · Net income FY2024",
+            "locator": "Record 3 · 2024 · Line 3"
+          },
+          {
+            "label": "TD Bank Group · Net income FY2025",
+            "locator": "Record 3 · 2025 · Line 3"
+          },
+          {
+            "label": "TD Bank Group · Revenue FY2024",
+            "locator": "Record 2 · 2024 · Line 2"
+          },
+          {
+            "label": "TD Bank Group · Revenue FY2025",
+            "locator": "Record 2 · 2025 · Line 2"
+          }
+        ],
+        "series": [
+          {
+            "label": "Net income",
+            "start": 1895581000,
+            "end": 4461461000,
+            "percent": 135.3611372977467
+          },
+          {
+            "label": "Revenue",
+            "start": 8285753000,
+            "end": 11907851000,
+            "percent": 43.71477160856714
+          },
+          {
+            "label": "Net income",
+            "start": 2019000000,
+            "end": 1231000000,
+            "percent": -39.02922238732046
+          },
+          {
+            "label": "Revenue",
+            "start": 8880000000,
+            "end": 11556000000,
+            "percent": 30.135135135135133
+          },
+          {
+            "label": "Net income",
+            "start": 8842000000,
+            "end": 20538000000,
+            "percent": 132.27776521149062
+          },
+          {
+            "label": "Revenue",
+            "start": 57223000000,
+            "end": 67777000000,
+            "percent": 18.443632804991
+          }
+        ]
+      },
+      {
+        "question": "Which companies grew net income faster than revenue from 2024 to 2025?",
+        "status": "Derived",
+        "answer": "Net income growth was positive and exceeded revenue growth in 2 of 3 comparable series: Agnico Eagle, TD Bank Group.",
+        "citations": [
+          {
+            "label": "Agnico Eagle · Net income FY2024",
+            "locator": "Record 3 · 2024 · Line 3"
+          },
+          {
+            "label": "Agnico Eagle · Net income FY2025",
+            "locator": "Record 3 · 2025 · Line 3"
+          },
+          {
+            "label": "Agnico Eagle · Revenue FY2024",
+            "locator": "Record 2 · 2024 · Line 2"
+          },
+          {
+            "label": "Agnico Eagle · Revenue FY2025",
+            "locator": "Record 2 · 2025 · Line 2"
+          },
+          {
+            "label": "Shopify · Net income FY2024",
+            "locator": "Record 3 · 2024 · Line 3"
+          },
+          {
+            "label": "Shopify · Net income FY2025",
+            "locator": "Record 3 · 2025 · Line 3"
+          },
+          {
+            "label": "Shopify · Revenue FY2024",
+            "locator": "Record 2 · 2024 · Line 2"
+          },
+          {
+            "label": "Shopify · Revenue FY2025",
+            "locator": "Record 2 · 2025 · Line 2"
+          },
+          {
+            "label": "TD Bank Group · Net income FY2024",
+            "locator": "Record 3 · 2024 · Line 3"
+          },
+          {
+            "label": "TD Bank Group · Net income FY2025",
+            "locator": "Record 3 · 2025 · Line 3"
+          },
+          {
+            "label": "TD Bank Group · Revenue FY2024",
+            "locator": "Record 2 · 2024 · Line 2"
+          },
+          {
+            "label": "TD Bank Group · Revenue FY2025",
+            "locator": "Record 2 · 2025 · Line 2"
+          }
+        ],
+        "series": [
+          {
+            "label": "Net income",
+            "start": 1895581000,
+            "end": 4461461000,
+            "percent": 135.3611372977467
+          },
+          {
+            "label": "Revenue",
+            "start": 8285753000,
+            "end": 11907851000,
+            "percent": 43.71477160856714
+          },
+          {
+            "label": "Net income",
+            "start": 2019000000,
+            "end": 1231000000,
+            "percent": -39.02922238732046
+          },
+          {
+            "label": "Revenue",
+            "start": 8880000000,
+            "end": 11556000000,
+            "percent": 30.135135135135133
+          },
+          {
+            "label": "Net income",
+            "start": 8842000000,
+            "end": 20538000000,
+            "percent": 132.27776521149062
+          },
+          {
+            "label": "Revenue",
+            "start": 57223000000,
+            "end": 67777000000,
+            "percent": 18.443632804991
+          }
+        ]
+      },
+      {
+        "question": "Which company had the highest revenue in 2025?",
+        "status": "Unknown",
+        "answer": "These records cannot be ranked on a common numeric scale.",
+        "citations": [
+          {
+            "label": "Agnico Eagle · Revenue FY2025",
+            "locator": "Record 2 · 2025 · Line 2"
+          },
+          {
+            "label": "Shopify · Revenue FY2025",
+            "locator": "Record 2 · 2025 · Line 2"
+          },
+          {
+            "label": "TD Bank Group · Revenue FY2025",
+            "locator": "Record 2 · 2025 · Line 2"
+          }
+        ],
+        "series": []
+      },
+      {
+        "question": "What was Shopify revenue in FY2028?",
+        "status": "Unknown",
+        "answer": "Missing: Shopify · Revenue FY2028.",
+        "citations": [],
+        "series": []
+      }
+    ]
+  }
+}

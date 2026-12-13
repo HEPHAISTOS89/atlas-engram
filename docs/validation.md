@@ -1,5 +1,10 @@
 # Validation ledger · ATLAS × ENGRAM 2.0.1
 
+> Historical validation matrix. See [the local 2.2 contract](local-22.md) and [measured study](measurements/local-22.json) for the current OCR, archive, search and verification work.
+
+
+> Historical release evidence. Consult the [local edition](edition.md) for changes and replays.
+
 The unit of delivery is a **local-first investigation product with a public browser demo**. The numbers below are observations, not guarantees. In particular, unfamiliar layouts caused substantial errors. Repaired examples stay in the regression suite but stop being unseen tests.
 
 [Setup & test commands](reproduce.md) · [Run records](measurements/) · [Method & full tables](evaluation.md) · [Architecture](architecture.md) · [User guide](guide.md)

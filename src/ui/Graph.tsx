@@ -9,6 +9,7 @@ import { layout } from './graphLayout.ts'
 import { SpatialGraph } from '../space/SpatialGraph.tsx'
 
 export type GraphProps = {
+  initialLayers?: boolean
   e: Evaluation
   base: Evaluation
   focus: string
@@ -75,8 +76,6 @@ function FlatGraph({
   function zoom(factor: number) {
     update({ scale: Math.min(2.8, Math.max(0.75, scale * factor)), x, y })
   }
-  const center = [size.w * 0.5, size.h * (compact ? 0.47 : 0.46)]
-  const ring = Math.min(size.w * 0.25, size.h * 0.38)
   const lost = (id: string) =>
     (base.nodes.get(id)?.value != null &&
       e.nodes.get(id)?.value == null &&
@@ -183,26 +182,6 @@ function FlatGraph({
           ) : (
             <>
               <svg width="100%" height="100%" className="edges" aria-hidden="true">
-                <g transform={'translate(' + center.join(' ') + ')'} fill="none" stroke="#b6c2cd">
-                  <ellipse
-                    rx={size.w * (compact ? 0.33 : 0.3)}
-                    ry={size.h * (compact ? 0.33 : 0.36)}
-                    opacity=".59"
-                    strokeDasharray="2 5"
-                  />
-                  {!compact && <ellipse rx={size.w * 0.44} ry={size.h * 0.415} opacity=".32" />}
-                  <circle r={ring} opacity=".30" />
-                  <circle r={ring * 0.65} strokeDasharray="2 5" opacity=".64" />
-                  <circle r={ring * 0.62} opacity=".5" />
-                  {Array.from({ length: 72 }, (_, i) => (
-                    <path
-                      key={i}
-                      d={'M ' + ring + ' 0h' + (i % 6 === 0 ? 7 : 3)}
-                      opacity=".68"
-                      transform={'rotate(' + i * 5 + ')'}
-                    />
-                  ))}
-                </g>
                 {edges.map(({ from: a, to: b, id }) => {
                   const x1 = (size.w * a.x) / 100,
                     y1 = (size.h * a.y) / 100,

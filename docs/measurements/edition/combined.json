@@ -1,0 +1,233 @@
+{
+  "type": "repair replay only",
+  "engine": "663cda93e6b9ab9de61c98fad79f54e70712f6242fd8d9028baebf470985dc5e",
+  "reference": "66eaad65b9a0c3648211acef5fbb0709fc6ae1457185df246688969816d28e28",
+  "revision": "89047dc0562549c96d12081d11a64632bf5dd10db8641356ca298a1c37b5640d",
+  "pages": 1,
+  "cells": [
+    {
+      "id": "A1",
+      "label": "Bunge Global SA · Revenue FY2024",
+      "value": 53108000000,
+      "unit": "USD",
+      "locator": "Page 85 · Line 8 · FY2024 (header 4–7, units 5)",
+      "hash": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+    },
+    {
+      "id": "A2",
+      "label": "Bunge Global SA · Revenue FY2025",
+      "value": 70329000000,
+      "unit": "USD",
+      "locator": "Page 85 · Line 8 · FY2025 (header 4–7, units 5)",
+      "hash": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+    },
+    {
+      "id": "A3",
+      "label": "Bunge Global SA · Net income FY2024",
+      "value": 1188000000,
+      "unit": "USD",
+      "locator": "Page 85 · Line 21 · FY2024 (header 4–7, units 5)",
+      "hash": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d"
+    },
+    {
+      "id": "A4",
+      "label": "Bunge Global SA · Net income FY2025",
+      "value": 843000000,
+      "unit": "USD",
+      "locator": "Page 85 · Line 21 · FY2025 (header 4–7, units 5)",
+      "hash": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d"
+    },
+    {
+      "id": "B1",
+      "label": "Service Corporation International · Revenue FY2024",
+      "value": 4186379000,
+      "unit": "USD",
+      "locator": "Page 44 · Line 11 · FY2024 (header 3–6, units 6) · currency line 8",
+      "hash": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+    },
+    {
+      "id": "B2",
+      "label": "Service Corporation International · Revenue FY2025",
+      "value": 4309234000,
+      "unit": "USD",
+      "locator": "Page 44 · Line 11 · FY2025 (header 3–6, units 6) · currency line 8",
+      "hash": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+    },
+    {
+      "id": "B3",
+      "label": "Service Corporation International · Net income FY2024",
+      "value": 518753000,
+      "unit": "USD",
+      "locator": "Page 44 · Line 27 · FY2024 (header 3–6, units 6) · currency line 8",
+      "hash": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142"
+    },
+    {
+      "id": "B4",
+      "label": "Service Corporation International · Net income FY2025",
+      "value": 542845000,
+      "unit": "USD",
+      "locator": "Page 44 · Line 27 · FY2025 (header 3–6, units 6) · currency line 8",
+      "hash": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142"
+    }
+  ],
+  "observed": [
+    {
+      "id": "A-Q1",
+      "status": "Derived",
+      "answer": "Bunge Global SA · FY2024 → FY2025 — Revenue 32.4264% vs. Net income -29.0404%. Revenue had the higher rate by 61.4668 pp.",
+      "citations": [
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 85 · Line 8 · FY2024 (header 4–7, units 5)",
+          "hash": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+        },
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 85 · Line 8 · FY2025 (header 4–7, units 5)",
+          "hash": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+        },
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 85 · Line 21 · FY2024 (header 4–7, units 5)",
+          "hash": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d"
+        },
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 86 · Line 6 · FY2024 (header 5, units 3)",
+          "hash": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 88 · Line 7 · FY2024 (header 5, units 3)",
+          "hash": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 85 · Line 21 · FY2025 (header 4–7, units 5)",
+          "hash": "5a2c94667ae92d9b5ea858d943c952d6dc5d6256e1c14f88b58010502a547d4d"
+        },
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 86 · Line 6 · FY2025 (header 5, units 3)",
+          "hash": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        },
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 88 · Line 7 · FY2025 (header 5, units 3)",
+          "hash": "2a6089f5f621d33b6f67371cb9b9e110dd0152ac37351a8f4304da6002fe1fd3"
+        }
+      ]
+    },
+    {
+      "id": "A-Q2",
+      "status": "Unknown",
+      "answer": "Missing: Bunge Global SA · Revenue FY2028.",
+      "citations": []
+    },
+    {
+      "id": "B-Q1",
+      "status": "Derived",
+      "answer": "Service Corporation International · FY2024 → FY2025 — Revenue 2.9346% vs. Net income 4.6442%. Net income had the higher rate by 1.7096 pp.",
+      "citations": [
+        {
+          "url": "https://sciannualmeeting.com/media/chjnaibt/SCIAnnualReport2025.pdf",
+          "locator": "Page 44 · Line 11 · FY2024 (header 3–6, units 6) · currency line 8",
+          "hash": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+        },
+        {
+          "url": "https://sciannualmeeting.com/media/chjnaibt/SCIAnnualReport2025.pdf",
+          "locator": "Page 44 · Line 11 · FY2025 (header 3–6, units 6) · currency line 8",
+          "hash": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+        },
+        {
+          "url": "https://sciannualmeeting.com/media/chjnaibt/SCIAnnualReport2025.pdf",
+          "locator": "Page 44 · Line 27 · FY2024 (header 3–6, units 6) · currency line 8",
+          "hash": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142"
+        },
+        {
+          "url": "https://sciannualmeeting.com/media/chjnaibt/SCIAnnualReport2025.pdf",
+          "locator": "Page 45 · Line 7 · FY2024 (header 5, units 6)",
+          "hash": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3"
+        },
+        {
+          "url": "https://sciannualmeeting.com/media/chjnaibt/SCIAnnualReport2025.pdf",
+          "locator": "Page 44 · Line 27 · FY2025 (header 3–6, units 6) · currency line 8",
+          "hash": "be155b13533f085e9f03c5c5d07f5dc5dc2b03238c9ee6a088852772a961b142"
+        },
+        {
+          "url": "https://sciannualmeeting.com/media/chjnaibt/SCIAnnualReport2025.pdf",
+          "locator": "Page 45 · Line 7 · FY2025 (header 5, units 6)",
+          "hash": "63f46fc9309b60dd60bed21b2c85eea313a017980a4f64a4ca5a17fbbad83fb3"
+        }
+      ]
+    },
+    {
+      "id": "B-Q2",
+      "status": "Unknown",
+      "answer": "Missing: Service Corporation International · Revenue FY2028.",
+      "citations": []
+    },
+    {
+      "id": "A-Q3",
+      "status": "Reported",
+      "answer": "July 2, 2025",
+      "citations": [
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 92 · Line 6–10",
+          "hash": "6eed2e5eca7e4ab38851d53eaf1e80baec4a350d6ff22c50e30bb324457aac10"
+        },
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 92 · Line 1–5",
+          "hash": "6af44d64881119abde8557d5d3632a46110169b6abdd14880b548a292d511cfb"
+        }
+      ]
+    },
+    {
+      "id": "AB-Q4",
+      "status": "Derived",
+      "answer": "Highest among comparable series: Bunge Global SA (32.4264%).",
+      "citations": [
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 85 · Line 8 · FY2024 (header 4–7, units 5)",
+          "hash": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+        },
+        {
+          "url": "https://investors.bunge.com/~/media/Files/B/Bunge-IR/documents/shareholder-meeting-materials/bunge-2025-annual-report.pdf",
+          "locator": "Page 85 · Line 8 · FY2025 (header 4–7, units 5)",
+          "hash": "ff6dc6cae575cbdb5dc376f01fe198f8a644e9ff51558d6a7abb8c43b7bff16a"
+        },
+        {
+          "url": "https://sciannualmeeting.com/media/chjnaibt/SCIAnnualReport2025.pdf",
+          "locator": "Page 44 · Line 11 · FY2024 (header 3–6, units 6) · currency line 8",
+          "hash": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+        },
+        {
+          "url": "https://sciannualmeeting.com/media/chjnaibt/SCIAnnualReport2025.pdf",
+          "locator": "Page 44 · Line 11 · FY2025 (header 3–6, units 6) · currency line 8",
+          "hash": "b61a3c28e2a665718ee64531832441f1920e110327fad92e25e3daa38661e091"
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "status": "Unknown",
+      "answer": "No available evidence matched. Try a field name, another date or a new source.",
+      "citations": []
+    },
+    {
+      "id": "C2",
+      "status": "Unknown",
+      "answer": "No available evidence matched. Try a field name, another date or a new source.",
+      "citations": []
+    },
+    {
+      "id": "C3",
+      "status": "Unknown",
+      "answer": "No explicit completion date is supported for both parties.",
+      "citations": []
+    }
+  ]
+}

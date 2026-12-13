@@ -67,7 +67,9 @@ export function challenge({ project, run, kind }: Brief): Review {
     const dates = unique(docs.map((d) => d.known))
       .sort()
       .reverse()
-    for (const date of dates.slice(0, 8)) {
+    // Keep the oldest boundary even when recent publications all repeat it.
+    const probes = dates.length > 8 ? [...dates.slice(0, 7), dates.at(-1)!] : dates
+    for (const date of probes) {
       const day = new Date(Date.parse(date) - 86400000).toISOString().slice(0, 10)
       if (day.length !== 10) continue
       const scope = { ...run.scope, known: day }
@@ -88,22 +90,28 @@ export function challenge({ project, run, kind }: Brief): Review {
     return result('No change across ' + trials + ' earlier knowledge cutoffs tested.')
   }
 
-  // Search direct cuts before trying paired removals; stop at the first
-  // counterexample, with a bounded number of full re-evaluations.
+  // A single document may be redundant. If all single cuts survive,
+  // ask the graph which reports independently support the same input.
+  // This is a scope experiment, not a claim that publishers colluded.
   const candidates = docs.slice(0, 8)
   const keys = new Set(
     targets.flatMap((id) => provenance(e, id).map((ref) => entryKey(e.byId.get(ref.doc)!, ref.index))),
   )
   const contested = [...keys].filter((k) => e.nodes.get(k)?.status === 'Conflict').length
   const intro = contested ? contested + ' conflicting input' + (contested === 1 ? '' : 's') + '. ' : ''
+  const tried = new Set<string>()
   const test = (cut: typeof docs) => {
+    const key = JSON.stringify(cut.map((d) => d.id).sort())
+    if (tried.has(key) || trials >= 12) return
+    tried.add(key)
     const scope = { ...run.scope, excluded: unique([...run.scope.excluded, ...cut.map((d) => d.id)]) }
     const changed = trial(scope)
     if (changed.length)
       return result(
         intro +
-          'Removing ' +
-          cut.map((d) => d.title).join(' and ') +
+          (cut.length > 2
+            ? 'Single withdrawals held. Removing all ' + cut.length + ' sources for one input'
+            : 'Removing ' + cut.map((d) => d.title).join(' and ')) +
           ' changes the selected evidence or its result. ' +
           trials +
           ' withdrawal test' +
@@ -116,6 +124,18 @@ export function challenge({ project, run, kind }: Brief): Review {
   for (const d of candidates) {
     const hit = test([d])
     if (hit) return hit
+  }
+  const groups = [...keys]
+    .map((k) => unique((e.nodes.get(k)?.refs || []).map((r) => r.doc)))
+    .filter((g) => g.length > 1 && g.length <= 40)
+    .sort((a, b) => a.length - b.length)
+  for (const group of groups) {
+    if (trials >= 12) break
+    const cut = docs.filter((d) => group.includes(d.id))
+    if (cut.length === group.length) {
+      const hit = test(cut)
+      if (hit) return hit
+    }
   }
   for (let i = 0; i < candidates.length && trials < 12; i++)
     for (let j = i + 1; j < candidates.length && trials < 12; j++) {
@@ -136,12 +156,23 @@ export function verifyReview(brief: Brief, review: Review) {
     review.trials > (brief.kind === 'chronology' ? 8 : 12)
   )
     return false
+  // Bind the witness *and the user-visible account* to a deterministic
+  // re-execution. Channel and elapsed time belong to the worker, not its claims.
+  if (!Number.isFinite(review.trace?.ms) || review.trace.ms < 0) return false
+  const check = challenge(brief)
+  if (
+    review.trials !== check.trials ||
+    review.trace.actor !== check.trace.actor ||
+    review.trace.detail !== check.trace.detail ||
+    review.effect !== check.effect ||
+    JSON.stringify(review.scenario) !== JSON.stringify(check.scenario)
+  )
+    return false
   if (!review.scenario) {
     // A worker must not be able to suppress a discovered cut merely by
     // returning an empty array. Recheck a negative bounded search too.
     if (review.changed.length || review.effect !== undefined) return false
-    const check = challenge(brief)
-    return !check.scenario && review.trials === check.trials
+    return !check.scenario
   }
   const { project, run, kind } = brief,
     a = run.scope,
@@ -162,15 +193,28 @@ export function verifyReview(brief: Brief, review: Review) {
       return false
   } else {
     const extra = b.excluded.filter((id) => !a.excluded.includes(id))
+    if (extra.length > 2) {
+      // A multi-source cut must be exactly the active support of ONE leaf,
+      // not a worker-selected union that simply clears the workspace.
+      const leaves = run.selected.flatMap((id) => provenance(current, id))
+      if (
+        !leaves.some((r) => {
+          const leaf = current.nodes.get(entryKey(current.byId.get(r.doc)!, r.index))
+          const ids = unique((leaf?.refs || []).map((x) => x.doc))
+          return ids.length === extra.length && ids.every((id) => extra.includes(id))
+        })
+      )
+        return false
+    }
     if (
       b.known !== a.known ||
       unique(b.excluded).length !== b.excluded.length ||
       !extra.length ||
-      extra.length > 2 ||
+      extra.length > 40 ||
       extra.some((id) => !provenanceIds.includes(id))
     )
       return false
   }
   const changed = delta(current, evaluate(project, b), run.selected)
-  return changed.length > 0 && same(changed, review.changed) && review.effect === replay(project, run, b)
+  return changed.length > 0 && same(changed, review.changed) && same(check.changed, review.changed)
 }

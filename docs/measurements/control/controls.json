@@ -1,0 +1,226 @@
+{
+  "evidence": "Known public filings; regression and fault injection, never an official dataset.",
+  "engine": "52ac167f8471cf8a3663303b9064b6b32f1b8c64528a47112e8dff2cc6e27c10",
+  "original": "797f5efa64530593b4f3dbb06a61134953edb2a0ef4ae5559f515d4ee4c490b5",
+  "revised": "e857ad86fcf981513ed81c01d6ccd016b5e7131bec4eecb0dbd666fa97173ba0",
+  "pages": 3,
+  "rows": 4619,
+  "temporal": {
+    "before": [
+      {
+        "date": "2025-10-21",
+        "doc": 2,
+        "id": "8d6dbabc14267705f8376620c6415e210b7e5ce2c74ddc5d9e4cd01228a2ed18",
+        "status": "Matches",
+        "hits": [
+          "Line 345"
+        ]
+      },
+      {
+        "date": "2025-10-21",
+        "doc": 2,
+        "id": "6b45e1ccdc4fa0ecb3f1ba928e51851a60fd589d4cf42d8e7c94319c648d8ead",
+        "status": "Matches",
+        "hits": [
+          "Line 348"
+        ]
+      },
+      {
+        "date": "2025-10-21",
+        "doc": 2,
+        "id": "8dd0e874d9ceebf150095ad7155c4a6ef6583f442f2be8a687c8987faebffda6",
+        "status": "Matches",
+        "hits": [
+          "Line 4"
+        ]
+      },
+      {
+        "date": "2026-02-11",
+        "doc": 3,
+        "id": "a6b6aa55eaf57e6e3475bfa86a77ec131b4c12678244cf48c282ea03b3a19759",
+        "status": "Matches",
+        "hits": [
+          "Line 13",
+          "Line 50"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "date": "2025-10-21",
+        "doc": 2,
+        "id": "8d6dbabc14267705f8376620c6415e210b7e5ce2c74ddc5d9e4cd01228a2ed18",
+        "status": "Matches",
+        "hits": []
+      },
+      {
+        "date": "2025-10-21",
+        "doc": 2,
+        "id": "6b45e1ccdc4fa0ecb3f1ba928e51851a60fd589d4cf42d8e7c94319c648d8ead",
+        "status": "Matches",
+        "hits": []
+      },
+      {
+        "date": "2025-10-21",
+        "doc": 2,
+        "id": "8dd0e874d9ceebf150095ad7155c4a6ef6583f442f2be8a687c8987faebffda6",
+        "status": "Matches",
+        "hits": []
+      },
+      {
+        "date": "2026-02-11",
+        "doc": 3,
+        "id": "a6b6aa55eaf57e6e3475bfa86a77ec131b4c12678244cf48c282ea03b3a19759",
+        "status": "Matches",
+        "hits": []
+      }
+    ],
+    "controls": {
+      "operatingConstraint": true,
+      "managementOutlook": true
+    }
+  },
+  "comparison": {
+    "status": "Derived",
+    "answer": "Net income growth was positive and exceeded revenue growth by more than 100 pp in 1 of 3 comparable series: TD Bank Group.",
+    "audit": {
+      "ok": true,
+      "arithmetic": 9,
+      "disclosures": 0,
+      "visited": 12,
+      "originals": {
+        "ok": true,
+        "lines": 12,
+        "cells": 12,
+        "unsupported": 0
+      }
+    },
+    "tests": [
+      {
+        "source": "Agnico Eagle · Results · 2026-06-30",
+        "location": "Page 96 · Line 22 · FY2024 (header 2–6, units 3)",
+        "hash": "f9e06b7882d56ae15ca1edad687f7dc45940cd79a2406b159c45e38f795134ac",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "Agnico Eagle · Results · 2026-06-30",
+        "location": "Page 96 · Line 22 · FY2025 (header 2–6, units 3)",
+        "hash": "f9e06b7882d56ae15ca1edad687f7dc45940cd79a2406b159c45e38f795134ac",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "Agnico Eagle · Results · 2026-06-30",
+        "location": "Page 96 · Line 8 · FY2024 (header 2–6, units 3)",
+        "hash": "5ff6a22f03c8a21b47414a5a8d0bd6977a85bd1bde34568559a6214f00ad09e8",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "Agnico Eagle · Results · 2026-06-30",
+        "location": "Page 96 · Line 8 · FY2025 (header 2–6, units 3)",
+        "hash": "5ff6a22f03c8a21b47414a5a8d0bd6977a85bd1bde34568559a6214f00ad09e8",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "Shopify · Results · 2026-02-28",
+        "location": "Page 4 · Line 35 · FY2024 (header 2–17, units 3)",
+        "hash": "762c18e458e540cdc74276a211b311970734af05baf77f0d4178ea63a144bfc5",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "Shopify · Results · 2026-02-28",
+        "location": "Page 4 · Line 35 · FY2025 (header 2–17, units 3)",
+        "hash": "762c18e458e540cdc74276a211b311970734af05baf77f0d4178ea63a144bfc5",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "Shopify · Results · 2026-02-28",
+        "location": "Page 4 · Line 21 · FY2024 (header 2–17, units 3, subtotal rows 18–20)",
+        "hash": "ac8b9425446c6910fe84ec2b98c0336409351fad5f9f8ee5cd241f46af73835d",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "Shopify · Results · 2026-02-28",
+        "location": "Page 4 · Line 21 · FY2025 (header 2–17, units 3, subtotal rows 18–20)",
+        "hash": "ac8b9425446c6910fe84ec2b98c0336409351fad5f9f8ee5cd241f46af73835d",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "TD Bank Group · Results · 2025-12-31",
+        "location": "Page 22 · Line 60 · FY2024 (header 5–16, units 8)",
+        "hash": "86533663443c42bc30a70092b02abf53a3d5cc8a0728dd56447f9321e79376cd",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "TD Bank Group · Results · 2025-12-31",
+        "location": "Page 22 · Line 60 · FY2025 (header 5–16, units 8)",
+        "hash": "86533663443c42bc30a70092b02abf53a3d5cc8a0728dd56447f9321e79376cd",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "TD Bank Group · Results · 2025-12-31",
+        "location": "Page 22 · Line 42 · FY2024 (header 5–16, units 8)",
+        "hash": "f334beaa47e6e9abe035a258035c65cf9c14449f750315cd58d6777a5a65fc2d",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      },
+      {
+        "source": "TD Bank Group · Results · 2025-12-31",
+        "location": "Page 22 · Line 42 · FY2025 (header 5–16, units 8)",
+        "hash": "f334beaa47e6e9abe035a258035c65cf9c14449f750315cd58d6777a5a65fc2d",
+        "checks": [
+          "Unknown",
+          "Unknown"
+        ]
+      }
+    ],
+    "recovered": true
+  },
+  "bank": {
+    "status": "Derived",
+    "audit": {
+      "ok": true,
+      "arithmetic": 0,
+      "disclosures": 4,
+      "visited": 12,
+      "originals": {
+        "ok": true,
+        "lines": 12,
+        "cells": 0,
+        "unsupported": 0
+      }
+    },
+    "excluded": "Matches"
+  }
+}

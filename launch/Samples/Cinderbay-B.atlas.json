@@ -1,0 +1,50 @@
+{
+  "sources": [
+    {
+      "title": "Expired structure · Seabrook",
+      "valid": "2019-01-01",
+      "known": "2020-01-02",
+      "until": "2023-12-01",
+      "text": "Seabrook Logistics is wholly owned by Bancroft Marine."
+    },
+    {
+      "title": "Proposed sale · non-binding",
+      "valid": "2026-03-20",
+      "known": "2026-03-22",
+      "text": "Subject to regulatory approval, Salt Trading may acquire Cinderbay. No transfer has been completed."
+    },
+    {
+      "title": "Linden Holdings · consolidated accounts",
+      "valid": "2025-12-31",
+      "known": "2026-02-20",
+      "unit": "USD millions",
+      "entity": "Linden Holdings",
+      "format": "CSV",
+      "text": "Metric,2025,2024\nNet income,32,27\nRevenue,926,355\nOperating income,54,44"
+    },
+    {
+      "title": "Group structure",
+      "valid": "2024-01-01",
+      "known": "2025-05-10",
+      "text": "Linden Holdings has no parent company."
+    },
+    {
+      "title": "Annual disclosure · Heron",
+      "valid": "2024-12-31",
+      "known": "2025-02-08",
+      "text": "Linden Holdings owns 100% of Heron Ports."
+    },
+    {
+      "title": "Corporate registry · Seabrook",
+      "valid": "2023-12-01",
+      "known": "2024-01-20",
+      "text": "Seabrook Logistics is a wholly owned subsidiary of Heron Ports."
+    },
+    {
+      "title": "Brand register",
+      "valid": "2022-02-01",
+      "known": "2022-02-11",
+      "text": "Cinderbay is a trading name of Seabrook Logistics."
+    }
+  ]
+}

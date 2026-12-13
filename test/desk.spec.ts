@@ -71,7 +71,7 @@ test('Home and all four maps: navigation, orbit, source reader and keyboard sear
     await expect(p.getByRole('dialog', { name: 'Find a point' })).toBeVisible()
     await p.keyboard.press('Escape')
     await overflow(p)
-    await link(p, 'Atlas × Engram home').click()
+    await link(p, 'Tracefold home').click()
   }
 })
 
@@ -279,7 +279,7 @@ test('Phone: navigable controls, no document overflow, recovery and user input',
   await p.getByRole('checkbox', { name: /Meridian award/ }).check()
   await expect(p.locator('.impact strong')).toHaveText('Unknown')
   await button(p, 'Restore all').click()
-  await link(p, 'Atlas × Engram home').click()
+  await link(p, 'Tracefold home').click()
   await newProject(p, 'Mobile')
   await overflow(p)
   await addNote(p, 'North', 'Delta: 35 W')
@@ -315,4 +315,28 @@ test('Fresh prose: answer offsets, original passage and persistence; determinist
   await expect(p.locator('.answer')).toContainText('Lisbon')
   await expect(p.locator('.answer .state')).toContainText('Matches')
   await expect(p.locator('.proposal')).toHaveCount(0)
+})
+test('HTML news rails cannot become evidence; the imported statement keeps its physical locator', async ({
+  page: p,
+}) => {
+  await newProject(p, 'Issuer timelines')
+  const file = p.getByLabel('Choose source file')
+  const input = (text: string) =>
+    file.setInputFiles({ name: 'issuer.html', mimeType: 'text/html', buffer: Buffer.from(text) })
+  await input('<main>Division A</main><main>Division B</main>')
+  await expect(p.getByRole('alert')).toContainText('Multiple main sections')
+  await input(
+    '<header>Widgets: 999</header><main><h1>Disclosures</h1><aside><p>Read more</p><ul><li><a href="/not-loaded">Widgets: 717</a></li></ul></aside><p>Widgets: 350</p></main><section>Widgets: 480</section>',
+  )
+  await modal(p, 'Add source').click()
+  await expect(p.getByRole('dialog')).toHaveCount(0)
+  await link(p, 'Investigate').click()
+  await run(p, 'Widgets')
+  const a = p.locator('.answer')
+  await expect(a).toContainText('Widgets: 350')
+  await expect(a).toContainText('Line 5')
+  await expect(a).not.toContainText(/999|717|480/)
+  await p.reload()
+  await expect(a).toContainText('Widgets: 350')
+  await expect(a).toContainText('Line 5')
 })

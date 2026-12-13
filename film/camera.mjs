@@ -6,12 +6,13 @@ const ports = { atlas: 4311 }
 export const setup = { atlas: [75, 40] }
 const ease = (t) => t * t * (3 - 2 * t)
 const sleep = (t) => new Promise((y) => setTimeout(y, t))
-export async function film(id, shoot) {
+export async function film(id, shoot, duration) {
   const draft = !!process.env.DRAFT
-  const [bar, length] = setup[id],
+  const [bar, normalLength] = setup[id],
+    length = duration || normalLength,
     width = +(process.env.WIDTH || 1440),
     height = (width * 9) / 16
-  const dir = 'work/screen/' + id + '/' + (draft ? 'rough' : 'take')
+  const dir = 'work/screen/' + id + '/' + (duration ? 'reading-' : '') + (draft ? 'rough' : 'take')
   await mkdir(dir, { recursive: true })
   const browser = await chromium.launch({
     channel: 'chrome',

@@ -43,6 +43,22 @@ try {
       .getByLabel('Choose source file')
       .setInputFiles({ name: file, mimeType: 'application/pdf', buffer: raw })
     await expect(p.locator('.file-name')).toContainText(file, { timeout: 35000 })
+    // The pinned AT&T PDF ends with an image-only logo on page 19.
+    // Visually checked against that page: no numbers, only the name.
+    // Never accept any unreviewed scan as if it had an embedded text layer.
+    const opticalPages = await p.locator('.scan-page').count()
+    assert.equal(opticalPages, file === 'att.pdf' ? 1 : 0)
+    if (opticalPages) {
+      await button('Compare page 19').click()
+      await expect(p.getByRole('img', { name: 'Original page 19' })).toBeVisible()
+      const logo = p.getByLabel(/Page 19 · OCR confidence/)
+      assert.match((await logo.inputValue()).trim(), /^[^a-z0-9]{0,5}AT&T$/i)
+      await logo.fill('AT&T')
+      await expect(
+        p.getByRole('dialog').getByRole('button', { name: 'Add source', exact: true }),
+      ).toBeDisabled()
+      await p.getByLabel('I checked the scanned text').check()
+    }
     await p.getByText('Set context for tables or reports').click()
     await p.getByLabel('Company or subject').fill(entity)
     await p.getByLabel('Valid from').fill('2025-12-31')
@@ -89,7 +105,16 @@ try {
     await expect(p.locator('.answer')).toContainText(expected)
     await ctx.close()
     assert.deepEqual(errors, [])
-    results.push({ file, sha256, question, expected, sourcePage, errors, retainedAfterReload: true })
+    results.push({
+      file,
+      sha256,
+      opticalPages,
+      question,
+      expected,
+      sourcePage,
+      errors,
+      retainedAfterReload: true,
+    })
   }
   assert.equal(results.length, 3)
   console.log(JSON.stringify({ version: browser.version(), results }, null, 2))

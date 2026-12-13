@@ -1,6 +1,7 @@
 // FinQA development retrieval, not answer/program execution. The model sees
 // only the question and original document rows. In particular do not read
 // upstream system rankings, gold answer text, programs or human explanations.
+import { rerank } from '../src/engine/analysis/rerank.ts'
 import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import assert from 'node:assert/strict'
@@ -106,7 +107,7 @@ for (const d of examples) {
     vector: grade(vector),
     sparse: grade(sparse),
     hybrid: grade(hybrid),
-    atlas: grade(bounded),
+    atlas: grade(rerank(e, q, bounded)),
   })
   if (scores.length % 50 === 0) console.error('FinQA ·', scores.length, '/', examples.length)
 }

@@ -1,0 +1,122 @@
+{
+  "type": "repair replay only",
+  "engine": "663cda93e6b9ab9de61c98fad79f54e70712f6242fd8d9028baebf470985dc5e",
+  "reference": "6bbf3b634ca99b84d1cddffd723c40b7ccca1e9ef152a0dc2bf74d08a257c194",
+  "sha256": "b721b1c3d9beef680c82b01a1d04df6be6193fe4d806239c0b198473bd0ef22a",
+  "revision": "5ef90cb94940804950c32f640a1b51c22a4e71c0155e88bb506d1c44357a2030",
+  "pages": 1,
+  "cells": [
+    {
+      "id": "T1",
+      "label": "WSP Global · Revenue FY2024",
+      "amount": 16166800000,
+      "unit": "CAD",
+      "locators": [
+        "Page 8 · Line 3 · FY2024 (header 1, units 30)"
+      ]
+    },
+    {
+      "id": "T2",
+      "label": "WSP Global · Revenue FY2025",
+      "amount": 18285000000,
+      "unit": "CAD",
+      "locators": [
+        "Page 8 · Line 3 · FY2025 (header 1, units 30)"
+      ]
+    },
+    {
+      "id": "T3",
+      "label": "WSP Global · Net income FY2024",
+      "amount": 681400000,
+      "unit": "CAD",
+      "locators": [
+        "Page 9 · Line 3 · FY2024 (header 1, units 24)",
+        "Page 12 · Line 4 · FY2024 (header 1, units 34)"
+      ]
+    },
+    {
+      "id": "T4",
+      "label": "WSP Global · Net income FY2025",
+      "amount": 963800000,
+      "unit": "CAD",
+      "locators": [
+        "Page 9 · Line 3 · FY2025 (header 1, units 24)",
+        "Page 12 · Line 4 · FY2025 (header 1, units 34)"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q1",
+      "status": "Derived",
+      "answer": "WSP Global · FY2024 → FY2025 — Revenue 13.1022% vs. Net income 41.4441%. Net income had the higher rate by 28.3419 pp.",
+      "citations": [
+        {
+          "locator": "Page 8 · Line 3 · FY2024 (header 1, units 30)",
+          "hash": "690efb269901062efd4af2ac33b4a3c3c353fffd52a527767f7521489462e876"
+        },
+        {
+          "locator": "Page 8 · Line 3 · FY2025 (header 1, units 30)",
+          "hash": "690efb269901062efd4af2ac33b4a3c3c353fffd52a527767f7521489462e876"
+        },
+        {
+          "locator": "Page 9 · Line 3 · FY2024 (header 1, units 24)",
+          "hash": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+        },
+        {
+          "locator": "Page 12 · Line 4 · FY2024 (header 1, units 34)",
+          "hash": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+        },
+        {
+          "locator": "Page 9 · Line 3 · FY2025 (header 1, units 24)",
+          "hash": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+        },
+        {
+          "locator": "Page 12 · Line 4 · FY2025 (header 1, units 34)",
+          "hash": "37fabe9ddb331e6948751a5256ad6718708ef49384d55aed51cfbf32a6beffca"
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "status": "Unknown",
+      "answer": "Missing: WSP Global · Revenue FY2028.",
+      "citations": []
+    },
+    {
+      "id": "Q3",
+      "status": "Reported",
+      "answer": "October 1, 2024",
+      "citations": [
+        {
+          "locator": "Page 26 · Line 14",
+          "hash": "b15c8abead891baf83b38e366364e7f9d1298666dcbd79c8a31a36ca1572100a"
+        },
+        {
+          "locator": "Page 26 · Line 15",
+          "hash": "4017add89dccf0e93df527b5121b9db35d38c3bb6ce2a80795583112e3eaf287"
+        },
+        {
+          "locator": "Page 14 · Line 2",
+          "hash": "93522a6686455ccf161d9f84c2232fdba4f3168878839ef86f248c2ec1a846f7"
+        },
+        {
+          "locator": "Page 14 · Line 3",
+          "hash": "7f2bdd14e2d1ebe979d35c3695a4cd9a2f0b143fb526acc4de45d96fe18c977a"
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "status": "Unknown",
+      "answer": "No available evidence matched. Try a field name, another date or a new source.",
+      "citations": []
+    },
+    {
+      "id": "C2",
+      "status": "Unknown",
+      "answer": "No explicit completion date is supported for both parties.",
+      "citations": []
+    }
+  ]
+}

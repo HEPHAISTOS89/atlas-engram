@@ -1,0 +1,149 @@
+{
+  "engine": "fa672027f7e7de2e1a841a49d5bc5cd53dd1463bfbc214bd09285c197ebbabc4",
+  "name": "enbridge.pdf",
+  "sha": "ac9f0cdb36af7f9282bb42c2db48af1c93923140761fe9a0900b5a2931087bd1",
+  "pages": 124,
+  "revision": "d174c23d457adbacdb8fffee86bab0d59ddf7b05be23ce8a491ce8be2de648d2",
+  "entries": 5633,
+  "rows": [
+    {
+      "label": "Enbridge · Revenue FY2024",
+      "target": 53473000000,
+      "currency": "CAD",
+      "page": 6,
+      "status": "Conflict",
+      "unit": "",
+      "refs": [
+        {
+          "originalPage": 6,
+          "locator": "Page 6 · Line 10 · FY2024 (header 3–5, units 5)",
+          "literal": true,
+          "fromURL": true
+        },
+        {
+          "originalPage": 36,
+          "locator": "Page 36 · Line 32 · FY2024 (header 30)",
+          "literal": false,
+          "fromURL": true
+        },
+        {
+          "originalPage": 38,
+          "locator": "Page 38 · Line 7 · FY2024 (header 5)",
+          "literal": false,
+          "fromURL": true
+        },
+        {
+          "originalPage": 47,
+          "locator": "Page 47 · Line 12 · FY2024 (header 10)",
+          "literal": false,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": false
+    },
+    {
+      "label": "Enbridge · Revenue FY2025",
+      "target": 65194000000,
+      "currency": "CAD",
+      "page": 6,
+      "status": "Conflict",
+      "unit": "",
+      "refs": [
+        {
+          "originalPage": 6,
+          "locator": "Page 6 · Line 10 · FY2025 (header 3–5, units 5)",
+          "literal": true,
+          "fromURL": true
+        },
+        {
+          "originalPage": 32,
+          "locator": "Page 32 · Line 30",
+          "literal": false,
+          "fromURL": true
+        },
+        {
+          "originalPage": 47,
+          "locator": "Page 47 · Line 12 · FY2025 (header 10)",
+          "literal": false,
+          "fromURL": true
+        },
+        {
+          "originalPage": 95,
+          "locator": "Page 95 · Line 2",
+          "literal": false,
+          "fromURL": true
+        }
+      ],
+      "wrong": false,
+      "supported": false
+    },
+    {
+      "label": "Enbridge · Net income FY2024",
+      "target": 5631000000,
+      "currency": "CAD",
+      "page": 6,
+      "status": "Absent",
+      "refs": [],
+      "wrong": false,
+      "supported": false
+    },
+    {
+      "label": "Enbridge · Net income FY2025",
+      "target": 7789000000,
+      "currency": "CAD",
+      "page": 6,
+      "status": "Absent",
+      "refs": [],
+      "wrong": false,
+      "supported": false
+    }
+  ],
+  "queries": [
+    {
+      "question": "Did Enbridge net income grow faster than revenue from 2024 to 2025?",
+      "status": "Unknown",
+      "answer": "I cannot safely assign the qualifier “net income” to a field or entity.",
+      "series": [],
+      "citations": [
+        {
+          "label": "Net",
+          "value": "Net",
+          "locator": "Page 62 · Line 12"
+        },
+        {
+          "label": "Net",
+          "value": "Net",
+          "locator": "Page 62 · Line 51"
+        },
+        {
+          "label": "Net",
+          "value": "Net",
+          "locator": "Page 63 · Line 9"
+        },
+        {
+          "label": "2024",
+          "value": "2024",
+          "locator": "Page 91 · Line 35"
+        }
+      ]
+    },
+    {
+      "question": "What was Enbridge operating income in 2025?",
+      "status": "Reported",
+      "answer": "Enbridge · Operating income FY2025: 10,958,000,000 CAD",
+      "series": [],
+      "citations": [
+        {
+          "label": "Enbridge · Operating income FY2025",
+          "value": 10958000000,
+          "unit": "CAD",
+          "locator": "Page 6 · Line 18 · FY2025 (header 3–5, units 5)"
+        }
+      ]
+    }
+  ],
+  "expectedOperating": 10958000000,
+  "supported": 0,
+  "wrongReported": 0
+}

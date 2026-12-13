@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "title": "TD Bank Group · FY2025 consolidated income · 31 October year end · PDF p. 22",
+      "entity": "TD Bank Group",
+      "known": "2025-12-31",
+      "valid": "2025-10-31",
+      "format": "CSV",
+      "unit": "CAD millions",
+      "url": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2025/q4/q4-2025-news-release-en.pdf#page=22",
+      "text": "Metric,2025,2024\nTotal revenue,67777,57223\nNet income,20538,8842"
+    },
+    {
+      "title": "Shopify · FY2025 consolidated operations · 31 December year end · PDF p. 4",
+      "entity": "Shopify",
+      "known": "2026-02-28",
+      "valid": "2025-12-31",
+      "format": "CSV",
+      "unit": "USD millions",
+      "url": "https://s27.q4cdn.com/572064924/files/doc_financials/2025/q4/Shopify_Investor_Press_Release_Q4-25_FINAL.pdf#page=4",
+      "text": "Metric,2025,2024\nRevenue,11556,8880\nNet income,1231,2019"
+    },
+    {
+      "title": "Agnico Eagle · FY2025 consolidated income · 31 December year end · PDF p. 96",
+      "entity": "Agnico Eagle",
+      "known": "2026-06-30",
+      "valid": "2025-12-31",
+      "format": "CSV",
+      "unit": "USD thousands",
+      "url": "https://s205.q4cdn.com/243646470/files/doc_financials/annual/2025/2025-Annual-Report.pdf#page=96",
+      "text": "Metric,2025,2024\nRevenue,11907851,8285753\nNet income,4461461,1895581"
+    }
+  ]
+}

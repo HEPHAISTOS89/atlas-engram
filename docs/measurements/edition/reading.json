@@ -1,0 +1,5494 @@
+{
+  "runtime": {
+    "node": "v24.14.1",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M2 Pro"
+  },
+  "model": "ebdad152fcb36af5fa7c999ac64ba11b9250048dfabb822899698c90bffe1cb1",
+  "loadMs": 258.43554,
+  "minimumMargin": 2.5,
+  "description": "SQuAD 2 dev; 160 answerable and 160 unanswerable, fixed SHA-256 ordering of ids. Known paragraph vs top four text fragments within its article using the sparse retriever. Some in-document nulls may be answered elsewhere in that article. Development sample, not a hidden test. No evidence certification.",
+  "elapsedMs": 212254.73067,
+  "knownPassage": {
+    "total": 320,
+    "exact": 252,
+    "meanF1": 0.82428,
+    "answerable": 160,
+    "answerableExact": 122,
+    "missed": 18,
+    "unanswerable": 160,
+    "abstentions": 130,
+    "plausibleYetUnanswerable": 30,
+    "returned": 172,
+    "latencyMs": {
+      "n": 320,
+      "p50": 185.47188,
+      "p95": 370.30246,
+      "p99": 501.94462,
+      "max": 661.30592
+    }
+  },
+  "retrieved": {
+    "total": 320,
+    "exact": 218,
+    "meanF1": 0.71482,
+    "answerable": 160,
+    "answerableExact": 98,
+    "missed": 25,
+    "unanswerable": 160,
+    "abstentions": 120,
+    "plausibleYetUnanswerable": 40,
+    "returned": 175,
+    "latencyMs": {
+      "n": 320,
+      "p50": 467.08658,
+      "p95": 631.78367,
+      "p99": 694.87042,
+      "max": 716.51354
+    }
+  },
+  "inFirstFour": 147,
+  "rows": [
+    {
+      "id": "5ad25f29d7d075001a428f60",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 207.48979,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 689.11217
+    },
+    {
+      "id": "5a25fa34c93d92001a400370",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 212.34854,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 511.85271
+    },
+    {
+      "id": "5a6659d3846392001a1e1b0f",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 280.26842,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 473.98854
+    },
+    {
+      "id": "5ad24e85d7d075001a428c52",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 194.11833,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 400.018
+    },
+    {
+      "id": "5ad4d55f5b96ef001a10a278",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 163.81358,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 486.00892
+    },
+    {
+      "id": "5a0c99fcf5590b0018dab4a8",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 189.02383,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 196.33021
+    },
+    {
+      "id": "5a836273e60761001a2eb640",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 361.91062,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 548.81425
+    },
+    {
+      "id": "5acff73377cf76001a68668c",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 159.48129,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 506.44229
+    },
+    {
+      "id": "5ad4bdbd5b96ef001a109edc",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 420.75662,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 481.51233
+    },
+    {
+      "id": "5a0c7fb2f5590b0018dab446",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 164.32992,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 490.73133
+    },
+    {
+      "id": "5a592c9d3e1742001a15cfd7",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 300.54475,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 497.99517
+    },
+    {
+      "id": "5a1c60f0b4fb5d0018714611",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 182.62775,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 638.08
+    },
+    {
+      "id": "5ad50de85b96ef001a10ab12",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 246.83883,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 479.68492
+    },
+    {
+      "id": "5a58db973e1742001a15ce4e",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 259.87575,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 474.51958
+    },
+    {
+      "id": "5a38d6e6a4b263001a8c1952",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 181.79,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 503.18179
+    },
+    {
+      "id": "5ad56d3e5b96ef001a10ae87",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 88.86829,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 370.35933
+    },
+    {
+      "id": "5a38c6bca4b263001a8c1915",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 191.52296,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 498.35929
+    },
+    {
+      "id": "5ad242e5d7d075001a4289a4",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 661.30592,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 635.63808
+    },
+    {
+      "id": "5ad14d8e645df0001a2d16b6",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 221.21317,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 408.81358
+    },
+    {
+      "id": "5a2ec77ba83784001a7d2466",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 351.11088,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 512.24871
+    },
+    {
+      "id": "5a668172f038b7001ab0befa",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 308.71188,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 521.50588
+    },
+    {
+      "id": "5ad01a6277cf76001a686a0c",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 287.34067,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 352.1275
+    },
+    {
+      "id": "5a38baa2a4b263001a8c18dd",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 142.96692,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 589.27079
+    },
+    {
+      "id": "5acf8c4b77cf76001a6851bc",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 158.02608,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 554.28746
+    },
+    {
+      "id": "5ad25553d7d075001a428d36",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 167.26308,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 297.27129
+    },
+    {
+      "id": "5a2350d582b03a001a4aa774",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 157.69446,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 250.41492
+    },
+    {
+      "id": "5ad4d0ca5b96ef001a10a198",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 148.98292,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 611.22988
+    },
+    {
+      "id": "5a3e582e378766001a0025a1",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 203.777,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 481.09546
+    },
+    {
+      "id": "5ad4df065b96ef001a10a4f7",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 157.46217,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 492.93537
+    },
+    {
+      "id": "5ad02ee077cf76001a686d58",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 78.00233,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 275.22054
+    },
+    {
+      "id": "5a2c0fb8bfd06b001a5ae9bb",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 201.83737,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 546.65354
+    },
+    {
+      "id": "5ad11374645df0001a2d0c6e",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 392.49458,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 616.25279
+    },
+    {
+      "id": "5ad26367d7d075001a4290fe",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 249.15929,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 437.76871
+    },
+    {
+      "id": "5ad40346604f3c001a3ffd73",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 323.55004,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 667.30987
+    },
+    {
+      "id": "5acfe78477cf76001a6863e6",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 163.22908,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 368.62683
+    },
+    {
+      "id": "5ad4d2d65b96ef001a10a1f9",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 370.30246,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 693.25604
+    },
+    {
+      "id": "5ad419f8604f3c001a400499",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 187.51108,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 592.37288
+    },
+    {
+      "id": "5ad2649ad7d075001a429162",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 188.29729,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 417.00483
+    },
+    {
+      "id": "5ad2b72fd7d075001a42a023",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 233.5215,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 588.24742
+    },
+    {
+      "id": "5ad4df065b96ef001a10a4f6",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 160.56117,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 488.81304
+    },
+    {
+      "id": "5ad3a342604f3c001a3fea5c",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 164.45688,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 620.16108
+    },
+    {
+      "id": "5a7b456121c2de001afe9e2a",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 192.82362,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 542.037
+    },
+    {
+      "id": "5a5915cd3e1742001a15cf76",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 162.16817,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 247.26542
+    },
+    {
+      "id": "5a0c6a7ef5590b0018dab3f8",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 153.80392,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 631.78367
+    },
+    {
+      "id": "5a820c4931013a001a335146",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 265.20783,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 560.83733
+    },
+    {
+      "id": "5a2ec98aa83784001a7d247b",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 305.44912,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 472.58625
+    },
+    {
+      "id": "5ad02fdf77cf76001a686d98",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 231.99163,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 427.80712
+    },
+    {
+      "id": "5ad50bb95b96ef001a10aab1",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 297.86983,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 241.69396
+    },
+    {
+      "id": "5ad565575b96ef001a10adb2",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 151.97933,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 621.3625
+    },
+    {
+      "id": "5ad268a9d7d075001a429281",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 185.47188,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 694.87042
+    },
+    {
+      "id": "5ad3bbcc604f3c001a3feece",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 149.89829,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 325.98421
+    },
+    {
+      "id": "5a2ed42fa83784001a7d24fb",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 193.58008,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 472.64988
+    },
+    {
+      "id": "5ad02de177cf76001a686d18",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 162.66271,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 404.59154
+    },
+    {
+      "id": "5a582cfa770dc0001aef0014",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 136.95804,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 265.79779
+    },
+    {
+      "id": "5ad0301577cf76001a686db5",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 164.63942,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 459.76896
+    },
+    {
+      "id": "5ad41813604f3c001a4003e1",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 188.5975,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 243.29808
+    },
+    {
+      "id": "5ad40b55604f3c001a3ffffb",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 162.77954,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 0.08558
+    },
+    {
+      "id": "5acfed0b77cf76001a686525",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 142.07279,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 579.62479
+    },
+    {
+      "id": "5a678908f038b7001ab0c297",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 129.76071,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 436.53583
+    },
+    {
+      "id": "5ad2bcdfd7d075001a42a0b0",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 169.71375,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 471.21287
+    },
+    {
+      "id": "5ad40ec6604f3c001a400130",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 170.8525,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 479.63725
+    },
+    {
+      "id": "5a6ce4164eec6b001a80a681",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 140.68079,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 495.21704
+    },
+    {
+      "id": "5a893bd73b2508001a72a549",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 252.771,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 502.41758
+    },
+    {
+      "id": "5a25e0a9ef59cd001a623d01",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 229.10887,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 357.0045
+    },
+    {
+      "id": "5a678dcef038b7001ab0c2ba",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 159.88346,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 494.13013
+    },
+    {
+      "id": "5ad01f0f77cf76001a686ac4",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 74.51879,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 391.14975
+    },
+    {
+      "id": "5ad03d2277cf76001a686ecf",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 105.13217,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 288.0365
+    },
+    {
+      "id": "5ad54e7c5b96ef001a10ac76",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 265.72917,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 478.83283
+    },
+    {
+      "id": "5a580070770dc0001aeeff3a",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 304.47129,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 612.75137
+    },
+    {
+      "id": "5ad241c7d7d075001a42897a",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 394.68354,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 549.73729
+    },
+    {
+      "id": "5a2eced7a83784001a7d24b3",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 324.31817,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 595.52792
+    },
+    {
+      "id": "5acfe95877cf76001a686444",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 197.35879,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 408.44042
+    },
+    {
+      "id": "5a7b0e2221c2de001afe9d18",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 201.97308,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 458.85729
+    },
+    {
+      "id": "5a2ed246a83784001a7d24e4",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 259.57267,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 550.36533
+    },
+    {
+      "id": "5a25ade0ef59cd001a623c44",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 195.37979,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 517.895
+    },
+    {
+      "id": "5a58e9133e1742001a15cea6",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 129.03679,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 128.96146
+    },
+    {
+      "id": "5ad24b60d7d075001a428be8",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 199.06971,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 560.42971
+    },
+    {
+      "id": "5a636ede68151a001a9222d6",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 253.81908,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 317.40854
+    },
+    {
+      "id": "5ad01e4677cf76001a686aa8",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 124.30233,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 297.23538
+    },
+    {
+      "id": "5ad4fd0f5b96ef001a10a89a",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 174.96783,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 401.49812
+    },
+    {
+      "id": "5a1c836ab4fb5d0018714639",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 204.21471,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 404.80412
+    },
+    {
+      "id": "5a6688fcf038b7001ab0bf6d",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 175.58888,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 251.03412
+    },
+    {
+      "id": "5ad21e1ad7d075001a42846e",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 262.48329,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 523.54867
+    },
+    {
+      "id": "5ad545545b96ef001a10ac07",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 113.54967,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 433.53129
+    },
+    {
+      "id": "5ad26d27d7d075001a4293c4",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 200.64821,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 656.2755
+    },
+    {
+      "id": "5a3e2dc0378766001a0024c7",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 170.83187,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 287.90171
+    },
+    {
+      "id": "5ad03aa977cf76001a686e89",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 141.44933,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 470.9525
+    },
+    {
+      "id": "5ad54e7c5b96ef001a10ac7a",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 245.10858,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 455.96046
+    },
+    {
+      "id": "5ad4f40c5b96ef001a10a777",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 370.81617,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 571.71296
+    },
+    {
+      "id": "5acf86ff77cf76001a6850fc",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 198.37725,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 391.96075
+    },
+    {
+      "id": "5a38bbe3a4b263001a8c18e7",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 147.63712,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 591.12792
+    },
+    {
+      "id": "5ad24a2ad7d075001a428bb8",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 165.51096,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 527.35304
+    },
+    {
+      "id": "5ad40a0e604f3c001a3fff7a",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 379.86546,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 294.778
+    },
+    {
+      "id": "5a3e488b378766001a00253d",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 137.68354,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 446.92929
+    },
+    {
+      "id": "5ad2660dd7d075001a4291d8",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 206.48337,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 452.65762
+    },
+    {
+      "id": "5a2358cc82b03a001a4aa798",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 176.91071,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 263.549
+    },
+    {
+      "id": "5ad02fdf77cf76001a686d9c",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 218.26525,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 542.93858
+    },
+    {
+      "id": "5a3e539a378766001a00258f",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 156.51933,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 480.79104
+    },
+    {
+      "id": "5ad3f350604f3c001a3ff8f0",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 195.26462,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 484.57779
+    },
+    {
+      "id": "5a8224ea31013a001a33524d",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 309.30137,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 390.91933
+    },
+    {
+      "id": "5ad561c85b96ef001a10ad3d",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 209.79488,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 466.38433
+    },
+    {
+      "id": "5ad24600d7d075001a428acb",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 227.13867,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 251.62592
+    },
+    {
+      "id": "5ad26420d7d075001a429138",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 148.09829,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 488.86346
+    },
+    {
+      "id": "5a1c8e0bb4fb5d00187146c7",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 421.51288,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 430.41512
+    },
+    {
+      "id": "5a592e733e1742001a15cff7",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 199.21129,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 430.77979
+    },
+    {
+      "id": "5ad28a54d7d075001a4299a8",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 157.90437,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 539.32896
+    },
+    {
+      "id": "5a57cc97770dc0001aeefd88",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 254.71996,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 527.70546
+    },
+    {
+      "id": "5a580ab1770dc0001aeeff7c",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 195.96354,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 443.69992
+    },
+    {
+      "id": "5ad2bb5fd7d075001a42a084",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 253.43821,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 467.78092
+    },
+    {
+      "id": "5a664314c2b11c001a425edd",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 183.02962,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 570.70904
+    },
+    {
+      "id": "5a25a8e9ef59cd001a623c21",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 156.27054,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 262.59075
+    },
+    {
+      "id": "5a58db973e1742001a15ce4f",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 265.24571,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 566.39283
+    },
+    {
+      "id": "5ad4db9f5b96ef001a10a43e",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 481.99975,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 401.61383
+    },
+    {
+      "id": "5ad26c87d7d075001a429399",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 328.89013,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 395.59579
+    },
+    {
+      "id": "5ad41260604f3c001a400240",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 216.25942,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 551.85683
+    },
+    {
+      "id": "5acf9f9877cf76001a6855b6",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 146.86933,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 516.11421
+    },
+    {
+      "id": "5ad40762604f3c001a3ffe99",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 185.83483,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 327.71783
+    },
+    {
+      "id": "5ad5501f5b96ef001a10ac90",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 47.76388,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 250.66638
+    },
+    {
+      "id": "5ad3a79a604f3c001a3fead5",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 128.172,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 440.28467
+    },
+    {
+      "id": "5ad27294d7d075001a42949d",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 149.75071,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 594.68417
+    },
+    {
+      "id": "5ad405f0604f3c001a3ffe2e",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 397.82562,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 618.29079
+    },
+    {
+      "id": "5ad26105d7d075001a428ff4",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 163.89046,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 73.07633
+    },
+    {
+      "id": "5ad404a6604f3c001a3ffde1",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 260.71575,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 440.34075
+    },
+    {
+      "id": "5ad040d977cf76001a686ef7",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 274.71454,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 514.58504
+    },
+    {
+      "id": "5ad14573645df0001a2d14b4",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 166.967,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 476.86237
+    },
+    {
+      "id": "5ad15170645df0001a2d1738",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 644.5245,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 516.57233
+    },
+    {
+      "id": "5a58d33e3e1742001a15ce3c",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 205.99758,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 344.01075
+    },
+    {
+      "id": "5ad4c94f5b96ef001a10a098",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 152.76921,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 313.59608
+    },
+    {
+      "id": "5a3e488b378766001a00253b",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 138.04508,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 457.95933
+    },
+    {
+      "id": "5ad5489b5b96ef001a10ac2e",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 145.99296,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 576.73137
+    },
+    {
+      "id": "5ad3b147604f3c001a3fecd8",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 176.9405,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 545.4695
+    },
+    {
+      "id": "5a89128d3b2508001a72a497",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 214.79879,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 505.03988
+    },
+    {
+      "id": "5ad261bad7d075001a429051",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 159.29862,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 347.99533
+    },
+    {
+      "id": "5a7b103b21c2de001afe9d34",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 212.73217,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 540.23358
+    },
+    {
+      "id": "5ad403df604f3c001a3ffd9b",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 293.81517,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 584.23354
+    },
+    {
+      "id": "5a669a2cf038b7001ab0c048",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 127.22,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 477.90558
+    },
+    {
+      "id": "5a57f487770dc0001aeeff00",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 147.45563,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 425.35221
+    },
+    {
+      "id": "5a3e307f378766001a0024db",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 166.01621,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 467.08658
+    },
+    {
+      "id": "5a678f35f038b7001ab0c2c8",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 200.80996,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 522.68404
+    },
+    {
+      "id": "5a5645196349e2001acdccff",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 208.14804,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 73.86133
+    },
+    {
+      "id": "5acff4b177cf76001a686615",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 250.05667,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 565.91908
+    },
+    {
+      "id": "5ad4ca235b96ef001a10a0b8",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 265.41046,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 431.84612
+    },
+    {
+      "id": "5a89320b3b2508001a72a510",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 241.56242,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 560.56167
+    },
+    {
+      "id": "5a590de93e1742001a15cf58",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 192.28317,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 548.9955
+    },
+    {
+      "id": "5a605b5ee9e1cc001a33cd3e",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 159.00154,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 450.94096
+    },
+    {
+      "id": "5a75082a97ca42001a521df5",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 292.38287,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 510.64804
+    },
+    {
+      "id": "5ad24b60d7d075001a428be4",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 198.001,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 355.25663
+    },
+    {
+      "id": "5a6381d868151a001a922325",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 119.55496,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 364.17529
+    },
+    {
+      "id": "5ad02f5777cf76001a686d88",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 501.94462,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 415.00088
+    },
+    {
+      "id": "5ad406e9604f3c001a3ffe7e",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 332.75775,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 156.59283
+    },
+    {
+      "id": "5ad4e90e5b96ef001a10a608",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 155.89887,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 342.98
+    },
+    {
+      "id": "5a8371dfe60761001a2eb729",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 210.02671,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 519.59104
+    },
+    {
+      "id": "5ad0381a77cf76001a686e33",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 122.31892,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 297.53533
+    },
+    {
+      "id": "5a0c677bf5590b0018dab3ef",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 173.82675,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 542.62758
+    },
+    {
+      "id": "5a1c6d30b4fb5d0018714625",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 264.77196,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 585.42013
+    },
+    {
+      "id": "5ad569c05b96ef001a10ae37",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 204.34458,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 408.82104
+    },
+    {
+      "id": "5ad50f1c5b96ef001a10ab31",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 278.65287,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 480.45992
+    },
+    {
+      "id": "5ad3bc28604f3c001a3feedf",
+      "impossible": true,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 352.239,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 449.88967
+    },
+    {
+      "id": "5ad3d560604f3c001a3ff2c9",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 151.74525,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 602.24063
+    },
+    {
+      "id": "5ad25f42d7d075001a428f74",
+      "impossible": true,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "paragraphMs": 159.42725,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": true
+      },
+      "searchAndReadMs": 589.88808
+    },
+    {
+      "id": "57263677ec44d21400f3dc49",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 174.554,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 457.10992
+    },
+    {
+      "id": "571090abb654c5140001f997",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.5,
+        "abstained": false
+      },
+      "paragraphMs": 234.42313,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 304.50162
+    },
+    {
+      "id": "571153422419e3140095557e",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 149.02162,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 534.22567
+    },
+    {
+      "id": "5730b6592461fd1900a9cfcf",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 212.16671,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 612.54942
+    },
+    {
+      "id": "5705e63175f01819005e7724",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 127.87621,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 263.94125
+    },
+    {
+      "id": "5728510f4b864d1900164937",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 126.01292,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 540.04204
+    },
+    {
+      "id": "5727aeac3acd2414000de98a",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 172.07796,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 483.35579
+    },
+    {
+      "id": "57265700dd62a815002e8212",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 194.8535,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 407.56663
+    },
+    {
+      "id": "57264684708984140094c126",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 185.23971,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 382.11679
+    },
+    {
+      "id": "57268bf9dd62a815002e890b",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 163.07796,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 333.69904
+    },
+    {
+      "id": "5730035e04bcaa1900d77002",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 147.38262,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 448.59462
+    },
+    {
+      "id": "5728eff82ca10214002daade",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 175.67629,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 341.1845
+    },
+    {
+      "id": "572fc8a904bcaa1900d76d1f",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.8571428571428571,
+        "abstained": false
+      },
+      "paragraphMs": 148.29767,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.8571428571428571,
+        "abstained": false
+      },
+      "searchAndReadMs": 548.95975
+    },
+    {
+      "id": "5705e63175f01819005e7720",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 127.25646,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 403.98417
+    },
+    {
+      "id": "57378e311c456719005744b3",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 178.57683,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 531.29854
+    },
+    {
+      "id": "5725c69738643c19005accbb",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 241.74429,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 384.29742
+    },
+    {
+      "id": "572fbb04a23a5019007fc8f8",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 201.99363,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 557.13304
+    },
+    {
+      "id": "5727f7523acd2414000df110",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 152.31954,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 460.79979
+    },
+    {
+      "id": "572feddda23a5019007fcb5f",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 136.66521,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 622.82925
+    },
+    {
+      "id": "572647935951b619008f6eca",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 275.64329,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 183.93529
+    },
+    {
+      "id": "57376828c3c5551400e51ebd",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 314.93321,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 396.67588
+    },
+    {
+      "id": "57281edd3acd2414000df4eb",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 215.65508,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 426.87508
+    },
+    {
+      "id": "5725cfd0271a42140099d225",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 136.17917,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 583.85971
+    },
+    {
+      "id": "57114e8d50c2381900b54a5b",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 176.23525,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 428.53387
+    },
+    {
+      "id": "57299a6f6aef051400155018",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 238.88117,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 585.69171
+    },
+    {
+      "id": "572941273f37b319004781af",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 164.53,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 604.48008
+    },
+    {
+      "id": "57269424dd62a815002e8a20",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 395.24396,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 540.59196
+    },
+    {
+      "id": "570d3468b3d812140066d547",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 143.86033,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 140.86292
+    },
+    {
+      "id": "5725c28a271a42140099d14f",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 150.966,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 320.68142
+    },
+    {
+      "id": "570d4329fed7b91900d45dd8",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 211.10358,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 497.23904
+    },
+    {
+      "id": "5711651050c2381900b54acc",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 158.72575,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 626.78446
+    },
+    {
+      "id": "571ce7f25efbb31900334e3e",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 203.57308,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 175.18337
+    },
+    {
+      "id": "572750e8dd62a815002e9af3",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 203.33875,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 259.67846
+    },
+    {
+      "id": "570961aa200fba1400367f16",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 294.41012,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 648.51346
+    },
+    {
+      "id": "57264a0ef1498d1400e8db43",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 164.16708,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 538.91412
+    },
+    {
+      "id": "5728ec6a4b864d19001650ab",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.7619047619047619,
+        "abstained": false
+      },
+      "paragraphMs": 237.25154,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 445.96758
+    },
+    {
+      "id": "572ffd75b2c2fd14005686e9",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 190.96492,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 605.661
+    },
+    {
+      "id": "57115f652419e314009555bc",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 168.064,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 585.46667
+    },
+    {
+      "id": "5728d63c4b864d1900164f1b",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 213.34979,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 258.64092
+    },
+    {
+      "id": "5729fb003f37b31900478629",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 164.51996,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 169.63008
+    },
+    {
+      "id": "572686ac5951b619008f75ad",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 197.81379,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 302.45396
+    },
+    {
+      "id": "571c91c8dd7acb1400e4c10a",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.5,
+        "abstained": false
+      },
+      "paragraphMs": 187.2145,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 287.76229
+    },
+    {
+      "id": "57274d9bf1498d1400e8f5f9",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.8,
+        "abstained": false
+      },
+      "paragraphMs": 160.69012,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.8,
+        "abstained": false
+      },
+      "searchAndReadMs": 549.66488
+    },
+    {
+      "id": "571135b8a58dae1900cd6d0e",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 140.72788,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 564.18375
+    },
+    {
+      "id": "572648ed5951b619008f6f06",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 167.81921,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 556.49525
+    },
+    {
+      "id": "572a1a5c6aef051400155286",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 215.0305,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 497.90117
+    },
+    {
+      "id": "571c83f3dd7acb1400e4c0db",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 259.30596,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 473.76179
+    },
+    {
+      "id": "572869b84b864d19001649b1",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 182.29837,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 358.01821
+    },
+    {
+      "id": "57335fcad058e614000b5974",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.75,
+        "abstained": false
+      },
+      "paragraphMs": 155.83537,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.25,
+        "abstained": false
+      },
+      "searchAndReadMs": 447.91371
+    },
+    {
+      "id": "57297781af94a219006aa4a7",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 265.0735,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 568.34992
+    },
+    {
+      "id": "572751b4708984140094dc1b",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 199.48663,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 439.27354
+    },
+    {
+      "id": "57274beff1498d1400e8f5e7",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 252.02671,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 436.60254
+    },
+    {
+      "id": "5728e5224b864d1900165035",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 340.93546,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 533.00708
+    },
+    {
+      "id": "57332b66d058e614000b575b",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 174.67896,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 501.49233
+    },
+    {
+      "id": "5711623e50c2381900b54aba",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 214.36767,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 592.91063
+    },
+    {
+      "id": "57293e221d046914007791d7",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 211.80721,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 395.02579
+    },
+    {
+      "id": "57094ca7efce8f15003a7dd9",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 279.40908,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 633.34233
+    },
+    {
+      "id": "57300f8504bcaa1900d770d5",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 159.11104,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 378.21067
+    },
+    {
+      "id": "571c8539dd7acb1400e4c0e4",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 341.37342,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 334.63854
+    },
+    {
+      "id": "573004bf947a6a140053cf57",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 174.69396,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 542.86904
+    },
+    {
+      "id": "572881704b864d1900164a52",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.5882352941176471,
+        "abstained": false
+      },
+      "paragraphMs": 220.42942,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.8888888888888888,
+        "abstained": false
+      },
+      "searchAndReadMs": 429.98587
+    },
+    {
+      "id": "571163172419e314009555e9",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 216.60171,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 463.76729
+    },
+    {
+      "id": "57286bb84b864d19001649c8",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 201.53592,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 420.16754
+    },
+    {
+      "id": "572fd6aa04bcaa1900d76da3",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 293.75979,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 524.92433
+    },
+    {
+      "id": "570d4c3bfed7b91900d45e31",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 134.94696,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 540.92229
+    },
+    {
+      "id": "572f6a0ba23a5019007fc5eb",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 144.60246,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 365.08604
+    },
+    {
+      "id": "57335fcad058e614000b5971",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 154.95133,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 214.20625
+    },
+    {
+      "id": "5725ca4389a1e219009abeb4",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.3333333333333333,
+        "abstained": false
+      },
+      "paragraphMs": 479.93663,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.3333333333333333,
+        "abstained": false
+      },
+      "searchAndReadMs": 516.26783
+    },
+    {
+      "id": "5705e33f52bb891400689650",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 90.18812,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 317.81054
+    },
+    {
+      "id": "57300bf504bcaa1900d77088",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 243.42129,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 328.74317
+    },
+    {
+      "id": "572a0bebaf94a219006aa772",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 178.63871,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 575.712
+    },
+    {
+      "id": "572669a9dd62a815002e8418",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 193.06312,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 514.60208
+    },
+    {
+      "id": "5728170d3acd2414000df445",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 325.33763,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 301.25442
+    },
+    {
+      "id": "572f60f4947a6a140053c8ee",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 170.84354,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 412.39996
+    },
+    {
+      "id": "57379ed81c456719005744d5",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 282.37608,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 474.98675
+    },
+    {
+      "id": "5737a25ac3c5551400e51f53",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 138.40317,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.15384615384615385,
+        "abstained": false
+      },
+      "searchAndReadMs": 534.02087
+    },
+    {
+      "id": "56e16182e3433e1400422e28",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 121.64571,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.8,
+        "abstained": false
+      },
+      "searchAndReadMs": 509.01233
+    },
+    {
+      "id": "56e1b169cd28a01900c67a75",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 109.54575,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 543.21096
+    },
+    {
+      "id": "56de49a8cffd8e1900b4b7a9",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 70.039,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 301.51433
+    },
+    {
+      "id": "573007fab2c2fd140056876e",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.75,
+        "abstained": false
+      },
+      "paragraphMs": 223.07563,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 489.63533
+    },
+    {
+      "id": "5733ef47d058e614000b662d",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 175.75529,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 602.95704
+    },
+    {
+      "id": "57115bf350c2381900b54a96",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 184.59792,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 290.73521
+    },
+    {
+      "id": "572fc043a23a5019007fc961",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 154.42183,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 399.71554
+    },
+    {
+      "id": "57274beff1498d1400e8f5e5",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 251.49971,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 600.01338
+    },
+    {
+      "id": "572fbfa504bcaa1900d76c76",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 196.39008,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 317.00187
+    },
+    {
+      "id": "57373a9fc3c5551400e51e7d",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 152.0555,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 427.15975
+    },
+    {
+      "id": "57306797396df919000960f0",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 241.3575,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 409.27137
+    },
+    {
+      "id": "572a12381d0469140077972b",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 143.20487,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 488.70888
+    },
+    {
+      "id": "5727c55bff5b5019007d94d0",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 162.33567,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 363.64233
+    },
+    {
+      "id": "573362b94776f41900660978",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 290.65033,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 350.01054
+    },
+    {
+      "id": "57274eca5951b619008f8801",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 264.95521,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 464.74604
+    },
+    {
+      "id": "572fc043a23a5019007fc95e",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 152.98125,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 548.47063
+    },
+    {
+      "id": "572683f95951b619008f7526",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 313.46788,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 620.29204
+    },
+    {
+      "id": "5726e3c4dd62a815002e9407",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 130.57525,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.6666666666666666,
+        "abstained": false
+      },
+      "searchAndReadMs": 516.68212
+    },
+    {
+      "id": "57264845f1498d1400e8db0c",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 161.05892,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 283.21796
+    },
+    {
+      "id": "57107a3ea58dae1900cd69de",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 294.09879,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 524.07333
+    },
+    {
+      "id": "572fadcbb2c2fd140056832c",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 158.81746,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 401.71592
+    },
+    {
+      "id": "572fdb17b2c2fd1400568521",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 216.67883,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.16666666666666666,
+        "abstained": false
+      },
+      "searchAndReadMs": 452.20425
+    },
+    {
+      "id": "572ff35f947a6a140053ce68",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 140.03283,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 502.79983
+    },
+    {
+      "id": "57264a74708984140094c18f",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 158.15325,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 600.08988
+    },
+    {
+      "id": "57107d73b654c5140001f91e",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 140.56242,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 455.23375
+    },
+    {
+      "id": "573766251c45671900574471",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 113.51104,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 417.69713
+    },
+    {
+      "id": "57264865dd62a815002e8064",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 142.84008,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 367.45042
+    },
+    {
+      "id": "57339ad74776f41900660e8a",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.5,
+        "abstained": false
+      },
+      "paragraphMs": 152.82987,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.5,
+        "abstained": false
+      },
+      "searchAndReadMs": 415.913
+    },
+    {
+      "id": "572fb059947a6a140053cb81",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 159.29904,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 393.82379
+    },
+    {
+      "id": "572faf74b2c2fd1400568347",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.7368421052631579,
+        "abstained": false
+      },
+      "paragraphMs": 155.37375,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.7368421052631579,
+        "abstained": false
+      },
+      "searchAndReadMs": 501.221
+    },
+    {
+      "id": "57286bb84b864d19001649ca",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 205.038,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 419.07679
+    },
+    {
+      "id": "56e1ee4de3433e1400423210",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 164.20371,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 298.54425
+    },
+    {
+      "id": "5726f48df1498d1400e8f0db",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.6666666666666666,
+        "abstained": false
+      },
+      "paragraphMs": 164.37142,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.6666666666666666,
+        "abstained": false
+      },
+      "searchAndReadMs": 428.566
+    },
+    {
+      "id": "572987e46aef051400154fa6",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.8,
+        "abstained": false
+      },
+      "paragraphMs": 248.69958,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.6666666666666666,
+        "abstained": false
+      },
+      "searchAndReadMs": 704.55842
+    },
+    {
+      "id": "57293d116aef051400154bca",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 157.46529,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 128.30046
+    },
+    {
+      "id": "5725f2c838643c19005aceed",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 517.33313,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 477.28163
+    },
+    {
+      "id": "57275409708984140094dc37",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.23529411764705882,
+        "abstained": false
+      },
+      "paragraphMs": 207.85696,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.6666666666666666,
+        "abstained": false
+      },
+      "searchAndReadMs": 445.26675
+    },
+    {
+      "id": "5725ec8289a1e219009ac0b2",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 381.00063,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 490.33829
+    },
+    {
+      "id": "57113639a58dae1900cd6d1b",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 330.72608,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 403.92621
+    },
+    {
+      "id": "57284618ff5b5019007da0a9",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": false,
+        "f1": 0.8,
+        "abstained": false
+      },
+      "paragraphMs": 148.27958,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 209.97675
+    },
+    {
+      "id": "572673f5708984140094c69d",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 272.50925,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 655.71488
+    },
+    {
+      "id": "57268220f1498d1400e8e216",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 150.51283,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 468.00413
+    },
+    {
+      "id": "5729edd56aef051400155112",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 250.62933,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 430.31958
+    },
+    {
+      "id": "570d529fb3d812140066d6bd",
+      "impossible": false,
+      "matched": false,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 127.94908,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 226.43137
+    },
+    {
+      "id": "5733dab4d058e614000b6409",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 124.83642,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 482.94383
+    },
+    {
+      "id": "570d529fb3d812140066d6be",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 129.06308,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 332.56708
+    },
+    {
+      "id": "5726db5add62a815002e92d7",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 161.36463,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 663.46142
+    },
+    {
+      "id": "572faf74b2c2fd1400568348",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 152.12825,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 487.30088
+    },
+    {
+      "id": "572a12381d0469140077972e",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 150.98504,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 345.14533
+    },
+    {
+      "id": "572695285951b619008f774b",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 465.82767,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.4,
+        "abstained": false
+      },
+      "searchAndReadMs": 553.69463
+    },
+    {
+      "id": "572ffa79a23a5019007fcbec",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 264.85588,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 258.99733
+    },
+    {
+      "id": "5725f6e138643c19005acf1a",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 303.83962,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 447.74808
+    },
+    {
+      "id": "5725f7cd38643c19005acf24",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 356.78346,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 601.77687
+    },
+    {
+      "id": "572863c72ca10214002da2d4",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.8571428571428571,
+        "abstained": false
+      },
+      "paragraphMs": 266.59571,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.8571428571428571,
+        "abstained": false
+      },
+      "searchAndReadMs": 610.869
+    },
+    {
+      "id": "5728facd4b864d1900165174",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 333.15183,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 716.51354
+    },
+    {
+      "id": "572f64ccb2c2fd14005680b7",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 165.76046,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 440.37979
+    },
+    {
+      "id": "5737a5931c456719005744eb",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 302.07033,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 693.74942
+    },
+    {
+      "id": "57267947f1498d1400e8e0ed",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 201.19463,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 338.85812
+    },
+    {
+      "id": "57283f014b864d19001647e8",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 157.02962,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 448.06138
+    },
+    {
+      "id": "572634a789a1e219009ac56f",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.6666666666666666,
+        "abstained": false
+      },
+      "paragraphMs": 153.40846,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.6666666666666666,
+        "abstained": false
+      },
+      "searchAndReadMs": 164.49046
+    },
+    {
+      "id": "57111380a58dae1900cd6bd6",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 333.12517,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 649.486
+    },
+    {
+      "id": "57274712708984140094dbad",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 137.4745,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 701.44267
+    },
+    {
+      "id": "57339c16d058e614000b5ec5",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 166.30671,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 536.62996
+    },
+    {
+      "id": "573755afc3c5551400e51eb5",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 147.1995,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 544.76
+    },
+    {
+      "id": "56e1f10ee3433e1400423225",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 90.17525,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 407.03896
+    },
+    {
+      "id": "57265746dd62a815002e8218",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 161.2035,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 369.89962
+    },
+    {
+      "id": "571a52cb4faf5e1900b8a969",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 157.16004,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 286.94346
+    },
+    {
+      "id": "572827fc3acd2414000df5be",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 279.73192,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 413.71429
+    },
+    {
+      "id": "572a064a3f37b3190047865d",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 125.90546,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 436.12254
+    },
+    {
+      "id": "57332b66d058e614000b575c",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 167.71179,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 343.64096
+    },
+    {
+      "id": "571136b8a58dae1900cd6d23",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 293.47842,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 582.4965
+    },
+    {
+      "id": "5727ec062ca10214002d99b8",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 302.08796,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 449.64133
+    },
+    {
+      "id": "56e1a38de3433e1400423060",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 214.52242,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 385.21013
+    },
+    {
+      "id": "57264a0ef1498d1400e8db40",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0.6666666666666666,
+        "abstained": false
+      },
+      "paragraphMs": 172.04008,
+      "retrieved": {
+        "exact": false,
+        "f1": 0.6666666666666666,
+        "abstained": false
+      },
+      "searchAndReadMs": 543.65254
+    },
+    {
+      "id": "572f64ccb2c2fd14005680b9",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 140.46658,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 415.84513
+    },
+    {
+      "id": "5726d8bd708984140094d35b",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 315.84196,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 520.89642
+    },
+    {
+      "id": "5730035e04bcaa1900d77005",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 155.28004,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 362.88754
+    },
+    {
+      "id": "572821274b864d1900164511",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 147.00942,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 465.12046
+    },
+    {
+      "id": "5733a32bd058e614000b5f36",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 166.43017,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 600.71738
+    },
+    {
+      "id": "57293c246aef051400154bb9",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "paragraphMs": 163.76887,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": false
+      },
+      "searchAndReadMs": 342.66267
+    },
+    {
+      "id": "56de15104396321400ee25b7",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 218.17542,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 161.69812
+    },
+    {
+      "id": "5726f0e35951b619008f82f7",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 132.04679,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 565.81579
+    },
+    {
+      "id": "573330444776f41900660758",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "paragraphMs": 137.15896,
+      "retrieved": {
+        "exact": true,
+        "f1": 1,
+        "abstained": false
+      },
+      "searchAndReadMs": 373.3385
+    },
+    {
+      "id": "5727f05b4b864d1900164069",
+      "impossible": false,
+      "matched": true,
+      "oracle": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "paragraphMs": 166.25529,
+      "retrieved": {
+        "exact": false,
+        "f1": 0,
+        "abstained": true
+      },
+      "searchAndReadMs": 442.43192
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { corporateEdge } from './analysis/ownership.ts'
 import { references } from './analysis/links.ts'
 import { normalize, unique, type Evaluation, type Finding, type Ref } from './model.ts'
 
@@ -50,6 +51,11 @@ function collect(e: Evaluation) {
             add(d.id, 'Reference', target.title, i)
             add(target.id, 'Reference', target.title)
           }
+      const edge = entry.prose && corporateEdge(entry.quote)
+      if (edge) {
+        add(d.id, 'Entity', edge.from, i)
+        add(d.id, 'Entity', edge.to, i)
+      }
       add(d.id, 'Entity', entry.entity, i)
       if (entry.assertion === 'measure') add(d.id, 'Measure', entry.metric, i)
       if (entry.period) add(d.id, 'Period', entry.period, i)

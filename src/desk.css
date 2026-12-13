@@ -92,10 +92,10 @@ kbd {
   gap: 14px;
   justify-content: center;
   font-size: 13px;
-  background: #e2ebfa;
-  color: #173e81;
+  background: #e0efe9;
+  color: #0e5647;
   padding: 7px var(--inset);
-  border-bottom: 1px solid #c8d9f4;
+  border-bottom: 1px solid #c0dbd2;
 }
 .scope-bar button {
   gap: 5px;
@@ -171,7 +171,7 @@ kbd {
 }
 .finding p {
   margin-top: 10px;
-  color: #3d4a54;
+  color: #3e524a;
 }
 .item {
   justify-content: flex-start;
@@ -242,14 +242,14 @@ kbd {
 .btn.break {
   min-height: 42px;
   color: var(--blue);
-  border-color: #c3cfdc;
+  border-color: #bcd0ca;
 }
 .btn.break svg:last-child {
   margin-left: auto;
 }
 .btn.break:not(:disabled):hover {
   background: var(--wash);
-  border-color: #a7bce1;
+  border-color: #a6c7ba;
 }
 .excerpt {
   display: block;
@@ -415,13 +415,10 @@ dd {
   border-radius: 50%;
   color: var(--ink);
   --mark: var(--blue);
-  transition:
-    left 0.46s cubic-bezier(0.25, 0.76, 0.2, 1),
-    top 0.46s cubic-bezier(0.25, 0.76, 0.2, 1),
-    opacity 0.18s;
+  transition: opacity 0.18s;
 }
 .map-node.Source {
-  --mark: #293a4d;
+  --mark: #203633;
 }
 .map-node.Conflict,
 .map-node.lost {
@@ -470,7 +467,7 @@ dd {
   box-shadow:
     0 0 0 5px var(--paper),
     0 0 0 6px var(--mark),
-    0 0 0 11px #1748a810;
+    0 0 0 11px #00675410;
 }
 .map-node.core .vertex svg {
   width: 29px;
@@ -532,7 +529,7 @@ dd {
   min-height: 82px;
   padding: 12px 22px;
   flex: none;
-  background: #f0f1eb;
+  background: #eef3f1;
   border-top: 1px solid var(--rule);
 }
 .at-date {
@@ -739,7 +736,7 @@ dd {
 }
 .answer .item,
 .examples .item {
-  border-color: #dde0da;
+  border-color: #dbe3df;
 }
 .answer > div > .muted {
   font-size: 14px;
@@ -748,44 +745,6 @@ dd {
   border-top: 1px solid var(--field);
   border-bottom: 1px solid var(--field);
   padding: 16px 0;
-}
-.activity {
-  margin: 18px 0 6px;
-  padding: 0;
-  list-style: none;
-}
-.activity li {
-  display: flex;
-  gap: 12px;
-  position: relative;
-  padding-bottom: 20px;
-}
-.activity li:not(:last-child)::after {
-  content: '';
-  position: absolute;
-  left: 12px;
-  top: 23px;
-  height: calc(100% - 21px);
-  width: 1px;
-  background: var(--pale);
-}
-.activity li > div {
-  flex: 1;
-}
-.activity li > span {
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  border: 1px solid var(--pale);
-  height: 25px;
-  width: 25px;
-  line-height: 1;
-  font-size: 12px;
-}
-.activity p {
-  font-size: 13px;
-  margin-top: 5px;
-  color: var(--muted);
 }
 .spin {
   animation: rotate 1s linear infinite;
@@ -832,7 +791,7 @@ dd {
 }
 .coverage {
   height: 6px;
-  background: #dfe2db;
+  background: #dae5df;
   border-radius: 6px;
   margin: 15px 0 9px;
   overflow: hidden;
@@ -1336,7 +1295,7 @@ details .split + small {
     box-shadow:
       0 0 0 3px var(--paper),
       0 0 0 4px var(--mark),
-      0 0 0 6px #1748a810;
+      0 0 0 6px #00675410;
   }
   .map-node.core .vertex svg {
     width: 23px;
