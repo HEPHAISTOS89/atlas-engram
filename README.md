@@ -36,9 +36,16 @@ The demo checks company reports. The examples below are potential uses, not cust
 | Enterprise knowledge | Which policy was in effect when a team made a decision? |
 | Insurance | Which parts of a claim still have evidence if a receipt is missing? |
 
-## Engineering behind it
+## Engineering skills and technologies
 
-TypeScript · Document processing · Information retrieval · Evidence graphs · In-browser machine learning
+| Area | Skills and technologies |
+| --- | --- |
+| Document processing | PDF.js, optical character recognition (Tesseract.js), table extraction |
+| Information retrieval | Hybrid search, text embeddings, reranking, MiniLM, ONNX Runtime Web |
+| Agent engineering | Investigation planning, source verification, dependency graphs, temporal reasoning |
+| Web and data systems | TypeScript, React, Three.js, Web Workers, IndexedDB, SQLite |
+
+### How it works
 
 - [Search](src/engine/search.ts) finds relevant text and table entries. Small AI models run in your browser.
 - [The investigation engine](src/engine/investigate.ts) checks the sources and calculations. You can inspect the steps and open the original records.
