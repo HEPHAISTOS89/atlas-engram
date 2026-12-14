@@ -4,6 +4,8 @@
 
 Tracefold helps you check financial claims across documents. It shows the exact source of a number, how the records connect and what happens if a key document is missing.
 
+**Who it’s for:** Financial analysts, auditors and researchers who need to show where a number came from.
+
 [**Try Tracefold**](https://hephaistos89.github.io/atlas-engram/) · [Watch the 73-second demo](https://hephaistos89.github.io/atlas-engram/film/) · [Download the local app](https://github.com/HEPHAISTOS89/atlas-engram/releases/tag/v2.3.0)
 
 No account, installation or API key needed for the online demo.
@@ -20,7 +22,23 @@ No account, installation or API key needed for the online demo.
 
 [Try public company filings](https://hephaistos89.github.io/atlas-engram/#/portfolio/investigate) · [Explore the test results](https://hephaistos89.github.io/atlas-engram/#/evaluation)
 
-## How it works
+## Where this can be used
+
+The demo checks company reports. The examples below are potential uses, not customer deployments. Other fields would need their own document rules and tests.
+
+| Field | Question a team could investigate |
+| --- | --- |
+| Banking | Which filing confirms who owns a company applying for a loan? |
+| Investment research | Which row in the annual report supports a revenue estimate? |
+| Audit and compliance | Does a corrected filing change a figure used in an audit? |
+| Legal services | Which contract amendment changed a payment deadline? |
+| Scientific research | Which studies support a finding, and which disagree? |
+| Enterprise knowledge | Which policy was in effect when a team made a decision? |
+| Insurance | Which parts of a claim still have evidence if a receipt is missing? |
+
+## Engineering behind it
+
+TypeScript · Document processing · Information retrieval · Evidence graphs · In-browser machine learning
 
 - [Search](src/engine/search.ts) finds relevant text and table entries. Small AI models run in your browser.
 - [The investigation engine](src/engine/investigate.ts) checks the sources and calculations. You can inspect the steps and open the original records.
