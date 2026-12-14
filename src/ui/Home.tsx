@@ -73,6 +73,12 @@ export function Home({ projects, commit, guide, start }: Props) {
         <div className="wrap bar">
           <Mark />
           <div className="actions">
+            {showCover && import.meta.env.VITE_PUBLIC_FILM === '1' && (
+              <a href="./film/" className="demo-link" aria-label="Watch film" title="Watch film">
+                <CirclePlay />
+                <span>Watch film</span>
+              </a>
+            )}
             {!showCover && (
               <a
                 href="#/tideglass/investigate"
